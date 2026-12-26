@@ -1,0 +1,17 @@
+entry: ch15
+decisions:
+  - pdf_page: 229
+    where: "footnote to 'divide by the constant K' (after eq. 562), ch15-fn-pages"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the page prints an en dash in 'See page 184–186.'; hyphen replaced by <ndash/>, as elsewhere in the book"
+  - pdf_page: 230
+    where: "unnumbered display after 'The difference'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the display already ends with a comma after \\underline{|\\nu_h}"
+summary: "Two minor findings: the en dash in the footnote's page range on PDF 229 is fixed; the comma said to be missing at the end of the display on PDF 230 is already in the file."

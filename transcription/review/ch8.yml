@@ -1,0 +1,52 @@
+entry: ch8
+decisions:
+  - pdf_page: 112
+    where: "p. 88, paragraph after (267): 'we may substitute e^phi d epsilon'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints a lunate epsilon as the base (open on the right, with a bar), unlike the closed e in (267) just above. Kept as printed (\\epsilon^{\\phi}) with a misprint comment."
+  - pdf_page: 114
+    where: "p. 90, display (276)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The display already ends with the comma after dp_n."
+  - pdf_page: 119
+    where: "p. 95, line after (296): 'If n = 2, e^{phi_p} = 2 pi'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed: the base is a lunate epsilon. Kept as printed with a misprint comment."
+  - pdf_page: 119
+    where: "p. 95, line after (299): 'where V_p and e^{phi_p} are connected'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed: lunate epsilon in the text, closed e in (299) above. Kept as printed with a misprint comment."
+  - pdf_page: 119
+    where: "p. 95, line after (300): 'If n > 2, e^{phi_p} vanishes'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed: the base is a lunate epsilon. Kept as printed with a misprint comment."
+  - pdf_page: 120
+    where: "p. 96, second paragraph: 'the values of V_p and e^{phi_p}'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed: the base is a lunate epsilon. Kept as printed with a misprint comment."
+  - pdf_page: 120
+    where: "p. 96, after (305): 'V and e^phi may be found by quadratures'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed: lunate epsilon here, plain e in 'The same is true of e^phi' three lines lower. Kept as printed with a misprint comment."
+summary: "All six lunate-epsilon exponential bases (pp. 88, 95, 96) are confirmed on the scan. They were silently corrected to e, and are now kept as printed with misprint comments. The finding about a missing comma at (276) is rejected: the comma is already in the file."

@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: gibbs-elementary-principles-statistical-1902
+scan: {provider: internet-archive, provider_id: "elementaryprinci00gibbrich", sha256: 226766a6bacff22d0023327785ae3c14acbcf3744f917fe820ef18bb1bf026cd}

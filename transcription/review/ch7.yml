@@ -1,0 +1,10 @@
+entry: ch7
+decisions:
+  - pdf_page: 107
+    where: "eq. (249), left-hand side, second A_1 in (A_1 - A_1)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at 300 dpi, the mark over the second A_1 on the left is the same short bar as over A_1 on the right-hand side of (249) and in (248), so \\bar{A}_1 is what is printed. No comment is needed."
+summary: "The only finding was a doubtful bar in (249). At 300 dpi it is a clear bar, the same as the other \\bar{A}_1 on the page, so the transcription already matches and the file is unchanged."

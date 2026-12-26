@@ -1,0 +1,10 @@
+entry: ch12
+decisions:
+  - pdf_page: 171
+    where: "paragraph beginning 'If we limit our attention', 'a pendulum swinging in a circular arc'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'a pendulum swinging in a circular arc', the right word here; 'are' would make no sense."
+summary: "The Claude reviewer found nothing. The one automated check, 'arc' on p. 171, is the correct word ('a circular arc'), so it was rejected. The transcription is unchanged."

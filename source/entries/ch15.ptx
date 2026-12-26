@@ -840,7 +840,7 @@
         <md xml:id="ch15-eq-562" number="yes">
             \bar{\mathrm{H}} - \bar{\eta}_{\text{gen}} = C = \tfrac{1}{2}\log D - \frac{h}{2}\log (2\pi\Theta),
         </md>
-        and if we divide by the constant <m>K</m>,<!-- Original: footnote * --><fn xml:id="ch15-fn-pages">See page 184-186.<!-- XREF: ch14, pages 184-186 (PDF 208-210), the discussion of the constant K relating the modulus to temperature --></fn> to reduce these quantities
+        and if we divide by the constant <m>K</m>,<!-- Original: footnote * --><fn xml:id="ch15-fn-pages">See page 184<ndash/>186.<!-- XREF: ch14, pages 184-186 (PDF 208-210), the discussion of the constant K relating the modulus to temperature --></fn> to reduce these quantities
         to the usual unit of entropy,
         <!-- Original: (563) -->
         <md xml:id="ch15-eq-563" number="yes">

@@ -2,7 +2,596 @@
 <!-- Original: VIII. On certain important functions of the energies of a system -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On certain important functions of the energies of a system</title>
+
+    <!-- page 87 (PDF 111) -->
+    <!-- The heading is printed in capitals, "CHAPTER VIII." over the title, which ends in a full stop. -->
+    <!-- A reader's pencil marks (underlinings, boxes round (266), (269), (286), (288) and (289), marginal strokes and letters) are not transcribed, except as noted at (311). -->
     <p>
-        Not yet transcribed (printed pages 87-99).
+        In order to consider more particularly the distribution of a
+        canonical ensemble in energy, and for other purposes, it will
+        be convenient to use the following definitions and notations.
+    </p>
+    <p>
+        Let us denote by <m>V</m> the extension-in-phase below a certain
+        limit of energy which we shall call <m>\epsilon</m>. That is, let
+        <!-- Original: (265) -->
+        <md xml:id="ch8-eq-265" number="yes">
+            V = \int \ldots \int dp_1 \ldots dq_n,
+        </md>
+        the integration being extended (with constant values of the
+        external coördinates) over all phases for which the energy is
+        less than the limit <m>\epsilon</m>. We shall suppose that the value of this
+        integral is not infinite, except for an infinite value of the limiting
+        energy. This will not exclude any kind of system to
+        which the canonical distribution is applicable. For if
+        <md>
+            \int \ldots \int e^{-\frac{\epsilon}{\Theta}}\, dp_1 \ldots dq_n
+        </md>
+        taken without limits has a finite value,<!-- Original: footnote * on page 87 --><fn xml:id="ch8-fn-1">This is a necessary condition of the canonical distribution. See
+        <xref ref="ch4" text="custom">Chapter IV</xref>, <xref ref="ch4-p-finite-integral" text="custom">p. 35</xref>.</fn> the less value represented
+        by
+        <md>
+            e^{-\frac{\epsilon}{\Theta}} \int \ldots \int dp_1 \ldots dq_n
+        </md>
+        taken below a limiting value of <m>\epsilon</m>, and with the <m>\epsilon</m> before the
+        integral sign representing that limiting value, will also be
+        finite. Therefore the value of <m>V</m>, which differs only by a
+        constant factor, will also be finite, for finite <m>\epsilon</m>. It is a function
+        of <m>\epsilon</m> and the external coördinates, a continuous increasing
+        <!-- page 88 (PDF 112) -->
+        function of <m>\epsilon</m>, which becomes infinite with <m>\epsilon</m>, and vanishes
+        for the smallest possible value of <m>\epsilon</m>, or for <m>\epsilon = -\infty</m>, if the
+        energy may be diminished without limit.
+    </p>
+    <p>
+        Let us also set
+        <!-- Original: (266) -->
+        <md xml:id="ch8-eq-266" number="yes">
+            \phi = \log \frac{dV}{d\epsilon}.
+        </md>
+        The extension in phase between any two limits of energy, <m>\epsilon'</m>
+        and <m>\epsilon''</m>, will be represented by the integral
+        <!-- Original: (267) -->
+        <md xml:id="ch8-eq-267" number="yes">
+            \int_{\epsilon'}^{\epsilon''} e^{\phi}\, d\epsilon.
+        </md>
+        And in general, we may substitute <m>e^{\phi}\, d\epsilon</m> for <m>dp_1 \ldots dq_n</m> in a
+        <m>2n</m>-fold integral, reducing it to a simple integral, whenever
+        the limits can be expressed by the energy alone, and the other
+        factor under the integral sign is a function of the energy alone,
+        or with quantities which are constant in the integration.
+    </p>
+    <p>
+        In particular we observe that the probability that the energy
+        of an unspecified system of a canonical ensemble lies between
+        the limits <m>\epsilon'</m> and <m>\epsilon''</m> will be represented by the integral<!-- Original: footnote * on page 88 --><fn xml:id="ch8-fn-2">Compare equation <xref ref="ch4-eq-93"/>.</fn>
+        <!-- Original: (268) -->
+        <md xml:id="ch8-eq-268" number="yes">
+            \int_{\epsilon'}^{\epsilon''} e^{\frac{\psi - \epsilon}{\Theta} + \phi}\, d\epsilon,
+        </md>
+        and that the average value in the ensemble of any quantity
+        which only varies with the energy is given by the equation<!-- Original: footnote † on page 88 --><fn xml:id="ch8-fn-3">Compare equation <xref ref="ch4-eq-108"/>.</fn>
+        <!-- Original: (269) -->
+        <md xml:id="ch8-eq-269" number="yes">
+            \overline{u} = \int\limits_{V=0}^{\epsilon=\infty} u\, e^{\frac{\psi - \epsilon}{\Theta} + \phi}\, d\epsilon,
+        </md>
+        where we may regard the constant <m>\psi</m> as determined by the
+        equation<!-- Original: footnote ‡ on page 88 --><fn xml:id="ch8-fn-4">Compare equation <xref ref="ch4-eq-92"/>.</fn>
+        <!-- Original: (270) -->
+        <md xml:id="ch8-eq-270" number="yes">
+            e^{-\frac{\psi}{\Theta}} = \int\limits_{V=0}^{\epsilon=\infty} e^{-\frac{\epsilon}{\Theta} + \phi}\, d\epsilon,
+        </md>
+        In regard to the lower limit in these integrals, it will be observed
+        that <m>V = 0</m> is equivalent to the condition that the
+        value of <m>\epsilon</m> is the least possible.
+    </p>
+    <p>
+        <!-- page 89 (PDF 113) -->
+        In like manner, let us denote by <m>V_q</m> the extension-in-configuration
+        below a certain limit of potential energy which we may
+        call <m>\epsilon_q</m>. That is, let
+        <!-- Original: (271) -->
+        <md xml:id="ch8-eq-271" number="yes">
+            V_q = \int \ldots \int \Delta_q^{\frac{1}{2}}\, dq_1 \ldots dq_n,
+        </md>
+        the integration being extended (with constant values of the
+        external coördinates) over all configurations for which the
+        potential energy is less than <m>\epsilon_q</m>. <m>V_q</m> will be a function of <m>\epsilon_q</m>
+        with the external coördinates, an increasing function of <m>\epsilon_q</m>,
+        which does not become infinite (in such cases as we shall
+        consider<!-- Original: footnote * on page 89 --><fn xml:id="ch8-fn-5">If <m>V_q</m> were infinite for finite values of <m>\epsilon_q</m>, <m>V</m> would evidently be infinite
+        for finite values of <m>\epsilon</m>.</fn>) for any finite value of <m>\epsilon_q</m>. It vanishes for the least
+        possible value of <m>\epsilon_q</m>, or for <m>\epsilon_q = -\infty</m>, if <m>\epsilon_q</m> can be diminished
+        without limit. It is not always a continuous function of <m>\epsilon_q</m>.
+        In fact, if there is a finite extension-in-configuration of constant
+        potential energy, the corresponding value of <m>V_q</m> will
+        not include that extension-in-configuration, but if <m>\epsilon_q</m> be increased
+        infinitesimally, the corresponding value of <m>V_q</m> will be
+        increased by that finite extension-in-configuration.
+    </p>
+    <p>
+        Let us also set
+        <!-- Original: (272) -->
+        <md xml:id="ch8-eq-272" number="yes">
+            \phi_q = \log \frac{dV_q}{d\epsilon_q}.
+        </md>
+        The extension-in-configuration between any two limits of
+        potential energy <m>\epsilon_q'</m> and <m>\epsilon_q''</m> may be represented by the integral
+        <!-- Original: (273) -->
+        <md xml:id="ch8-eq-273" number="yes">
+            \int_{\epsilon_q'}^{\epsilon_q''} e^{\phi_q}\, d\epsilon_q
+        </md>
+        whenever there is no discontinuity in the value of <m>V_q</m> as
+        function of <m>\epsilon_q</m> between or at those limits, that is, whenever
+        there is no finite extension-in-configuration of constant
+        potential energy between or at the limits. And in general,
+        with the restriction mentioned, we may substitute <m>e^{\phi_q}\, d\epsilon_q</m> for
+        <m>\Delta_q^{\frac{1}{2}}\, dq_1 \ldots dq_n</m> in an <m>n</m>-fold integral, reducing it to a simple
+        integral, when the limits are expressed by the potential energy,
+        and the other factor under the integral sign is a function of
+        <!-- page 90 (PDF 114) -->
+        the potential energy, either alone or with quantities which are
+        constant in the integration.
+    </p>
+    <p xml:id="ch8-p-continuity">
+        We may often avoid the inconvenience occasioned by formulae
+        becoming illusory on account of discontinuities in the
+        values of <m>V_q</m> as function of <m>\epsilon_q</m> by substituting for the given
+        discontinuous function a continuous function which is practically
+        equivalent to the given function for the purposes of the
+        evaluations desired. It only requires infinitesimal changes of
+        potential energy to destroy the finite extensions-in-configuration
+        of constant potential energy which are the cause of the
+        difficulty.
+    </p>
+    <p>
+        In the case of an ensemble of systems canonically distributed
+        in configuration, when <m>V_q</m> is, or may be regarded as, a continuous
+        function of <m>\epsilon_q</m> (within the limits considered), the probability
+        that the potential energy of an unspecified system lies
+        between the limits <m>\epsilon_q'</m> and <m>\epsilon_q''</m> is given by the integral
+        <!-- Original: (274) -->
+        <!-- As printed: psi_q in the exponent here, plain psi in the next sentence and in (275). -->
+        <md xml:id="ch8-eq-274" number="yes">
+            \int_{\epsilon_q'}^{\epsilon_q''} e^{\frac{\psi_q - \epsilon_q}{\Theta} + \phi_q}\, d\epsilon_q,
+        </md>
+        where <m>\psi</m> may be determined by the condition that the value of
+        the integral is unity, when the limits include all possible
+        values of <m>\epsilon_q</m>. In the same case, the average value in the ensemble
+        of any function of the potential energy is given by the
+        equation
+        <!-- Original: (275) -->
+        <md xml:id="ch8-eq-275" number="yes">
+            \overline{u} = \int\limits_{V_q=0}^{\epsilon_q=\infty} u\, e^{\frac{\psi - \epsilon_q}{\Theta} + \phi_q}\, d\epsilon_q.
+        </md>
+        When <m>V_q</m> is not a continuous function of <m>\epsilon_q</m>, we may write <m>dV_q</m>
+        for <m>e^{\phi_q} d\epsilon_q</m> in these formulae.
+    </p>
+    <p>
+        In like manner also, for any given configuration, let us
+        denote by <m>V_p</m> the extension-in-velocity below a certain limit of
+        kinetic energy specified by <m>\epsilon_p</m>. That is, let
+        <!-- Original: (276) -->
+        <md xml:id="ch8-eq-276" number="yes">
+            V_p = \int \ldots \int \Delta_p^{\frac{1}{2}}\, dp_1 \ldots dp_n,
+        </md>
+        <!-- page 91 (PDF 115) -->
+        the integration being extended, with constant values of the
+        coördinates, both internal and external, over all values of the
+        momenta for which the kinetic energy is less than the limit <m>\epsilon_p</m>.
+        <m>V_p</m> will evidently be a continuous increasing function of <m>\epsilon_p</m>
+        which vanishes and becomes infinite with <m>\epsilon_p</m>. Let us set
+        <!-- Original: (277) -->
+        <md xml:id="ch8-eq-277" number="yes">
+            \phi_p = \log \frac{dV_p}{d\epsilon_p}.
+        </md>
+        The extension-in-velocity between any two limits of kinetic
+        energy <m>\epsilon_p'</m> and <m>\epsilon_p''</m> may be represented by the integral
+        <!-- Original: (278) -->
+        <md xml:id="ch8-eq-278" number="yes">
+            \int_{\epsilon_p'}^{\epsilon_p''} e^{\phi_p}\, d\epsilon_p.
+        </md>
+        And in general, we may substitute <m>e^{\phi_p}\, d\epsilon_p</m> for <m>\Delta_p^{\frac{1}{2}}\, dp_1 \ldots dp_n</m>
+        or <m>\Delta_{\dot{q}}^{\frac{1}{2}}\, d\dot{q}_1 \ldots d\dot{q}_n</m> in an <m>n</m>-fold integral in which the coördinates
+        are constant, reducing it to a simple integral, when the
+        limits are expressed by the kinetic energy, and the other factor
+        under the integral sign is a function of the kinetic energy,
+        either alone or with quantities which are constant in the
+        integration.
+    </p>
+    <p>
+        It is easy to express <m>V_p</m> and <m>\phi_p</m> in terms of <m>\epsilon_p</m>. Since <m>\Delta_p</m> is
+        function of the coördinates alone, we have by definition
+        <!-- Original: (279) -->
+        <md xml:id="ch8-eq-279" number="yes">
+            V_p = \Delta_p^{\frac{1}{2}} \int \ldots \int dp_1 \ldots dp_n
+        </md>
+        the limits of the integral being given by <m>\epsilon_p</m>. That is, if
+        <!-- Original: (280) -->
+        <md xml:id="ch8-eq-280" number="yes">
+            \epsilon_p = F(p_1, \ldots p_n),
+        </md>
+        the limits of the integral for <m>\epsilon_p = 1</m>, are given by the equation
+        <!-- Original: (281) -->
+        <md xml:id="ch8-eq-281" number="yes">
+            F(p_1, \ldots p_n) = 1,
+        </md>
+        and the limits of the integral for <m>\epsilon_p = a^2</m>, are given by the
+        equation
+        <!-- Original: (282) -->
+        <md xml:id="ch8-eq-282" number="yes">
+            F(p_1, \ldots p_n) = a^2.
+        </md>
+        But since <m>F</m> represents a quadratic function, this equation
+        may be written
+        <!-- Original: (283) -->
+        <md xml:id="ch8-eq-283" number="yes">
+            F\left(\frac{p_1}{a}, \ldots \frac{p_n}{a}\right) = 1
+        </md>
+        <!-- page 92 (PDF 116) -->
+        The value of <m>V_p</m> may also be put in the form
+        <!-- Original: (284) -->
+        <md xml:id="ch8-eq-284" number="yes">
+            V_p = a^n\, \Delta_p^{\frac{1}{2}} \int \ldots \int d\frac{p_1}{a} \ldots d\frac{p_n}{a}.
+        </md>
+        Now we may determine <m>V_p</m> for <m>\epsilon_p = 1</m> from <xref ref="ch8-eq-279"/> where the
+        limits are expressed by <xref ref="ch8-eq-281"/>, and <m>V_p</m> for <m>\epsilon_p = a^2</m> from <xref ref="ch8-eq-284"/>
+        taking the limits from <xref ref="ch8-eq-283"/>. The two integrals thus determined
+        are evidently identical, and we have
+        <!-- Original: (285) -->
+        <md xml:id="ch8-eq-285" number="yes">
+            (V_p)_{\epsilon_p = a^2} = a^n\, (V_p)_{\epsilon_p = 1}
+        </md>
+        <em>i. e.</em>, <m>V_p</m> varies as <m>\epsilon_p^{\frac{n}{2}}</m>. We may therefore set
+        <!-- Original: (286) -->
+        <md xml:id="ch8-eq-286" number="yes">
+            V_p = C \epsilon_p^{\frac{n}{2}}, \qquad e^{\phi_p} = \frac{n}{2}\, C \epsilon_p^{\frac{n}{2} - 1}
+        </md>
+        where <m>C</m> is a constant, at least for fixed values of the internal
+        coördinates.
+    </p>
+    <p>
+        To determine this constant, let us consider the case of a
+        canonical distribution, for which we have
+        <md>
+            \int_0^{\infty} e^{\frac{\psi_p - \epsilon_p}{\Theta} + \phi_p}\, d\epsilon_p = 1,
+        </md>
+        where
+        <md>
+            e^{\frac{\psi_p}{\Theta}} = (2\pi\Theta)^{-\frac{n}{2}}.
+        </md>
+    </p>
+    <p>
+        Substituting this value, and that of <m>e^{\phi_p}</m> from <xref ref="ch8-eq-286"/>, we get
+        <md>
+            <mrow>\frac{n}{2}\, C \int_0^{\infty} e^{-\frac{\epsilon_p}{\Theta}}\, \epsilon_p^{\frac{n}{2} - 1}\, d\epsilon_p = (2\pi\Theta)^{\frac{n}{2}},</mrow>
+            <mrow>\frac{n}{2}\, C \int_0^{\infty} e^{-\frac{\epsilon_p}{\Theta}} \left(\frac{\epsilon_p}{\Theta}\right)^{\frac{n}{2} - 1} d\left(\frac{\epsilon_p}{\Theta}\right) = (2\pi)^{\frac{n}{2}},</mrow>
+            <!-- Original: (287) -->
+            <mrow xml:id="ch8-eq-287" number="yes">\frac{n}{2}\, C\, \Gamma\left(\frac{n}{2}\right) = (2\pi)^{\frac{n}{2}},</mrow>
+            <mrow>C = \frac{(2\pi)^{\frac{n}{2}}}{\Gamma(\frac{1}{2} n + 1)}.</mrow>
+        </md>
+        Having thus determined the value of the constant <m>C</m>, we may
+        <!-- page 93 (PDF 117) -->
+        substitute it in the general expressions <xref ref="ch8-eq-286"/>, and obtain the
+        following values, which are perfectly general:
+        <!-- Original: (288) -->
+        <md xml:id="ch8-eq-288" number="yes">
+            V_p = \frac{(2\pi\epsilon_p)^{\frac{n}{2}}}{\Gamma(\frac{1}{2} n + 1)}
+        </md>
+        <!-- Original: *(289); the footnote mark * is printed before the equation number, and the footnote is attached here, after the display. -->
+        <md xml:id="ch8-eq-289" number="yes">
+            e^{\phi_p} = \frac{(2\pi)^{\frac{n}{2}} \epsilon_p^{\frac{n}{2} - 1}}{\Gamma(\frac{1}{2} n)}
+        </md>
+        <!-- Original: footnote * on page 93 --><fn xml:id="ch8-fn-quadratic">Very similar values for <m>V_q</m>, <m>e^{\phi_q}</m>, <m>V</m>, and <m>e^{\phi}</m> may be found in the same
+        way in the case discussed in the preceding foot-notes (see pages 54,<!-- XREF: ch5, page 54 (PDF 78), the footnote there on the case in which the potential energy is a quadratic function of the q's --> 72,<!-- XREF: ch7, page 72 (PDF 96), the footnote there on the same case --> 77,<!-- XREF: ch7, page 77 (PDF 101), the footnote there on the same case --> and
+        79<!-- XREF: ch7, page 79 (PDF 103), the footnote there on the same case -->), in which <m>\dot{\epsilon}_q</m><!-- As printed: a sharp dot stands over the epsilon; probably a stray mark, since the q's quadratic function is epsilon_q. --> is a quadratic function of the <m>q</m>'s, and <m>\Delta_{\dot{q}}</m> independent of the <m>q</m>'s.
+        In this case we have
+        <!-- Displayed on its own lines in the original (four lines); PreTeXt allows no md in a fn. -->
+        <m>\displaystyle V_q = \left(\frac{\Delta_{\dot{q}}}{\Delta_q}\right)^{\frac{1}{2}} \frac{(2\pi)^{\frac{n}{2}} (\epsilon_q - \epsilon_a)^{\frac{n}{2}}}{\Gamma(\frac{1}{2} n + 1)},</m>
+        <m>\displaystyle e^{\phi_q} = \left(\frac{\Delta_{\dot{q}}}{\Delta_q}\right)^{\frac{1}{2}} \frac{(2\pi)^{\frac{n}{2}} (\epsilon_q - \epsilon_a)^{\frac{n}{2} - 1}}{\Gamma(\frac{1}{2} n)},</m>
+        <m>\displaystyle V = \left(\frac{\Delta_{\dot{q}}}{\Delta_q}\right)^{\frac{1}{2}} \frac{(2\pi)^{n} (\epsilon - \epsilon_a)^{n}}{\Gamma(n + 1)},</m>
+        <m>\displaystyle e^{\phi} = \left(\frac{\Delta_{\dot{q}}}{\Delta_q}\right)^{\frac{1}{2}} \frac{(2\pi)^{n} (\epsilon - \epsilon_a)^{n-1}}{\Gamma(n)}.</m></fn>
+    </p>
+    <p>
+        It will be observed that the values of <m>V_p</m> and <m>\phi_p</m> for any
+        given <m>\epsilon_p</m> are independent of the configuration, and even of the
+        nature of the system considered, except with respect to its
+        number of degrees of freedom.
+    </p>
+    <p>
+        Returning to the canonical ensemble, we may express the
+        probability that the kinetic energy of a system of a given
+        configuration, but otherwise unspecified, falls within given
+        limits, by either member of the following equation
+        <!-- Original: (290) -->
+        <md xml:id="ch8-eq-290" number="yes">
+            \int e^{\frac{\psi_p - \epsilon_p}{\Theta} + \phi_p}\, d\epsilon_p = \frac{1}{\Gamma(\frac{1}{2} n)} \int e^{-\frac{\epsilon_p}{\Theta}} \left(\frac{\epsilon_p}{\Theta}\right)^{\frac{n}{2} - 1} d\left(\frac{\epsilon_p}{\Theta}\right).
+        </md>
+        Since this value is independent of the coördinates it also
+        represents the probability that the kinetic energy of an
+        unspecified system of a canonical ensemble falls within the
+        limits. The form of the last integral also shows that the probability
+        that the ratio of the kinetic energy to the modulus
+        <!-- page 94 (PDF 118) -->
+        falls within given limits is independent also of the value of
+        the modulus, being determined entirely by the number of
+        degrees of freedom of the system and the limiting values
+        of the ratio.
+    </p>
+    <p>
+        The average value of any function of the kinetic energy,
+        either for the whole ensemble, or for any particular configuration,
+        is given by
+        <!-- Original: *(291); the footnote mark * is printed before the equation number, and the footnote is attached here, after the display. -->
+        <md xml:id="ch8-eq-291" number="yes">
+            \overline{u} = \frac{1}{\Theta^{\frac{n}{2}}\, \Gamma(\frac{1}{2} n)} \int_0^{\infty} u\, e^{-\frac{\epsilon_p}{\Theta}}\, \epsilon_p^{\frac{n}{2} - 1}\, d\epsilon_p
+        </md>
+        <!-- Original: footnote * on page 94 --><fn xml:id="ch8-fn-7">The corresponding equation for the average value of any function of
+        the potential energy, when this is a quadratic function of the <m>q</m>'s, and <m>\Delta_{\dot{q}}</m> is
+        independent of the <m>q</m>'s, is
+        <!-- Displayed on its own line in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle \overline{u} = \frac{1}{\Theta^{\frac{n}{2}}\, \Gamma(\frac{1}{2} n)} \int_{\epsilon_a}^{\infty} u\, e^{-\frac{\epsilon_q - \epsilon_a}{\Theta}}\, (\epsilon_q - \epsilon_a)^{\frac{n}{2} - 1}\, d\epsilon_q.</m>
+        In the same case, the average value of any function of the (total) energy is
+        given by the equation
+        <!-- Displayed on its own line in the original; PreTeXt allows no md in a fn. -->
+        <!-- As printed: lower limit 0 here, against epsilon_a in the integral before. -->
+        <m>\displaystyle \overline{u} = \frac{1}{\Theta^{n}\, \Gamma(n)} \int_{0}^{\infty} u\, e^{-\frac{\epsilon - \epsilon_a}{\Theta}}\, (\epsilon - \epsilon_a)^{n-1}\, d\epsilon.</m>
+        Hence in this case
+        <!-- Displayed on its own lines in the original (five lines, the last introduced by "and" at the left margin); PreTeXt allows no md in a fn. -->
+        <m>\displaystyle \overline{(\epsilon_q - \epsilon_a)^m} = \frac{\Gamma(m + \frac{1}{2} n)}{\Gamma(\frac{1}{2} n)}\, \Theta^m, \quad \text{if} \quad m + \frac{1}{2} n \gt 0.</m>
+        <m>\displaystyle \overline{(\epsilon - \epsilon_a)^m} = \frac{\Gamma(m + n)}{\Gamma(n)}\, \Theta^m, \quad \text{if} \quad m + n \gt 0.</m>
+        <m>\displaystyle \overline{e^{-\phi_q} V_q} = \overline{e^{-\phi} V} = \Theta,</m>
+        <m>\displaystyle \overline{\frac{d\phi_q}{d\epsilon_q}} = \frac{1}{\Theta}, \quad \text{if} \quad n \gt 2,</m>
+        and
+        <m>\displaystyle \overline{\frac{d\phi}{d\epsilon}} = \frac{1}{\Theta}, \quad \text{if} \quad n \gt 1.</m>
+        If <m>n = 1</m>, <m>e^{\phi} = 2\pi</m> and <m>d\phi/d\epsilon = 0</m> for any value of <m>\epsilon</m>. If <m>n = 2</m>, the case is
+        the same with respect to <m>\phi_q</m>.</fn>
+    </p>
+    <p>
+        Thus:
+        <!-- Original: †(292); the footnote mark † is printed before the equation number, and the footnote is attached here, after the display. -->
+        <md xml:id="ch8-eq-292" number="yes">
+            \overline{\epsilon_p^{\,m}} = \frac{\Gamma(m + \frac{1}{2} n)}{\Gamma(\frac{1}{2} n)}\, \Theta^m, \qquad \text{if} \qquad m + \frac{1}{2} n \gt 0;
+        </md>
+        <!-- Original: footnote † on page 94 --><fn xml:id="ch8-fn-8">This equation has already been proved for positive integral powers of
+        the kinetic energy. See page 77.<!-- XREF: ch7, page 77 (PDF 101), probably the equation for the average of positive integral powers of the kinetic energy there, *(228) --></fn>
+        <!-- Original: (293) -->
+        <md xml:id="ch8-eq-293" number="yes">
+            \overline{V_p} = \frac{\Gamma(n)}{\Gamma(\frac{1}{2} n + 1)\, \Gamma(\frac{1}{2} n)}\, (2\pi\Theta)^{\frac{n}{2}};
+        </md>
+        <!-- page 95 (PDF 119) -->
+        <!-- Original: (294) -->
+        <md xml:id="ch8-eq-294" number="yes">
+            \overline{e^{\phi_p}} = \frac{\Gamma(n - 1)}{[\Gamma(\frac{1}{2} n)]^2}\, (2\pi)^{\frac{n}{2}}\, \Theta^{\frac{n}{2} - 1}, \qquad \text{if} \qquad n \gt 1;
+        </md>
+        <!-- Original: (295) -->
+        <md xml:id="ch8-eq-295" number="yes">
+            \overline{\frac{d\phi_p}{d\epsilon_p}} = \frac{1}{\Theta}, \qquad \text{if} \qquad n \gt 2;
+        </md>
+        <!-- Original: (296) -->
+        <md xml:id="ch8-eq-296" number="yes">
+            \overline{e^{-\phi_p} V_p} = \Theta.
+        </md>
+        If <m>n = 2</m>, <m>e^{\phi_p} = 2\pi</m>, and <m>d\phi_p/d\epsilon_p = 0</m>, for any value of <m>\epsilon_p</m>.
+    </p>
+    <p>
+        The definitions of <m>V</m>, <m>V_q</m>, and <m>V_p</m> give
+        <!-- Original: (297) -->
+        <md xml:id="ch8-eq-297" number="yes">
+            V = \int \int dV_p\, dV_q
+        </md>
+        where the integrations cover all phases for which the energy
+        is less than the limit <m>\epsilon</m>, for which the value of <m>V</m> is sought.
+        This gives
+        <!-- Original: (298) -->
+        <md xml:id="ch8-eq-298" number="yes">
+            V = \int\limits_{V_q=0}^{\epsilon_q=\epsilon} V_p\, dV_q,
+        </md>
+        and
+        <!-- Original: (299) -->
+        <md xml:id="ch8-eq-299" number="yes">
+            e^{\phi} = \frac{dV}{d\epsilon} = \int\limits_{V_q=0}^{\epsilon_q=\epsilon} e^{\phi_p}\, dV_q,
+        </md>
+        where <m>V_p</m> and <m>e^{\phi_p}</m> are connected with <m>V_q</m> by the equation
+        <!-- Original: (300) -->
+        <md xml:id="ch8-eq-300" number="yes">
+            \epsilon_p + \epsilon_q = \text{constant} = \epsilon.
+        </md>
+    </p>
+    <p>
+        If <m>n \gt 2</m>, <m>e^{\phi_p}</m> vanishes at the upper limit, <em>i. e.</em>, for <m>\epsilon_p = 0</m>, and
+        we get by another differentiation
+        <!-- Original: (301) -->
+        <md xml:id="ch8-eq-301" number="yes">
+            e^{\phi} \frac{d\phi}{d\epsilon} = \int\limits_{V_q=0}^{\epsilon_q=\epsilon} e^{\phi_p} \frac{d\phi_p}{d\epsilon_p}\, dV_q.
+        </md>
+        We may also write
+        <!-- Original: (302) -->
+        <md xml:id="ch8-eq-302" number="yes">
+            V = \int\limits_{V_q=0}^{\epsilon_q=\epsilon} V_p\, e^{\phi_q} d\epsilon_q,
+        </md>
+        <!-- Original: (303) -->
+        <md xml:id="ch8-eq-303" number="yes">
+            e^{\phi} = \int\limits_{V_q=0}^{\epsilon_q=\epsilon} e^{\phi_p + \phi_q} d\epsilon_q,
+        </md>
+        <!-- page 96 (PDF 120) -->
+        etc., when <m>V_q</m> is a continuous function of <m>\epsilon_q</m> commencing with
+        the value <m>V_q = 0</m>, or when we choose to attribute to <m>V_q</m> a
+        fictitious continuity commencing with the value zero, as described
+        on <xref ref="ch8-p-continuity" text="custom">page 90</xref>.
+    </p>
+    <p>
+        If we substitute in these equations the values of <m>V_p</m> and <m>e^{\phi_p}</m>
+        which we have found, we get
+        <!-- Original: (304) -->
+        <md xml:id="ch8-eq-304" number="yes">
+            V = \frac{(2\pi)^{\frac{n}{2}}}{\Gamma(\frac{1}{2} n + 1)} \int\limits_{V_q=0}^{\epsilon_q=\epsilon} (\epsilon - \epsilon_q)^{\frac{n}{2}}\, dV_q,
+        </md>
+        <!-- Original: (305) -->
+        <md xml:id="ch8-eq-305" number="yes">
+            e^{\phi} = \frac{(2\pi)^{\frac{n}{2}}}{\Gamma(\frac{n}{2})} \int\limits_{V_q=0}^{\epsilon_q=\epsilon} (\epsilon - \epsilon_q)^{\frac{n}{2} - 1}\, dV_q,
+        </md>
+        where <m>e^{\phi_q}\, d\epsilon_q</m> may be substituted for <m>dV_q</m> in the cases above
+        described. If, therefore, <m>n</m> is known, and <m>V_q</m> as function of
+        <m>\epsilon_q</m>, <m>V</m> and <m>e^{\phi}</m> may be found by quadratures.
+    </p>
+    <p>
+        It appears from these equations that <m>V</m> is always a continuous
+        increasing function of <m>\epsilon</m>, commencing with the value <m>V =
+        0</m>, even when this is not the case with respect to <m>V_q</m> and <m>\epsilon_q</m>.
+        The same is true of <m>e^{\phi}</m>, when <m>n \gt 2</m>, or when <m>n = 2</m> if <m>V_q</m> increases
+        continuously with <m>\epsilon_q</m> from the value <m>V_q = 0</m>.
+    </p>
+    <p>
+        The last equation may be derived from the preceding by
+        differentiation with respect to <m>\epsilon</m>. Successive differentiations
+        give, if <m>h \lt \frac{1}{2} n + 1</m>,
+        <!-- Original: (306) -->
+        <md xml:id="ch8-eq-306" number="yes">
+            \frac{d^h V}{d\epsilon^h} = \int\limits_{V_q=0}^{\epsilon_q=\epsilon} \frac{d^h V_p}{d\epsilon_p^{\,h}}\, dV_q = \frac{(2\pi)^{\frac{n}{2}}}{\Gamma(\frac{1}{2} n + 1 - h)} \int\limits_{V_q=0}^{\epsilon_q=\epsilon} (\epsilon - \epsilon_q)^{\frac{n}{2} - h}\, dV_q.
+        </md>
+        <m>d^h V/d\epsilon^h</m> is therefore positive if <m>h \lt \frac{1}{2} n + 1</m>. It is an increasing
+        function of <m>\epsilon</m>, if <m>h \lt \frac{1}{2} n</m>. If <m>\epsilon</m> is not capable of
+        being diminished without limit, <m>d^h V/d\epsilon^h</m> vanishes for the
+        least possible value of <m>\epsilon</m>, if <m>h \lt \frac{1}{2} n</m>.
+        If <m>n</m> is even,
+        <!-- Original: (307) -->
+        <md xml:id="ch8-eq-307" number="yes">
+            \frac{d^{\frac{n}{2}} V}{d\epsilon^{\frac{n}{2}}} = (2\pi)^{\frac{n}{2}} (V_q)_{\epsilon_q = \epsilon}
+        </md>
+        <!-- page 97 (PDF 121) -->
+        That is, <m>V_q</m> is the same function of <m>\epsilon_q</m>, as <m>\dfrac{1}{(2\pi)^{\frac{n}{2}}}\, \dfrac{d^{\frac{n}{2}} V}{d\epsilon^{\frac{n}{2}}}</m> of <m>\epsilon</m>.
+    </p>
+    <p>
+        When <m>n</m> is large, approximate formulae will be more available.
+        It will be sufficient to indicate the method proposed,
+        without precise discussion of the limits of its applicability or
+        of the degree of its approximation. For the value of <m>e^{\phi}</m> corresponding
+        to any given <m>\epsilon</m>, we have
+        <!-- Original: (308) -->
+        <md xml:id="ch8-eq-308" number="yes">
+            e^{\phi} = \int\limits_{V_q=0}^{\epsilon_q=\epsilon} e^{\phi_p + \phi_q}\, d\epsilon_q = \int_0^{\epsilon} e^{\phi_p + \phi_q}\, d\epsilon_p,
+        </md>
+        where the variables are connected by the equation <xref ref="ch8-eq-300"/>.
+        The maximum value of <m>\phi_p + \phi_q</m> is therefore characterized by
+        the equation
+        <!-- Original: (309) -->
+        <md xml:id="ch8-eq-309" number="yes">
+            \frac{d\phi_p}{d\epsilon_p} = \frac{d\phi_q}{d\epsilon_q}.
+        </md>
+        The values of <m>\epsilon_p</m> and <m>\epsilon_q</m> determined by this maximum we shall
+        distinguish by accents, and mark the corresponding values of
+        functions of <m>\epsilon_p</m> and <m>\epsilon_q</m> in the same way. Now we have by
+        Taylor's theorem
+        <!-- Original: (310) -->
+        <md xml:id="ch8-eq-310" number="yes">
+            \phi_p = \phi_p' + \left(\frac{d\phi_p}{d\epsilon_p}\right)' (\epsilon_p - \epsilon_p') + \left(\frac{d^2\phi_p}{d\epsilon_p^{\,2}}\right)' \frac{(\epsilon_p - \epsilon_p')^2}{2} + \text{etc.}
+        </md>
+        <!-- Original: (311) -->
+        <!-- As printed: the numerator of the last fraction has no square; the 2 above it on the page is written in by a reader, in lighter, reddish ink, higher than the printed square of (310). -->
+        <md xml:id="ch8-eq-311" number="yes">
+            \phi_q = \phi_q' + \left(\frac{d\phi_q}{d\epsilon_q}\right)' (\epsilon_q - \epsilon_q') + \left(\frac{d^2\phi_q}{d\epsilon_q^{\,2}}\right)' \frac{(\epsilon_q - \epsilon_q')}{2} + \text{etc.}
+        </md>
+        If the approximation is sufficient without going beyond the
+        quadratic terms, since by <xref ref="ch8-eq-300"/>
+        <md>
+            \epsilon_p - \epsilon_p' = -(\epsilon_q - \epsilon_q'),
+        </md>
+        we may write
+        <!-- Original: (312) -->
+        <md xml:id="ch8-eq-312" number="yes">
+            e^{\phi} = e^{\phi_p' + \phi_q'} \int_{-\infty}^{+\infty} e^{\left[\left(\frac{d^2\phi_p}{d\epsilon_p^{\,2}}\right)' + \left(\frac{d^2\phi_q}{d\epsilon_q^{\,2}}\right)'\right] \frac{(\epsilon_q - \epsilon_q')^2}{2}}\, d\epsilon_q,
+        </md>
+        where the limits have been made <m>\pm \infty</m> for analytical simplicity.
+        This is allowable when the quantity in the square brackets
+        has a very large negative value, since the part of the integral
+        <!-- page 98 (PDF 122) -->
+        corresponding to other than very small values of <m>\epsilon_q - \epsilon_q'</m> may
+        be regarded as a vanishing quantity.
+    </p>
+    <p>
+        This gives
+        <!-- Original: (313) -->
+        <md xml:id="ch8-eq-313" number="yes">
+            e^{\phi} = e^{\phi_p' + \phi_q'} \left[\frac{-2\pi}{\left(\frac{d^2\phi_p}{d\epsilon_p^{\,2}}\right)' + \left(\frac{d^2\phi_q}{d\epsilon_q^{\,2}}\right)'}\right]^{\frac{1}{2}}
+        </md>
+        or
+        <!-- Original: (314) -->
+        <md xml:id="ch8-eq-314" number="yes">
+            \phi = \phi_p' + \phi_q' + \frac{1}{2} \log (2\pi) - \frac{1}{2} \log \left[-\left(\frac{d^2\phi_p}{d\epsilon_p^{\,2}}\right)' - \left(\frac{d^2\phi_q}{d\epsilon_q^{\,2}}\right)'\right].
+        </md>
+        From this equation, with <xref ref="ch8-eq-289"/>, <xref ref="ch8-eq-300"/> and <xref ref="ch8-eq-309"/>, we may
+        determine the value of <m>\phi</m> corresponding to any given value of
+        <m>\epsilon</m>, when <m>\phi_q</m> is known as function of <m>\epsilon_q</m>.
+    </p>
+    <p>
+        Any two systems may be regarded as together forming a
+        third system. If we have <m>V</m> or <m>\phi</m> given as function of <m>\epsilon</m> for
+        any two systems, we may express by quadratures <m>V</m> and <m>\phi</m> for
+        the system formed by combining the two. If we distinguish
+        by the suffixes <m>(\ )_1</m>, <m>(\ )_2</m>, <m>(\ )_{12}</m> the quantities relating to
+        the three systems, we have easily from the definitions of these
+        quantities
+        <!-- Original: (315) -->
+        <md xml:id="ch8-eq-315" number="yes">
+            V_{12} = \int \int dV_1\, dV_2 = \int V_2\, dV_1 = \int V_1\, dV_2 = \int V_1 e^{\phi_2} d\epsilon_2,
+        </md>
+        <!-- Original: (316) -->
+        <md xml:id="ch8-eq-316" number="yes">
+            e^{\phi_{12}} = \int e^{\phi_2} dV_1 = \int e^{\phi_1} dV_2 = \int e^{\phi_1 + \phi_2} d\epsilon_2,
+        </md>
+        where the double integral is to be taken within the limits
+        <md>
+            V_1 = 0, \quad V_2 = 0, \quad \text{and} \quad \epsilon_1 + \epsilon_2 = \epsilon_{12},
+        </md>
+        and the variables in the single integrals are connected by the
+        last of these equations, while the limits are given by the first
+        two, which characterize the least possible values of <m>\epsilon_1</m> and <m>\epsilon_2</m>
+        respectively.
+    </p>
+    <p>
+        It will be observed that these equations are identical in
+        form with those by which <m>V</m> and <m>\phi</m> are derived from <m>V_p</m> or <m>\phi_p</m>
+        and <m>V_q</m> or <m>\phi_q</m>, except that they do not admit in the general
+        case those transformations which result from substituting for
+        <m>V_p</m> or <m>\phi_p</m> the particular functions which these symbols always
+        represent.
+    </p>
+    <p>
+        <!-- page 99 (PDF 123) -->
+        Similar formulae may be used to derive <m>V_q</m> or <m>\phi_q</m> for the
+        compound system, when one of these quantities is known
+        as function of the potential energy in each of the systems
+        combined.
+    </p>
+    <p>
+        The operation represented by such an equation as
+        <md>
+            e^{\phi_{12}} = \int e^{\phi_1} e^{\phi_2} d\epsilon_1
+        </md>
+        is identical with one of the fundamental operations of the
+        theory of errors, viz., that of finding the probability of an error
+        from the probabilities of partial errors of which it is made up.
+        It admits a simple geometrical illustration.
+    </p>
+    <p>
+        We may take a horizontal line as an axis of abscissas, and lay
+        off <m>\epsilon_1</m> as an abscissa measured to the right of any origin, and
+        erect <m>e^{\phi_1}</m> as a corresponding ordinate, thus determining a certain
+        curve. Again, taking a different origin, we may lay off <m>\epsilon_2</m> as
+        abscissas measured to the left, and determine a second curve by
+        erecting the ordinates <m>e^{\phi_2}</m>. We may suppose the distance between
+        the origins to be <m>\epsilon_{12}</m>, the second origin being to the right
+        if <m>\epsilon_{12}</m> is positive. We may determine a third curve by erecting
+        at every point in the line (between the least values of <m>\epsilon_1</m> and <m>\epsilon_2</m>)
+        an ordinate which represents the product of the two ordinates
+        belonging to the curves already described. The area between
+        this third curve and the axis of abscissas will represent the value
+        of <m>e^{\phi_{12}}</m>. To get the value of this quantity for varying values
+        of <m>\epsilon_{12}</m>, we may suppose the first two curves to be rigidly constructed,
+        and to be capable of being moved independently. We
+        may increase or diminish <m>\epsilon_{12}</m> by moving one of these curves to
+        the right or left. The third curve must be constructed anew
+        for each different value of <m>\epsilon_{12}</m>.
     </p>
 </chapter>

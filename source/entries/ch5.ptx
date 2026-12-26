@@ -2,7 +2,491 @@
 <!-- Original: V. Average values in a canonical ensemble of systems -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Average values in a canonical ensemble of systems</title>
+
+    <!-- page 46 (PDF 70) -->
+    <!-- The heading is printed in capitals, "CHAPTER V." over the title, which ends in a full stop. -->
     <p>
-        Not yet transcribed (printed pages 46-56).
+        In the simple but important case of a system of material
+        points, if we use rectangular coördinates, we have for the
+        product of the differentials of the coördinates
+        <md>
+            dx_1\, dy_1\, dz_1 \ldots dx_\nu\, dy_\nu\, dz_\nu,
+        </md>
+        and for the product of the differentials of the momenta
+        <md>
+            m_1\, d\dot{x}_1\, m_1\, d\dot{y}_1\, m_1\, d\dot{z}_1 \ldots m_\nu\, d\dot{x}_\nu\, m_\nu\, d\dot{y}_\nu\, m_\nu\, d\dot{z}_\nu.
+        </md>
+        The product of these expressions, which represents an element
+        of extension-in-phase, may be briefly written
+        <md>
+            m_1\, d\dot{x}_1 \ldots m_\nu\, d\dot{z}_\nu\, dx_1 \ldots dz_\nu;
+        </md>
+        and the integral
+        <!-- Original: (118) -->
+        <md xml:id="ch5-eq-118" number="yes">
+            \int \ldots \int e^{\frac{\psi-\epsilon}{\Theta}}\, m_1\, d\dot{x}_1 \ldots m_\nu\, d\dot{z}_\nu\, dx_1 \ldots dz_\nu
+        </md>
+        will represent the probability that a system taken at random
+        from an ensemble canonically distributed will fall within any
+        given limits of phase.
+    </p>
+    <p>
+        In this case
+        <!-- Original: (119) -->
+        <md xml:id="ch5-eq-119" number="yes">
+            \epsilon = \epsilon_q + \tfrac{1}{2} m_1 \dot{x}_1^2 \ldots + \tfrac{1}{2} m_\nu \dot{z}_\nu^2,
+        </md>
+        and
+        <!-- Original: (120) -->
+        <md xml:id="ch5-eq-120" number="yes">
+            e^{\frac{\psi-\epsilon}{\Theta}} = e^{\frac{\psi-\epsilon_q}{\Theta}}\, e^{-\frac{m_1\dot{x}_1^2}{2\Theta}} \ldots e^{-\frac{m_\nu\dot{z}_\nu^2}{2\Theta}}.
+        </md>
+    </p>
+    <p>
+        The potential energy (<m>\epsilon_q</m>) is independent of the velocities,
+        and if the limits of integration for the coördinates are independent
+        of the velocities, and the limits of the several velocities
+        are independent of each other as well as of the coördinates,
+        <!-- page 47 (PDF 71) -->
+        the multiple integral may be resolved into the product of
+        integrals
+        <!-- Original: (121) -->
+        <md xml:id="ch5-eq-121" number="yes">
+            \int \ldots \int e^{\frac{\psi-\epsilon_q}{\Theta}}\, dx_1 \ldots dz_\nu \int e^{-\frac{m_1\dot{x}_1^2}{2\Theta}}\, m_1\, d\dot{x}_1 \ldots \int e^{-\frac{m_\nu\dot{z}_\nu^2}{2\Theta}}\, m_\nu\, d\dot{z}_\nu.
+        </md>
+        This shows that the probability that the configuration lies
+        within any given limits is independent of the velocities,
+        and that the probability that any component velocity lies
+        within any given limits is independent of the other component
+        velocities and of the configuration.
+    </p>
+    <p>
+        Since
+        <!-- Original: (122) -->
+        <md xml:id="ch5-eq-122" number="yes">
+            \int_{-\infty}^{+\infty} e^{-\frac{m_1\dot{x}_1^2}{2\Theta}}\, m_1\, d\dot{x}_1 = \sqrt{2\pi m_1 \Theta},
+        </md>
+        and
+        <!-- Original: (123) -->
+        <md xml:id="ch5-eq-123" number="yes">
+            \int_{-\infty}^{+\infty} \tfrac{1}{2} m_1 \dot{x}_1^2\, e^{-\frac{m_1\dot{x}_1^2}{2\Theta}}\, m_1\, d\dot{x}_1 = \sqrt{\tfrac{1}{2} \pi m_1 \Theta^3},
+        </md>
+        the average value of the part of the kinetic energy due to the
+        velocity <m>\dot{x}_1</m>, which is expressed by the quotient of these integrals,
+        is <m>\tfrac{1}{2}\Theta</m>. This is true whether the average is taken for
+        the whole ensemble or for any particular configuration,
+        whether it is taken without reference to the other component
+        velocities, or only those systems are considered in which the
+        other component velocities have particular values or lie
+        within specified limits.
+    </p>
+    <p>
+        The number of coördinates is <m>3\nu</m> or <m>n</m>. We have, therefore,
+        for the average value of the kinetic energy of a system
+        <!-- Original: (124) -->
+        <md xml:id="ch5-eq-124" number="yes">
+            \bar{\epsilon}_p = \tfrac{3}{2} \nu \Theta = \tfrac{1}{2} n \Theta.
+        </md>
+        This is equally true whether we take the average for the whole
+        ensemble, or limit the average to a single configuration.
+    </p>
+    <p>
+        The distribution of the systems with respect to their component
+        velocities follows the <sq>law of errors</sq>; the probability
+        that the value of any component velocity lies within any given
+        limits being represented by the value of the corresponding
+        integral in <xref ref="ch5-eq-121"/> for those limits, divided by <m>(2\pi m \Theta)^{\frac{1}{2}}</m>,
+        <!-- page 48 (PDF 72) -->
+        which is the value of the same integral for infinite limits.
+        Thus the probability that the value of <m>\dot{x}_1</m> lies between any
+        given limits is expressed by
+        <!-- Original: (125) -->
+        <md xml:id="ch5-eq-125" number="yes">
+            \left(\frac{m_1}{2\pi\Theta}\right)^{\frac{1}{2}} \int e^{-\frac{m_1\dot{x}_1^2}{2\Theta}}\, d\dot{x}_1.
+        </md>
+        The expression becomes more simple when the velocity is
+        expressed with reference to the energy involved. If we set
+        <md>
+            s = \left(\frac{m_1}{2\Theta}\right)^{\frac{1}{2}} \dot{x}_1,
+        </md>
+        the probability that <m>s</m> lies between any given limits is
+        expressed by
+        <!-- Original: (126) -->
+        <md xml:id="ch5-eq-126" number="yes">
+            \frac{1}{\sqrt{\pi}} \int e^{-s^2}\, ds.
+        </md>
+        Here <m>s</m> is the ratio of the component velocity to that which
+        would give the energy <m>\Theta</m>; in other words, <m>s^2</m> is the quotient
+        of the energy due to the component velocity divided by <m>\Theta</m>.
+        The distribution with respect to the partial energies due to
+        the component velocities is therefore the same for all the component
+        velocities.
+    </p>
+    <p>
+        The probability that the configuration lies within any given
+        limits is expressed by the value of
+        <!-- Original: (127) -->
+        <!-- The numerator of the exponent of M is filled in and prints like an 8: it is the book's small 3, as (122) requires (three velocity integrals per particle). -->
+        <md xml:id="ch5-eq-127" number="yes">
+            M^{\frac{3}{2}} (2\pi\Theta)^{\frac{3\nu}{2}} \int \ldots \int e^{\frac{\psi-\epsilon_q}{\Theta}}\, dx_1 \ldots dz_\nu
+        </md>
+        for those limits, where <m>M</m> denotes the product of all the
+        masses. This is derived from <xref ref="ch5-eq-121"/> by substitution of the
+        values of the integrals relating to velocities taken for infinite
+        limits.
+    </p>
+    <p>
+        Very similar results may be obtained in the general case of
+        a conservative system of <m>n</m> degrees of freedom. Since <m>\epsilon_p</m> is a
+        homogeneous quadratic function of the <m>p</m>'s, it may be divided
+        into parts by the formula
+        <!-- Original: (128) -->
+        <md xml:id="ch5-eq-128" number="yes">
+            \epsilon_p = \tfrac{1}{2} p_1 \frac{d\epsilon_p}{dp_1} \ldots + \tfrac{1}{2} p_n \frac{d\epsilon_p}{dp_n}
+        </md>
+        <!-- page 49 (PDF 73) -->
+        where <m>\epsilon</m> might be written for <m>\epsilon_p</m> in the differential coefficients
+        without affecting the signification. The average value of the
+        first of these parts, for any given configuration, is expressed
+        by the quotient
+        <!-- Original: (129) -->
+        <md xml:id="ch5-eq-129" number="yes">
+            \frac{\displaystyle\int_{-\infty}^{+\infty} \ldots \int_{-\infty}^{+\infty} \tfrac{1}{2} p_1 \frac{d\epsilon}{dp_1}\, e^{\frac{\psi-\epsilon}{\Theta}}\, dp_1 \ldots dp_n}{\displaystyle\int_{-\infty}^{+\infty} \ldots \int_{-\infty}^{+\infty} e^{\frac{\psi-\epsilon}{\Theta}}\, dp_1 \ldots dp_n}
+        </md>
+        Now we have by integration by parts
+        <!-- Original: (130) -->
+        <md xml:id="ch5-eq-130" number="yes">
+            \int_{-\infty}^{+\infty} p_1 e^{\frac{\psi-\epsilon}{\Theta}} \frac{d\epsilon}{dp_1}\, dp_1 = \Theta \int_{-\infty}^{+\infty} e^{\frac{\psi-\epsilon}{\Theta}}\, dp_1.
+        </md>
+        By substitution of this value, the above quotient reduces to
+        <m>\frac{\Theta}{2}</m>, which is therefore the average value of <m>\tfrac{1}{2} p_1 \frac{d\epsilon}{dp_1}</m> for the
+        given configuration. Since this value is independent of the
+        configuration, it must also be the average for the whole
+        ensemble, as might easily be proved directly. (To make
+        the preceding proof apply directly to the whole ensemble, we
+        have only to write <m>dp_1 \ldots dq_n</m> for <m>dp_1 \ldots dp_n</m> in the multiple
+        integrals.) This gives <m>\tfrac{1}{2} n \Theta</m> for the average value of the
+        whole kinetic energy for any given configuration, or for
+        the whole ensemble, as has already been proved in the case of
+        material points.
+    </p>
+    <p>
+        The mechanical significance of the several parts into which
+        the kinetic energy is divided in equation <xref ref="ch5-eq-128"/> will be apparent
+        if we imagine that by the application of suitable forces
+        (different from those derived from <m>\epsilon_q</m> and so much greater
+        that the latter may be neglected in comparison) the system
+        was brought from rest to the state of motion considered, so
+        rapidly that the configuration was not sensibly altered during
+        the process, and in such a manner also that the ratios of the
+        component velocities were constant in the process. If we
+        write
+        <md>
+            F_1\, dq_1 \ldots + F_n\, dq_n
+        </md>
+        <!-- page 50 (PDF 74) -->
+        for the moment of these forces, we have for the period of their
+        action by equation <xref ref="ch1-eq-3"/>
+        <md>
+            \dot{p}_1 = -\frac{d\epsilon_p}{dq_1} - \frac{d\epsilon_q}{dq_1} + F_1 = -\frac{d\epsilon}{dq_1} + F_1.
+        </md>
+        The work done by the force <m>F_1</m> may be evaluated as follows:
+        <md>
+            \int F_1\, dq_1 = \int \dot{p}_1\, dq_1 + \int \frac{d\epsilon}{dq_1}\, dq_1,
+        </md>
+        where the last term may be cancelled because the configuration
+        does not vary sensibly during the application of the forces.
+        (It will be observed that the other terms contain factors which
+        increase as the time of the action of the forces is diminished.)
+        We have therefore,
+        <!-- Original: (131) -->
+        <!-- The subscript of the second dp is a worn 1, printed small. -->
+        <md xml:id="ch5-eq-131" number="yes">
+            \int F_1\, dq_1 = \int \dot{p}_1 \dot{q}_1\, dt = \int \dot{q}_1\, dp_1 = \frac{\dot{q}_1}{p_1} \int p_1\, dp_1.
+        </md>
+        For since the <m>p</m>'s are linear functions of the <m>\dot{q}</m>'s (with coefficients
+        involving the <m>q</m>'s) the supposed constancy of the <m>q</m>'s and
+        of the ratios of the <m>\dot{q}</m>'s will make the ratio <m>\dot{q}_1 / p_1</m> constant.
+        The last integral is evidently to be taken between the limits
+        zero and the value of <m>p_1</m> in the phase originally considered,
+        and the quantities before the integral sign may be taken as
+        relating to that phase. We have therefore
+        <!-- Original: (132) -->
+        <md xml:id="ch5-eq-132" number="yes">
+            \int F_1\, dq_1 = \tfrac{1}{2} p_1 \dot{q}_1 = \tfrac{1}{2} p_1 \frac{d\epsilon}{dp_1}.
+        </md>
+        That is: the several parts into which the kinetic energy is
+        divided in equation <xref ref="ch5-eq-128"/> represent the amounts of energy
+        communicated to the system by the several forces <m>F_1, \ldots F_n</m>
+        under the conditions mentioned.
+    </p>
+    <p>
+        The following transformation will not only give the value
+        of the average kinetic energy, but will also serve to separate
+        the distribution of the ensemble in configuration from its distribution
+        in velocity.
+    </p>
+    <p>
+        Since <m>2\epsilon_p</m> is a homogeneous quadratic function of the <m>p</m>'s,
+        which is incapable of a negative value, it can always be expressed
+        (and in more than one way) as a sum of squares of
+        <!-- page 51 (PDF 75) -->
+        linear functions of the <m>p</m>'s.<!-- Original: footnote * on page 51 --><fn xml:id="ch5-fn-completing-square">The reduction requires only the repeated application of the process of
+        <sq>completing the square</sq> used in the solution of quadratic equations.</fn> The coefficients in these linear
+        functions, like those in the quadratic function, must be regarded
+        in the general case as functions of the <m>q</m>'s. Let
+        <!-- Original: (133) -->
+        <md xml:id="ch5-eq-133" number="yes">
+            2\epsilon_p = u_1^2 + u_2^2 \ldots + u_n^2
+        </md>
+        where <m>u_1 \ldots u_n</m> are such linear functions of the <m>p</m>'s. If we
+        write
+        <md>
+            \frac{d(p_1 \ldots p_n)}{d(u_1 \ldots u_n)}
+        </md>
+        for the Jacobian or determinant of the differential coefficients
+        of the form <m>dp/du</m>, we may substitute
+        <md>
+            \frac{d(p_1 \ldots p_n)}{d(u_1 \ldots u_n)}\, du_1 \ldots du_n
+        </md>
+        for
+        <md>
+            dp_1 \ldots dp_n
+        </md>
+        under the multiple integral sign in any of our formulæ. It
+        will be observed that this determinant is function of the <m>q</m>'s
+        alone. The sign of such a determinant depends on the relative
+        order of the variables in the numerator and denominator.
+        But since the suffixes of the <m>u</m>'s are only used to distinguish
+        these functions from one another, and no especial relation is
+        supposed between a <m>p</m> and a <m>u</m> which have the same suffix, we
+        may evidently, without loss of generality, suppose the suffixes
+        so applied that the determinant is positive.
+    </p>
+    <p>
+        Since the <m>u</m>'s are linear functions of the <m>p</m>'s, when the integrations
+        are to cover all values of the <m>p</m>'s (for constant <m>q</m>'s)
+        once and only once, they must cover all values of the <m>u</m>'s once
+        and only once, and the limits will be <m>\pm\infty</m> for all the <m>u</m>'s.
+        Without the supposition of the last paragraph the upper limits
+        would not always be <m>+\infty</m>, as is evident on considering the
+        effect of changing the sign of a <m>u</m>. But with the supposition
+        which we have made (that the determinant is always positive)
+        we may make the upper limits <m>+\infty</m> and the lower <m>-\infty</m> for all
+        the <m>u</m>'s. Analogous considerations will apply where the integrations
+        do not cover all values of the <m>p</m>'s and therefore of
+        <!-- page 52 (PDF 76) -->
+        the <m>u</m>'s. The integrals may always be taken from a less to a
+        greater value of a <m>u</m>.
+    </p>
+    <p>
+        The general integral which expresses the fractional part of
+        the ensemble which falls within any given limits of phase is
+        thus reduced to the form
+        <!-- Original: (134) -->
+        <md xml:id="ch5-eq-134" number="yes">
+            \int \ldots \int e^{\frac{\psi-\epsilon_q}{\Theta}}\, \frac{d(p_1 \ldots p_n)}{d(u_1 \ldots u_n)}\, e^{-\frac{u_1^2 \ldots u_n^2}{2\Theta}}\, du_1 \ldots du_n\, dq_1 \ldots dq_n.
+        </md>
+    </p>
+    <p>
+        For the average value of the part of the kinetic energy
+        which is represented by <m>\tfrac{1}{2} u_1^2</m>, whether the average is taken
+        for the whole ensemble, or for a given configuration, we have
+        therefore
+        <!-- Original: (135) -->
+        <md xml:id="ch5-eq-135" number="yes">
+            \tfrac{1}{2} \bar{u}_1^2 = \frac{\displaystyle\int_{-\infty}^{+\infty} \tfrac{1}{2} u_1^2 e^{-\frac{u_1^2}{2\Theta}}\, du_1}{\displaystyle\int_{-\infty}^{+\infty} e^{-\frac{u_1^2}{2\Theta}}\, du_1} = \frac{(\frac{1}{2}\pi\Theta^3)^{\frac{1}{2}}}{(2\pi\Theta)^{\frac{1}{2}}} = \frac{\Theta}{2},
+        </md>
+        and for the average of the whole kinetic energy, <m>\tfrac{1}{2} n\Theta</m>, as
+        before.
+    </p>
+    <p>
+        The fractional part of the ensemble which lies within any
+        given limits of <em>configuration</em>, is found by integrating <xref ref="ch5-eq-134"/>
+        with respect to the <m>u</m>'s from <m>-\infty</m> to <m>+\infty</m>. This gives
+        <!-- Original: (136) -->
+        <md xml:id="ch5-eq-136" number="yes">
+            (2\pi\Theta)^{\frac{n}{2}} \int \ldots \int e^{\frac{\psi-\epsilon_q}{\Theta}}\, \frac{d(p_1 \ldots p_n)}{d(u_1 \ldots u_n)}\, dq_1 \ldots dq_n
+        </md>
+        which shows that the value of the Jacobian is independent of
+        the manner in which <m>2\epsilon_p</m> is divided into a sum of squares.
+        We may verify this directly, and at the same time obtain a
+        more convenient expression for the Jacobian, as follows.
+    </p>
+    <p>
+        It will be observed that since the <m>u</m>'s are linear functions of
+        the <m>p</m>'s, and the <m>p</m>'s linear functions of the <m>\dot{q}</m>'s, the <m>u</m>'s will be
+        linear functions of the <m>\dot{q}</m>'s, so that a differential coefficient of
+        the form <m>du/d\dot{q}</m> will be independent of the <m>\dot{q}</m>'s, and function of
+        the <m>q</m>'s alone. Let us write <m>dp_x/du_y</m> for the general element
+        of the Jacobian determinant. We have
+        <!-- page 53 (PDF 77) -->
+        <!-- Original: (137), the number on the second line only -->
+        <md>
+            <mrow number="no">\frac{dp_x}{du_y} \amp = \frac{d}{du_y}\, \frac{d\epsilon}{d\dot{q}_x} = \frac{d}{du_y} \sum_{r=1}^{r=n} \frac{d\epsilon}{du_r}\, \frac{du_r}{d\dot{q}_x}</mrow>
+            <mrow xml:id="ch5-eq-137" number="yes">\amp = \sum_{r=1}^{r=n} \left(\frac{d^2\epsilon}{du_y\, du_r}\, \frac{du_r}{d\dot{q}_x}\right) = \frac{d}{d\dot{q}_x}\, \frac{d\epsilon}{du_y} = \frac{du_y}{d\dot{q}_x}</mrow>
+        </md>
+    </p>
+    <p>
+        Therefore
+        <!-- Original: (138) -->
+        <!-- As printed: a comma where the subscript 1 is expected after p, u and the dotted q, here and in (139) and (140). -->
+        <md xml:id="ch5-eq-138" number="yes">
+            \frac{d(p, \ldots p_n)}{d(u, \ldots u_n)} = \frac{d(u, \ldots u_n)}{d(\dot{q}, \ldots \dot{q}_n)}
+        </md>
+        and
+        <!-- Original: (139) -->
+        <md xml:id="ch5-eq-139" number="yes">
+            \left(\frac{d(p, \ldots p_n)}{d(u, \ldots u_n)}\right)^2 = \left(\frac{d(u, \ldots u_n)}{d(\dot{q}, \ldots \dot{q}_n)}\right)^2 = \frac{d(p, \ldots p_n)}{d(\dot{q}, \ldots \dot{q}_n)}
+        </md>
+    </p>
+    <p>
+        These determinants are all functions of the <m>q</m>'s alone.<!-- Original: footnote * on page 53 --><fn xml:id="ch5-fn-linear-relation">It will be observed that the proof of <xref ref="ch5-eq-137"/> depends on the <em>linear</em> relation
+        between the <m>u</m>'s and <m>\dot{q}</m>'s, which makes <m>\frac{du_r}{d\dot{q}_x}</m> constant with respect to the differentiations
+        here considered. Compare note on p. 12.<!-- XREF: ch1, (27), page 12 (PDF 36), the footnote on the form of the equation in (27) and the linear relation between the Q-dots and the p's --></fn> The
+        last is evidently the Hessian or determinant formed of the
+        second differential coefficients of the kinetic energy with respect
+        to <m>\dot{q}_1, \ldots \dot{q}_n</m>. We shall denote it by <m>\Delta_{\dot{q}}</m>. The reciprocal
+        determinant
+        <md>
+            \frac{d(\dot{q}_1 \ldots \dot{q}_n)}{d(p_1 \ldots p_n)},
+        </md>
+        which is the Hessian of the kinetic energy regarded as function
+        of the <m>p</m>'s, we shall denote by <m>\Delta_p</m>.
+    </p>
+    <p>
+        If we set
+        <!-- Original: (140), the number on the second line only -->
+        <md>
+            <mrow number="no">e^{-\frac{\psi_p}{\Theta}} \amp = \int\limits_{-\infty}^{+\infty} \ldots \int\limits_{-\infty}^{+\infty} e^{-\frac{\epsilon_p}{\Theta}}\, \Delta_p^{\frac{1}{2}}\, dp, \ldots dp_n</mrow>
+            <mrow xml:id="ch5-eq-140" number="yes">\amp = \int\limits_{-\infty}^{+\infty} \ldots \int\limits_{-\infty}^{+\infty} e^{\frac{-u_1^2 \ldots -u_n^2}{2\Theta}}\, du_1 \ldots du_n = (2\pi\Theta)^{\frac{n}{2}},</mrow>
+        </md>
+        and
+        <!-- Original: (141) -->
+        <md xml:id="ch5-eq-141" number="yes">
+            \psi_q = \psi - \psi_p,
+        </md>
+        <!-- page 54 (PDF 78) -->
+        the fractional part of the ensemble which lies within any
+        given limits of configuration <xref ref="ch5-eq-136"/> may be written
+        <!-- Original: (142) -->
+        <md xml:id="ch5-eq-142" number="yes">
+            \int \ldots \int e^{\frac{\psi_q-\epsilon_q}{\Theta}}\, \Delta_{\dot{q}}^{\frac{1}{2}}\, dq_1 \ldots dq_n,
+        </md>
+        where the constant <m>\psi_q</m> may be determined by the condition
+        that the integral extended over all configurations has the value
+        unity.<!-- Original: footnote * on page 54, continued on page 55 --><fn xml:id="ch5-fn-quadratic-potential">In the simple but important case in which <m>\Delta_{\dot{q}}</m> is independent of the <m>q</m>'s,
+        and <m>\epsilon_q</m> a quadratic function of the <m>q</m>'s, if we write <m>\epsilon_a</m> for the least value of <m>\epsilon_q</m>
+        (or of <m>\epsilon</m>) consistent with the given values of the external coördinates, the
+        equation determining <m>\psi_q</m> may be written
+        <!-- Displayed on its own line in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle e^{\frac{\epsilon_a-\psi_q}{\Theta}} = \Delta_{\dot{q}}^{\frac{1}{2}} \int\limits_{-\infty}^{+\infty} \ldots \int\limits_{-\infty}^{+\infty} e^{-\frac{(\epsilon_q-\epsilon_a)}{\Theta}}\, dq_1 \ldots dq_n.</m>
+        If we denote by <m>q_1', \ldots q_n'</m> the values of <m>q_1, \ldots q_n</m> which give <m>\epsilon_q</m> its least value
+        <m>\epsilon_a</m>, it is evident that <m>\epsilon_q - \epsilon_a</m> is a homogenous quadratic function of the differences
+        <m>q_1 - q_1'</m>, etc., and that <m>dq_1, \ldots dq_n</m> may be regarded as the differentials
+        of these differences. The evaluation of this integral is therefore analytically
+        similar to that of the integral
+        <!-- Displayed on its own line in the original. -->
+        <m>\displaystyle \int\limits_{-\infty}^{+\infty} \ldots \int\limits_{-\infty}^{+\infty} e^{-\frac{\epsilon_p}{\Theta}}\, dp_1 \ldots dp_n,</m>
+        for which we have found the value <m>\Delta_p^{-\frac{1}{2}} (2\pi\Theta)^{\frac{n}{2}}</m>. By the same method, or
+        by analogy, we get
+        <!-- Displayed on its own line in the original. -->
+        <m>\displaystyle e^{\frac{\epsilon_a-\psi_q}{\Theta}} = \left(\frac{\Delta_{\dot{q}}}{\Delta_q}\right)^{\frac{1}{2}} (2\pi\Theta)^{\frac{n}{2}},</m>
+        where <m>\Delta_q</m> is the Hessian of the potential energy as function of the <m>q</m>'s. It
+        will be observed that <m>\Delta_q</m> depends on the forces of the system and is independent
+        of the masses, while <m>\Delta_{\dot{q}}</m> or its reciprocal <m>\Delta_p</m> depends on the masses and
+        is independent of the forces. While each Hessian depends on the system of
+        coördinates employed, the ratio <m>\Delta_q/\Delta_{\dot{q}}</m> is the same for all systems.
+        <!-- New paragraph in the original. -->
+        Multiplying the last equation by <xref ref="ch5-eq-140"/>, we have
+        <!-- Displayed on its own line in the original. -->
+        <m>\displaystyle e^{\frac{\epsilon_a-\psi}{\Theta}} = \left(\frac{\Delta_{\dot{q}}}{\Delta_q}\right)^{\frac{1}{2}} (2\pi\Theta)^{n}.</m>
+        <!-- New paragraph in the original. -->
+        For the average value of the potential energy, we have
+        <!-- Displayed on its own line in the original. -->
+        <m>\displaystyle \bar{\epsilon}_q - \epsilon_a = \frac{\displaystyle\int\limits_{-\infty}^{+\infty} \ldots \int\limits_{-\infty}^{+\infty} (\epsilon_q - \epsilon_a)\, e^{-\frac{\epsilon_q-\epsilon_a}{\Theta}}\, dq_1 \ldots dq_n}{\displaystyle\int\limits_{-\infty}^{+\infty} \ldots \int\limits_{-\infty}^{+\infty} e^{-\frac{\epsilon_q-\epsilon_a}{\Theta}}\, dq_1 \ldots dq_n}.</m>
+        <!-- The footnote continues at the foot of page 55 (PDF 79), without a new paragraph. -->
+        The evaluation of this expression is similar to that of
+        <!-- Displayed on its own line in the original. -->
+        <m>\displaystyle \frac{\displaystyle\int\limits_{-\infty}^{+\infty} \ldots \int\limits_{-\infty}^{+\infty} \epsilon_p\, e^{-\frac{\epsilon_p}{\Theta}}\, dp_1 \ldots dp_n}{\displaystyle\int\limits_{-\infty}^{+\infty} \ldots \int\limits_{-\infty}^{+\infty} e^{-\frac{\epsilon_p}{\Theta}}\, dp_1 \ldots dp_n}</m>
+        which expresses the average value of the kinetic energy, and for which we
+        have found the value <m>\frac{1}{2} n\Theta</m>. We have accordingly
+        <!-- Displayed on its own line in the original. -->
+        <m>\displaystyle \bar{\epsilon}_q - \epsilon_a = \frac{1}{2} n\Theta.</m>
+        <!-- New paragraph in the original. -->
+        Adding the equation
+        <!-- Displayed on its own line in the original. -->
+        <m>\displaystyle \bar{\epsilon}_p = \frac{1}{2} n\Theta,</m>
+        we have
+        <!-- Displayed on its own line in the original. -->
+        <m>\displaystyle \bar{\epsilon} - \epsilon_a = n\Theta.</m></fn>
+    </p>
+    <!-- page 55 (PDF 79) -->
+    <p>
+        When an ensemble of systems is distributed in <em>configuration</em>
+        in the manner indicated in this formula, <em>i. e.</em>, when its
+        distribution in configuration is the same as that of an ensemble
+        canonically distributed in phase, we shall say, without
+        any reference to its velocities, that it is <em>canonically distributed
+        in configuration</em>.
+    </p>
+    <!-- A reader's pencil mark in the right margin of PDF 79 is not transcribed. -->
+    <p>
+        For any given configuration, the fractional part of the
+        systems which lie within any given limits of velocity is
+        represented by the quotient of the multiple integral
+        <md>
+            \int \ldots \int e^{-\frac{\epsilon_p}{\Theta}}\, dp_1 \ldots dp_n,
+        </md>
+        or its equivalent
+        <md>
+            \int \ldots \int e^{\frac{-u_1^2 \ldots -u_n^2}{2\Theta}}\, \Delta_{\dot{q}}^{\frac{1}{2}}\, du_1 \ldots du_n,
+        </md>
+        taken within those limits divided by the value of the same
+        integral for the limits <m>\pm\infty</m>. But the value of the second
+        multiple integral for the limits <m>\pm\infty</m> is evidently
+        <md>
+            \Delta_{\dot{q}}^{\frac{1}{2}} (2\pi\Theta)^{\frac{n}{2}}.
+        </md>
+        We may therefore write
+        <!-- Original: (143) -->
+        <md xml:id="ch5-eq-143" number="yes">
+            \int \ldots \int e^{\frac{\psi_p-\epsilon_p}{\Theta}}\, du_1 \ldots du_n,
+        </md>
+        <!-- page 56 (PDF 80) -->
+        or
+        <!-- Original: (144) -->
+        <md xml:id="ch5-eq-144" number="yes">
+            \int \ldots \int e^{\frac{\psi_p-\epsilon_p}{\Theta}}\, \Delta_p^{\frac{1}{2}}\, dp_1 \ldots dp_n,
+        </md>
+        or again
+        <!-- Original: (145) -->
+        <md xml:id="ch5-eq-145" number="yes">
+            \int \ldots \int e^{\frac{\psi_p-\epsilon_p}{\Theta}}\, \Delta_{\dot{q}}^{\frac{1}{2}}\, d\dot{q}_1 \ldots d\dot{q}_n,
+        </md>
+        for the fractional part of the systems of any given configuration
+        which lie within given limits of velocity.
+    </p>
+    <p>
+        When systems are distributed in velocity according to these
+        formulae, <em>i. e.</em>, when the distribution in velocity is like that in
+        an ensemble which is canonically distributed in phase, we
+        shall say that they are <em>canonically distributed in velocity</em>.
+    </p>
+    <!-- Two reader's pencil strokes in the left margin of PDF 80 are not transcribed. -->
+    <p>
+        The fractional part of the whole ensemble which falls
+        within any given limits of phase, which we have before
+        expressed in the form
+        <!-- Original: (146) -->
+        <md xml:id="ch5-eq-146" number="yes">
+            \int \ldots \int e^{\frac{\psi-\epsilon}{\Theta}}\, dp_1 \ldots dp_n\, dq_1 \ldots dq_n,
+        </md>
+        may also be expressed in the form
+        <!-- Original: (147) -->
+        <!-- A faint speck above and right of the last q; read as the undotted dq_n of the coördinates. -->
+        <md xml:id="ch5-eq-147" number="yes">
+            \int \ldots \int e^{\frac{\psi-\epsilon}{\Theta}}\, \Delta_{\dot{q}}\, d\dot{q}_1 \ldots d\dot{q}_n\, dq_1 \ldots dq_n.
+        </md>
     </p>
 </chapter>

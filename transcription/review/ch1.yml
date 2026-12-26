@@ -1,0 +1,10 @@
+entry: ch1
+decisions:
+  - pdf_page: 42
+    where: "unnumbered display after (45): P' ∫…∫ dp_1' … dq_n'' = P' ∫…∫ dp_1'' … dq_n''"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed: after dq_n there are two accents. The second is as dark and as sharp as the type, and the reader's pencil loop starts at it and ends at the right-hand P'. That is a proofreader's transposition mark: move the accent from dq_n'' to P', making dq_n' = ... P''. So the mark itself shows that the second accent is printed, and the page has the accent transposed. The transcription keeps the misprint as printed (dq_n'' and P'), with a comment, as the conventions require."
+summary: "One finding, a low-confidence accent on PDF 42. The zoom settles it: the doubled accent on dq_n is printed (a reader's pencil loop marks it to be moved to the right-hand P'), so the transcription, which keeps the misprint with a comment, is already right. No changes to the entry."

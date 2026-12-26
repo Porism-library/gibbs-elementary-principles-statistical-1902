@@ -2,7 +2,817 @@
 <!-- Original: I. General notions. The principle of conservation of extension-in-phase -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>General notions. The principle of conservation of extension-in-phase</title>
+
+    <!-- page 3 (PDF 27) -->
+    <!-- The page heads the chapter with the book's title, ELEMENTARY PRINCIPLES IN STATISTICAL MECHANICS, not transcribed. -->
     <p>
-        Not yet transcribed (printed pages 3-19).
+        We shall use Hamilton's form of the equations of motion for
+        a system of <m>n</m> degrees of freedom, writing <m>q_1, \ldots q_n</m> for the
+        (generalized) coördinates, <m>\dot{q}_1, \ldots \dot{q}_n</m> for the (generalized) velocities,
+        and
+        <!-- Original: (1) -->
+        <md xml:id="ch1-eq-1" number="yes">
+            F_1\, dq_1 + F_2\, dq_2 \ldots + F_n\, dq_n
+        </md>
+        for the moment of the forces. We shall call the quantities
+        <m>F_1, \ldots F_n</m> the (generalized) forces, and the quantities <m>p_1 \ldots p_n</m>,
+        defined by the equations
+        <!-- Original: (2) -->
+        <md xml:id="ch1-eq-2" number="yes">
+            p_1 = \frac{d\epsilon_p}{d\dot{q}_1}, \quad p_2 = \frac{d\epsilon_p}{d\dot{q}_2}, \quad \text{etc.},
+        </md>
+        where <m>\epsilon_p</m> denotes the kinetic energy of the system, the (generalized)
+        momenta. The kinetic energy is here regarded as
+        a function of the velocities and coördinates. We shall usually
+        regard it as a function of the momenta and coördinates,<!-- Original: footnote * -->
+        <fn>The use of the momenta instead of the velocities as independent variables
+        is the characteristic of Hamilton's method which gives his equations of motion
+        their remarkable degree of simplicity. We shall find that the fundamental
+        notions of statistical mechanics are most easily defined, and are expressed in
+        the most simple form, when the momenta with the coördinates are used to
+        describe the state of a system.</fn>
+        and on this account we denote it by <m>\epsilon_p</m>. This will not prevent
+        us from occasionally using formulæ like <xref ref="ch1-eq-2"/>, where it is
+        sufficiently evident the kinetic energy is regarded as function
+        of the <m>\dot{q}</m>'s and <m>q</m>'s. But in expressions like <m>d\epsilon_p/dq_1</m>, where the
+        denominator does not determine the question, the kinetic
+        <!-- page 4 (PDF 28) -->
+        energy is always to be treated in the differentiation as function
+        of the <m>p</m>'s and <m>q</m>'s.
+    </p>
+    <p>
+        We have then
+        <!-- Original: (3) -->
+        <md xml:id="ch1-eq-3" number="yes">
+            \dot{q}_1 = \frac{d\epsilon_p}{dp_1}, \quad \dot{p}_1 = -\frac{d\epsilon_p}{dq_1} + F_1, \quad \text{etc.}
+        </md>
+    </p>
+    <p>
+        These equations will hold for any forces whatever. If the
+        forces are conservative, in other words, if the expression <xref ref="ch1-eq-1"/>
+        is an exact differential, we may set
+        <!-- Original: (4) -->
+        <md xml:id="ch1-eq-4" number="yes">
+            F_1 = -\frac{d\epsilon_q}{dq_1}, \quad F_2 = -\frac{d\epsilon_q}{dq_2}, \quad \text{etc.},
+        </md>
+        where <m>\epsilon_q</m> is a function of the coördinates which we shall call
+        the potential energy of the system. If we write <m>\epsilon</m> for the
+        total energy, we shall have
+        <!-- Original: (5) -->
+        <md xml:id="ch1-eq-5" number="yes">
+            \epsilon = \epsilon_p + \epsilon_q,
+        </md>
+        and equations <xref ref="ch1-eq-3"/> may be written
+        <!-- Original: (6) -->
+        <md xml:id="ch1-eq-6" number="yes">
+            \dot{q}_1 = \frac{d\epsilon}{dp_1}, \quad \dot{p}_1 = -\frac{d\epsilon}{dq_1}, \quad \text{etc.}
+        </md>
+    </p>
+    <p>
+        The potential energy (<m>\epsilon_q</m>) may depend on other variables
+        beside the coördinates <m>q_1 \ldots q_n</m>. We shall often suppose it to
+        depend in part on coördinates of external bodies, which we
+        shall denote by <m>a_1</m>, <m>a_2</m>, etc. We shall then have for the complete
+        value of the differential of the potential energy<!-- Original: footnote * -->
+        <fn>It will be observed, that although we call <m>\epsilon_q</m> the potential energy of the
+        system which we are considering, it is really so defined as to include that
+        energy which might be described as mutual to that system and external
+        bodies.</fn>
+        <!-- Original: (7) -->
+        <!-- The page prints two dots between the first two terms (F_1 dq_1 .. - F_n dq_n), probably a worn third dot: set as \ldots. -->
+        <md xml:id="ch1-eq-7" number="yes">
+            d\epsilon_q = -F_1\, dq_1 \ldots - F_n\, dq_n - A_1\, da_1 - A_2\, da_2 - \text{etc.},
+        </md>
+        where <m>A_1</m>, <m>A_2</m>, etc., represent forces (in the generalized sense)
+        exerted by the system on external bodies. For the total energy
+        (<m>\epsilon</m>) we shall have
+        <!-- Original: (8) -->
+        <md>
+            <mrow number="no">d\epsilon = \dot{q}_1\, dp_1 \ldots + \dot{q}_n\, dp_n - \dot{p}_1\, dq_1 \ldots</mrow>
+            <mrow xml:id="ch1-eq-8" number="yes">\qquad - \dot{p}_n\, dq_n - A_1\, da_1 - A_2\, da_2 - \text{etc.}</mrow>
+        </md>
+    </p>
+    <p>
+        It will be observed that the kinetic energy (<m>\epsilon_p</m>) in the
+        most general case is a quadratic function of the <m>p</m>'s (or <m>\dot{q}</m>'s)
+        <!-- page 5 (PDF 29) -->
+        involving also the <m>q</m>'s but not the <m>a</m>'s; that the potential energy,
+        when it exists, is function of the <m>q</m>'s and <m>a</m>'s; and that the
+        total energy, when it exists, is function of the <m>p</m>'s (or <m>\dot{q}</m>'s), the
+        <m>q</m>'s, and the <m>a</m>'s. In expressions like <m>d\epsilon/dq_1</m>, the <m>p</m>'s, and not
+        the <m>\dot{q}</m>'s, are to be taken as independent variables, as has already
+        been stated with respect to the kinetic energy.
+    </p>
+    <p>
+        Let us imagine a great number of independent systems,
+        identical in nature, but differing in phase, that is, in their
+        condition with respect to configuration and velocity. The
+        forces are supposed to be determined for every system by the
+        same law, being functions of the coördinates of the system
+        <m>q_1, \ldots q_n</m>, either alone or with the coördinates <m>a_1</m>, <m>a_2</m>, etc. of
+        certain external bodies. It is not necessary that they should
+        be derivable from a force-function. The external coördinates
+        <m>a_1</m>, <m>a_2</m>, etc. may vary with the time, but at any given time
+        have fixed values. In this they differ from the internal
+        coördinates <m>q_1, \ldots q_n</m>, which at the same time have different
+        values in the different systems considered.
+    </p>
+    <p>
+        Let us especially consider the number of systems which at a
+        given instant fall within specified limits of phase, viz., those
+        for which
+        <!-- Original: (9) -->
+        <md xml:id="ch1-eq-9" number="yes">
+            \left.\begin{array}{ll}
+            p_1' \lt p_1 \lt p_1'', \qquad\qquad \amp q_1' \lt q_1 \lt q_1'', \\
+            p_2' \lt p_2 \lt p_2'', \amp q_2' \lt q_2 \lt q_2'', \\
+            \quad \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot \amp \quad \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot \\
+            p_n' \lt p_n \lt p_n'', \amp q_n' \lt q_n \lt q_n'',
+            \end{array}\right\}
+        </md>
+        the accented letters denoting constants. We shall suppose
+        the differences <m>p_1'' - p_1'</m>, <m>q_1'' - q_1'</m>, etc. to be infinitesimal, and
+        that the systems are distributed in phase in some continuous
+        manner,<!-- Original: footnote * -->
+        <fn>In strictness, a finite number of systems cannot be distributed continuously
+        in phase. But by increasing indefinitely the number of systems, we
+        may approximate to a continuous law of distribution, such as is here
+        described. To avoid tedious circumlocution, language like the above may
+        be allowed, although wanting in precision of expression, when the sense in
+        which it is to be taken appears sufficiently clear.</fn>
+        so that the number having phases within the limits
+        specified may be represented by
+        <!-- Original: (10) -->
+        <md xml:id="ch1-eq-10" number="yes">
+            D\, (p_1'' - p_1') \ldots (p_n'' - p_n')\, (q_1'' - q_1') \ldots (q_n'' - q_n'),
+        </md>
+        <!-- page 6 (PDF 30) -->
+        or more briefly by
+        <!-- Original: (11) -->
+        <md xml:id="ch1-eq-11" number="yes">
+            D\, dp_1 \ldots dp_n\, dq_1 \ldots dq_n,
+        </md>
+        where <m>D</m> is a function of the <m>p</m>'s and <m>q</m>'s and in general of <m>t</m> also,
+        for as time goes on, and the individual systems change their
+        phases, the distribution of the ensemble in phase will in general
+        vary. In special cases, the distribution in phase will
+        remain unchanged. These are cases of <em>statistical equilibrium.</em>
+    </p>
+    <p>
+        If we regard all possible phases as forming a sort of extension
+        of <m>2\,n</m> dimensions, we may regard the product of differentials
+        in <xref ref="ch1-eq-11"/> as expressing an element of this extension, and
+        <m>D</m> as expressing the density of the systems in that element.
+        We shall call the product
+        <!-- Original: (12) -->
+        <md xml:id="ch1-eq-12" number="yes">
+            dp_1 \ldots dp_n\, dq_1 \ldots dq_n
+        </md>
+        an element of <em>extension-in-phase</em>, and <m>D</m> the <em>density-in-phase</em>
+        of the systems.
+    </p>
+    <p>
+        It is evident that the changes which take place in the density
+        of the systems in any given element of extension-in-phase
+        will depend on the dynamical nature of the systems
+        and their distribution in phase at the time considered.
+    </p>
+    <p>
+        In the case of conservative systems, with which we shall be
+        principally concerned, their dynamical nature is completely
+        determined by the function which expresses the energy (<m>\epsilon</m>) in
+        terms of the <m>p</m>'s, <m>q</m>'s, and <m>a</m>'s (a function supposed identical
+        for all the systems); in the more general case which we are
+        considering, the dynamical nature of the systems is determined
+        by the functions which express the kinetic energy (<m>\epsilon_p</m>)
+        in terms of the <m>p</m>'s and <m>q</m>'s, and the forces in terms of the
+        <m>q</m>'s and <m>a</m>'s. The distribution in phase is expressed for the
+        time considered by <m>D</m> as function of the <m>p</m>'s and <m>q</m>'s. To find
+        the value of <m>dD/dt</m> for the specified element of extension-in-phase,
+        we observe that the number of systems within the
+        limits can only be varied by systems passing the limits, which
+        may take place in <m>4\,n</m> different ways, viz., by the <m>p_1</m> of a system
+        passing the limit <m>p_1'</m>, or the limit <m>p_1''</m>, or by the <m>q_1</m> of a
+        system passing the limit <m>q_1'</m>, or the limit <m>q_1''</m>, etc. Let us
+        consider these cases separately.
+    </p>
+    <!-- page 7 (PDF 31) -->
+    <p>
+        In the first place, let us consider the number of systems
+        which in the time <m>dt</m> pass into or out of the specified element
+        by <m>p_1</m> passing the limit <m>p_1'</m>. It will be convenient, and it is
+        evidently allowable, to suppose <m>dt</m> so small that the quantities
+        <m>\dot{p}_1\, dt</m>, <m>\dot{q}_1\, dt</m>, etc., which represent the increments of <m>p_1</m>, <m>q_1</m>, etc.,
+        in the time <m>dt</m> shall be infinitely small in comparison with
+        the infinitesimal differences <m>p_1'' - p_1'</m>, <m>q_1'' - q_1'</m>, etc., which determine
+        the magnitude of the element of extension-in-phase.
+        The systems for which <m>p_1</m> passes the limit <m>p_1'</m> in the interval
+        <m>dt</m> are those for which at the commencement of this interval
+        the value of <m>p_1</m> lies between <m>p_1'</m> and <m>p_1' - \dot{p}_1\, dt</m>, as is evident
+        if we consider separately the cases in which <m>\dot{p}_1</m> is positive and
+        negative. Those systems for which <m>p_1</m> lies between these
+        limits, and the other <m>p</m>'s and <m>q</m>'s between the limits specified in
+        <xref ref="ch1-eq-9"/>, will therefore pass into or out of the element considered
+        according as <m>\dot{p}</m> is positive or negative, unless indeed they also
+        pass some other limit specified in <xref ref="ch1-eq-9"/> during the same interval
+        of time. But the number which pass any two of these
+        limits will be represented by an expression containing the
+        square of <m>dt</m> as a factor, and is evidently negligible, when <m>dt</m>
+        is sufficiently small, compared with the number which we are
+        seeking to evaluate, and which (with neglect of terms containing
+        <m>dt^2</m>) may be found by substituting <m>\dot{p}_1\, dt</m> for <m>p_1'' - p_1'</m> in
+        <!-- The n of "in" is broken on the page and reads like "ir". -->
+        <xref ref="ch1-eq-10"/> or for <m>dp_1</m> in <xref ref="ch1-eq-11"/>.
+    </p>
+    <p>
+        The expression
+        <!-- Original: (13) -->
+        <md xml:id="ch1-eq-13" number="yes">
+            D\, \dot{p}_1\, dt\, dp_2 \ldots dp_n\, dq_1 \ldots dq_n
+        </md>
+        will therefore represent, according as it is positive or negative,
+        the increase or decrease of the number of systems within the
+        given limits which is due to systems passing the limit <m>p_1'</m>. A
+        similar expression, in which however <m>D</m> and <m>\dot{p}</m> will have
+        slightly different values (being determined for <m>p_1''</m> instead of
+        <m>p_1'</m>), will represent the decrease or increase of the number of
+        systems due to the passing of the limit <m>p_1''</m>. The difference
+        of the two expressions, or
+        <!-- Original: (14) -->
+        <md xml:id="ch1-eq-14" number="yes">
+            \frac{d(D\, \dot{p}_1)}{dp_1}\, dp_1 \ldots dp_n\, dq_1 \ldots dq_n\, dt
+        </md>
+        <!-- page 8 (PDF 32) -->
+        will represent algebraically the decrease of the number of
+        systems within the limits due to systems passing the limits <m>p_1'</m>
+        and <m>p_1''</m>.
+    </p>
+    <p>
+        The decrease in the number of systems within the limits
+        due to systems passing the limits <m>q_1'</m> and <m>q_1''</m> may be found in
+        the same way. This will give
+        <!-- Original: (15) -->
+        <md xml:id="ch1-eq-15" number="yes">
+            \left(\frac{d(D\, \dot{p}_1)}{dp_1} + \frac{d(D\, \dot{q}_1)}{dq_1}\right) dp_1 \ldots dp_n\, dq_1 \ldots dq_n\, dt
+        </md>
+        for the decrease due to passing the four limits <m>p_1'</m>, <m>p_1''</m>, <m>q_1'</m>, <m>q_1''</m>.
+        But since the equations of motion <xref ref="ch1-eq-3"/> give
+        <!-- Original: (16) -->
+        <md xml:id="ch1-eq-16" number="yes">
+            \frac{d\dot{p}_1}{dp_1} + \frac{d\dot{q}_1}{dq_1} = 0,
+        </md>
+        the expression reduces to
+        <!-- Original: (17) -->
+        <md xml:id="ch1-eq-17" number="yes">
+            \left(\frac{dD}{dp_1}\, \dot{p}_1 + \frac{dD}{dq_1}\, \dot{q}_1\right) dp_1 \ldots dp_n\, dq_1 \ldots dq_n\, dt.
+        </md>
+    </p>
+    <p>
+        If we prefix <m>\Sigma</m> to denote summation relative to the suffixes
+        <m>1 \ldots n</m>, we get the total decrease in the number of systems
+        within the limits in the time <m>dt</m>. That is,
+        <!-- Original: (18) -->
+        <md>
+            <mrow number="no">\Sigma \left(\frac{dD}{dp_1}\, \dot{p}_1 + \frac{dD}{dq_1}\, \dot{q}_1\right) dp_1 \ldots dp_n\, dq_1 \ldots dq_n\, dt =</mrow>
+            <mrow xml:id="ch1-eq-18" number="yes">\qquad\qquad - dD\, dp_1 \ldots dp_n\, dq_1 \ldots dq_n,</mrow>
+        </md>
+        or
+        <!-- Original: (19) -->
+        <md xml:id="ch1-eq-19" number="yes">
+            \left(\frac{dD}{dt}\right)_{p,q} = - \Sigma \left(\frac{dD}{dp_1}\, \dot{p}_1 + \frac{dD}{dq_1}\, \dot{q}_1\right),
+        </md>
+        where the suffix applied to the differential coefficient indicates
+        that the <m>p</m>'s and <m>q</m>'s are to be regarded as constant in the differentiation.
+        The condition of statistical equilibrium is therefore
+        <!-- Original: (20) -->
+        <md xml:id="ch1-eq-20" number="yes">
+            \Sigma \left(\frac{dD}{dp_1}\, \dot{p}_1 + \frac{dD}{dq_1}\, \dot{q}_1\right) = 0.
+        </md>
+        If at any instant this condition is fulfilled for all values of the
+        <m>p</m>'s and <m>q</m>'s, <m>(dD/dt)_{p,q}</m> vanishes, and therefore the condition
+        will continue to hold, and the distribution in phase will be
+        permanent, so long as the external coördinates remain constant.
+        But the statistical equilibrium would in general be disturbed
+        by a change in the values of the external coördinates, which
+        <!-- page 9 (PDF 33) -->
+        would alter the values of the <m>\dot{p}</m>'s as determined by equations
+        <xref ref="ch1-eq-3"/>, and thus disturb the relation expressed in the last equation.
+    </p>
+    <p>
+        If we write equation <xref ref="ch1-eq-19"/> in the form
+        <!-- Original: (21) -->
+        <md xml:id="ch1-eq-21" number="yes">
+            \left(\frac{dD}{dt}\right)_{p,q} dt + \Sigma \left(\frac{dD}{dp_1}\, \dot{p}_1\, dt + \frac{dD}{dq_1}\, \dot{q}_1\, dt\right) = 0,
+        </md>
+        it will be seen to express a theorem of remarkable simplicity.
+        Since <m>D</m> is a function of <m>t</m>, <m>p_1, \ldots p_n</m>, <m>q_1, \ldots q_n</m>, its complete
+        differential will consist of parts due to the variations of all
+        these quantities. Now the first term of the equation represents
+        the increment of <m>D</m> due to an increment of <m>t</m> (with constant
+        values of the <m>p</m>'s and <m>q</m>'s), and the rest of the first member
+        represents the increments of <m>D</m> due to increments of the <m>p</m>'s
+        and <m>q</m>'s, expressed by <m>\dot{p}_1\, dt</m>, <m>\dot{q}_1\, dt</m>, etc. But these are precisely
+        the increments which the <m>p</m>'s and <m>q</m>'s receive in the movement
+        of a system in the time <m>dt</m>. The whole expression represents
+        the total increment of <m>D</m> for the varying phase of a moving
+        system. We have therefore the theorem:<mdash/>
+    </p>
+    <!-- Original: unnumbered statement in italics, page 9 (PDF 33), called "the theorem" -->
+    <theorem xml:id="ch1-theorem-conservation-density">
+        <statement>
+            <p>
+                In an ensemble of mechanical systems identical in nature and
+                subject to forces determined by identical laws, but distributed
+                in phase in any continuous manner, the density-in-phase is
+                constant in time for the varying phases of a moving system;
+                provided, that the forces of a system are functions of its coördinates,
+                either alone or with the time.<!-- Original: footnote * -->
+                <fn>The condition that the forces <m>F_1, \ldots F_n</m> are functions of <m>q_1, \ldots q_n</m> and
+                <m>a_1</m>, <m>a_2</m>, etc., which last are functions of the time, is analytically equivalent
+                to the condition that <m>F_1, \ldots F_n</m> are functions of <m>q_1, \ldots q_n</m> and the time.
+                Explicit mention of the external coördinates, <m>a_1</m>, <m>a_2</m>, etc., has been made in
+                the preceding pages, because our purpose will require us hereafter to consider
+                these coördinates and the connected forces, <m>A_1</m>, <m>A_2</m>, etc., which represent
+                the action of the systems on external bodies.</fn>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        This may be called the principle of <em>conservation of density-in-phase.</em>
+        It may also be written
+        <!-- Original: (22) -->
+        <md xml:id="ch1-eq-22" number="yes">
+            \left(\frac{dD}{dt}\right)_{a, \ldots h} = 0,
+        </md>
+        where <m>a, \ldots h</m> represent the arbitrary constants of the integral
+        equations of motion, and are suffixed to the differential co<!-- page 10 (PDF 34) -->efficient
+        to indicate that they are to be regarded as constant
+        in the differentiation.
+    </p>
+    <p>
+        We may give to this principle a slightly different expression.
+        Let us call the value of the integral
+        <!-- Original: (23) -->
+        <md xml:id="ch1-eq-23" number="yes">
+            \int \ldots \int dp_1 \ldots dp_n\, dq_1 \ldots dq_n
+        </md>
+        taken within any limits the <em>extension-in-phase</em> within those
+        limits.
+    </p>
+    <!-- Original: unnumbered statement in italics, page 10 (PDF 34), called "the principle of conservation of extension-in-phase"; the paragraph continues after it in roman. -->
+    <principle xml:id="ch1-principle-conservation-extension">
+        <statement>
+            <p>
+                When the phases bounding an extension-in-phase vary in
+                the course of time according to the dynamical laws of a system
+                subject to forces which are functions of the coördinates either
+                alone or with the time, the value of the extension-in-phase thus
+                bounded remains constant.
+            </p>
+        </statement>
+    </principle>
+    <p>
+        In this form the principle may be
+        called the principle of <em>conservation of extension-in-phase.</em> In
+        some respects this may be regarded as the most simple statement
+        of the principle, since it contains no explicit reference
+        to an ensemble of systems.
+    </p>
+    <p>
+        Since any extension-in-phase may be divided into infinitesimal
+        portions, it is only necessary to prove the principle for
+        an infinitely small extension. The number of systems of an
+        ensemble which fall within the extension will be represented
+        by the integral
+        <md>
+            \int \ldots \int D\, dp_1 \ldots dp_n\, dq_1 \ldots dq_n.
+        </md>
+        If the extension is infinitely small, we may regard <m>D</m> as constant
+        in the extension and write
+        <md>
+            D \int \ldots \int dp_1 \ldots dp_n\, dq_1 \ldots dq_n
+        </md>
+        for the number of systems. The value of this expression must
+        be constant in time, since no systems are supposed to be
+        created or destroyed, and none can pass the limits, because
+        the motion of the limits is identical with that of the systems.
+        But we have seen that <m>D</m> is constant in time, and therefore
+        the integral
+        <md>
+            \int \ldots \int dp_1 \ldots dp_n\, dq_1 \ldots dq_n,
+        </md>
+        <!-- page 11 (PDF 35) -->
+        which we have called the extension-in-phase, is also constant
+        in time.<!-- Original: footnote * -->
+        <fn>If we regard a phase as represented by a point in space of <m>2\,n</m> dimensions,
+        the changes which take place in the course of time in our ensemble of
+        systems will be represented by a current in such space. This current will
+        be steady so long as the external coördinates are not varied. In any case
+        the current will satisfy a law which in its various expressions is analogous
+        to the hydrodynamic law which may be expressed by the phrases <em>conservation
+        of volumes</em> or <em>conservation of density about a moving point</em>, or by the equation
+        <!-- Displayed on its own line in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle \frac{d\dot{x}}{dx} + \frac{d\dot{y}}{dy} + \frac{d\dot{z}}{dz} = 0.</m>
+        The analogue in statistical mechanics of this equation, viz.,
+        <!-- Displayed on its own line in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle \frac{d\dot{p}_1}{dp_1} + \frac{d\dot{q}_1}{dq_1} + \frac{d\dot{p}_2}{dp_2} + \frac{d\dot{q}_2}{dq_2} + \text{etc.} = 0,</m>
+        may be derived directly from equations <xref ref="ch1-eq-3"/> or <xref ref="ch1-eq-6"/>, and may suggest such
+        theorems as have been enunciated, if indeed it is not regarded as making
+        them intuitively evident. The somewhat lengthy demonstrations given
+        above will at least serve to give precision to the notions involved, and
+        familiarity with their use.</fn>
+    </p>
+    <p>
+        Since the system of coördinates employed in the foregoing
+        discussion is entirely arbitrary, the values of the coördinates
+        relating to any configuration and its immediate vicinity do
+        not impose any restriction upon the values relating to other
+        configurations. The fact that the quantity which we have
+        called density-in-phase is constant in time for any given system,
+        implies therefore that its value is independent of the
+        coördinates which are used in its evaluation. For let the
+        density-in-phase as evaluated for the same time and phase by
+        one system of coördinates be <m>D_1'</m>, and by another system <m>D_2'</m>.
+        A system which at that time has that phase will at another
+        time have another phase. Let the density as calculated for
+        this second time and phase by a third system of coördinates
+        be <m>D_3''</m>. Now we may imagine a system of coördinates which
+        at and near the first configuration will coincide with the first
+        system of coördinates, and at and near the second configuration
+        will coincide with the third system of coördinates. This will
+        give <m>D_1' = D_3''</m>. Again we may imagine a system of coördinates
+        which at and near the first configuration will coincide
+        with the second system of coördinates, and at and near the
+        <!-- page 12 (PDF 36) -->
+        second configuration will coincide with the third system of
+        coördinates. This will give <m>D_2' = D_3''</m>. We have therefore
+        <m>D_1' = D_2'</m>.
+    </p>
+    <p>
+        It follows, or it may be proved in the same way, that the
+        value of an extension-in-phase is independent of the system
+        of coördinates which is used in its evaluation. This may
+        easily be verified directly. If <m>q_1, \ldots q_n</m>, <m>Q_1, \ldots Q_n</m> are two
+        systems of coördinates, and <m>p_1, \ldots p_n</m>, <m>P_1, \ldots P_n</m> the corresponding
+        momenta, we have to prove that
+        <!-- Original: (24) -->
+        <md xml:id="ch1-eq-24" number="yes">
+            \int \ldots \int dp_1 \ldots dp_n\, dq_1 \ldots dq_n = \int \ldots \int dP_1 \ldots dP_n\, dQ_1 \ldots dQ_n,
+        </md>
+        when the multiple integrals are taken within limits consisting
+        of the same phases. And this will be evident from the principle
+        on which we change the variables in a multiple integral,
+        if we prove that
+        <!-- Original: (25) -->
+        <md xml:id="ch1-eq-25" number="yes">
+            \frac{d(P_1, \ldots P_n, Q_1, \ldots Q_n)}{d(p_1, \ldots p_n, q_1, \ldots q_n)} = 1,
+        </md>
+        where the first member of the equation represents a Jacobian
+        or functional determinant. Since all its elements of the form
+        <m>dQ/dp</m> are equal to zero, the determinant reduces to a product
+        of two, and we have to prove that
+        <!-- Original: (26) -->
+        <md xml:id="ch1-eq-26" number="yes">
+            \frac{d(P_1, \ldots P_n)}{d(p_1, \ldots p_n)}\, \frac{d(Q_1, \ldots Q_n)}{d(q_1, \ldots q_n)} = 1.
+        </md>
+    </p>
+    <p>
+        We may transform any element of the first of these determinants
+        as follows. By equations <xref ref="ch1-eq-2"/> and <xref ref="ch1-eq-3"/>, and in
+        view of the fact that the <m>\dot{Q}</m>'s are linear functions of the <m>\dot{q}</m>'s
+        and therefore of the <m>p</m>'s, with coefficients involving the <m>q</m>'s,
+        so that a differential coefficient of the form <m>d\dot{Q}_r/dp_y</m> is function
+        of the <m>q</m>'s alone, we get<!-- Original: footnote * -->
+        <fn>The form of the equation
+        <!-- Displayed on its own line in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle \frac{d}{dp_y}\, \frac{d\epsilon_p}{d\dot{Q}_x} = \frac{d}{d\dot{Q}_x}\, \frac{d\epsilon_p}{dp_y}</m>
+        in <xref ref="ch1-eq-27"/> reminds us of the fundamental identity in the differential calculus
+        relating to the order of differentiation with respect to independent variables.
+        But it will be observed that here the variables <m>\dot{Q}_x</m> and <m>p_y</m> are <em>not</em> independent
+        and that the proof depends on the <em>linear</em> relation between the <m>\dot{Q}</m>'s and the <m>p</m>'s.</fn>
+        <!-- page 13 (PDF 37) -->
+        <!-- Original: (27) -->
+        <md>
+            <mrow number="no">\frac{dP_x}{dp_y} = \frac{d}{dp_y}\, \frac{d\epsilon_p}{d\dot{Q}_x} = \sum_{r=1}^{r=n} \left(\frac{d^2\epsilon_p}{d\dot{Q}_r\, d\dot{Q}_x}\, \frac{d\dot{Q}_r}{dp_y}\right) =</mrow>
+            <mrow xml:id="ch1-eq-27" number="yes">\qquad\qquad \frac{d}{d\dot{Q}_x} \sum_{r=1}^{r=n} \left(\frac{d\epsilon_p}{d\dot{Q}_r}\, \frac{d\dot{Q}_r}{dp_y}\right) = \frac{d}{d\dot{Q}_x}\, \frac{d\epsilon_p}{dp_y} = \frac{d\dot{q}_y}{d\dot{Q}_x}.</mrow>
+        </md>
+        But since
+        <!-- Original: (28), the number on the second line only -->
+        <md>
+            <mrow number="no">\dot{q}_y = \sum_{r=1}^{r=n} \left(\frac{dq_y}{dQ_r}\, \dot{Q}_r\right),</mrow>
+            <mrow xml:id="ch1-eq-28" number="yes">\frac{d\dot{q}_y}{d\dot{Q}_x} = \frac{dq_y}{dQ_x}.</mrow>
+        </md>
+        Therefore,
+        <!-- Original: (29) -->
+        <md xml:id="ch1-eq-29" number="yes">
+            \frac{d(P_1, \ldots P_n)}{d(p_1, \ldots p_n)} = \frac{d(\dot{q}_1, \ldots \dot{q}_n)}{d(\dot{Q}_1, \ldots \dot{Q}_n)} = \frac{d(q_1, \ldots q_n)}{d(Q_1, \ldots Q_n)}.
+        </md>
+        The equation to be proved is thus reduced to
+        <!-- Original: (30) -->
+        <md xml:id="ch1-eq-30" number="yes">
+            \frac{d(q_1, \ldots q_n)}{d(Q_1, \ldots Q_n)}\, \frac{d(Q_1, \ldots Q_n)}{d(q_1, \ldots q_n)} = 1,
+        </md>
+        which is easily proved by the ordinary rule for the multiplication
+        of determinants.
+    </p>
+    <p>
+        The numerical value of an extension-in-phase will however
+        depend on the units in which we measure energy and time.
+        For a product of the form <m>dp\, dq</m> has the dimensions of energy
+        multiplied by time, as appears from equation <xref ref="ch1-eq-2"/>, by which
+        the momenta are defined. Hence an extension-in-phase has
+        the dimensions of the <m>n</m>th power of the product of energy
+        and time. In other words, it has the dimensions of the <m>n</m>th
+        power of <em>action</em>, as the term is used in the <sq>principle of <em>Least
+        Action.</em></sq>
+    </p>
+    <p>
+        If we distinguish by accents the values of the momenta
+        and coördinates which belong to a time <m>t'</m>, the unaccented
+        letters relating to the time <m>t</m>, the principle of the conservation
+        of extension-in-phase may be written
+        <!-- Original: (31) -->
+        <md xml:id="ch1-eq-31" number="yes">
+            \int \ldots \int dp_1 \ldots dp_n\, dq_1 \ldots dq_n = \int \ldots \int dp_1' \ldots dp_n'\, dq_1' \ldots dq_n',
+        </md>
+        or more briefly
+        <!-- Original: (32) -->
+        <md xml:id="ch1-eq-32" number="yes">
+            \int \ldots \int dp_1 \ldots dq_n = \int \ldots \int dp_1' \ldots dq_n',
+        </md>
+        <!-- page 14 (PDF 38) -->
+        the limiting phases being those which belong to the same
+        systems at the times <m>t</m> and <m>t'</m> respectively. But we have
+        identically
+        <md>
+            \int \ldots \int dp_1 \ldots dq_n = \int \ldots \int \frac{d(p_1 \ldots q_n)}{d(p_1' \ldots q_n')}\, dp_1' \ldots dq_n'
+        </md>
+        for such limits. The principle of conservation of extension-in-phase
+        may therefore be expressed in the form
+        <!-- Original: (33) -->
+        <md xml:id="ch1-eq-33" number="yes">
+            \frac{d(p_1, \ldots q_n)}{d(p_1' \ldots q_n')} = 1.
+        </md>
+    </p>
+    <p>
+        This equation is easily proved directly. For we have
+        identically
+        <!-- The prime on q_n in the first denominator is faint but present. -->
+        <md>
+            \frac{d(p_1, \ldots q_n)}{d(p_1', \ldots q_n')} = \frac{d(p_1, \ldots q_n)}{d(p_1'', \ldots q_n'')}\, \frac{d(p_1'', \ldots q_n'')}{d(p_1', \ldots q_n')},
+        </md>
+        where the double accents distinguish the values of the momenta
+        and coördinates for a time <m>t''</m>. If we vary <m>t</m>, while <m>t'</m> and <m>t''</m>
+        remain constant, we have
+        <!-- Original: (34) -->
+        <md xml:id="ch1-eq-34" number="yes">
+            \frac{d}{dt}\, \frac{d(p_1, \ldots q_n)}{d(p_1', \ldots q_n')} = \frac{d(p_1'', \ldots q_n'')}{d(p_1', \ldots q_n')}\, \frac{d}{dt}\, \frac{d(p_1, \ldots q_n)}{d(p_1'', \ldots q_n'')}.
+        </md>
+        Now since the time <m>t''</m> is entirely arbitrary, nothing prevents
+        us from making <m>t''</m> identical with <m>t</m> at the moment considered.
+        Then the determinant
+        <md>
+            \frac{d(p_1, \ldots q_n)}{d(p_1'', \ldots q_n'')}
+        </md>
+        will have unity for each of the elements on the principal
+        diagonal, and zero for all the other elements. Since every
+        term of the determinant except the product of the elements
+        on the principal diagonal will have two zero factors, the differential
+        of the determinant will reduce to that of the product of
+        these elements, <em>i. e.</em>, to the sum of the differentials of these
+        elements. This gives the equation
+        <md>
+            \frac{d}{dt}\, \frac{d(p_1, \ldots q_n)}{d(p_1'', \ldots q_n'')} = \frac{d\dot{p}_1}{dp_1''} \ldots + \frac{d\dot{p}_n}{dp_n''} + \frac{d\dot{q}_1}{dq_1''} \ldots + \frac{d\dot{q}_n}{dq_n''}.
+        </md>
+        Now since <m>t = t''</m>, the double accents in the second member
+        of this equation may evidently be neglected. This will give,
+        in virtue of such relations as <xref ref="ch1-eq-16"/>,
+        <!-- page 15 (PDF 39) -->
+        <md>
+            \frac{d}{dt}\, \frac{d(p_1, \ldots q_n)}{d(p_1'', \ldots q_n'')} = 0,
+        </md>
+        which substituted in <xref ref="ch1-eq-34"/> will give
+        <md>
+            \frac{d}{dt}\, \frac{d(p_1, \ldots q_n)}{d(p_1', \ldots q_n')} = 0.
+        </md>
+        The determinant in this equation is therefore a constant, the
+        value of which may be determined at the instant when <m>t = t'</m>,
+        when it is evidently unity. Equation <xref ref="ch1-eq-33"/> is therefore
+        demonstrated.
+    </p>
+    <p>
+        Again, if we write <m>a, \ldots h</m> for a system of <m>2\,n</m> arbitrary constants
+        of the integral equations of motion, <m>p_1</m>, <m>q_1</m>, etc. will be
+        functions of <m>a, \ldots h</m>, and <m>t</m>, and we may express an extension-in-phase
+        in the form
+        <!-- Original: (35) -->
+        <md xml:id="ch1-eq-35" number="yes">
+            \int \ldots \int \frac{d(p_1, \ldots q_n)}{d(a, \ldots h)}\, da \ldots dh.
+        </md>
+        If we suppose the limits specified by values of <m>a, \ldots h</m>, a
+        system initially at the limits will remain at the limits.
+        The principle of conservation of extension-in-phase requires
+        that an extension thus bounded shall have a constant value.
+        This requires that the determinant under the integral sign
+        shall be constant, which may be written
+        <!-- Original: (36) -->
+        <md xml:id="ch1-eq-36" number="yes">
+            \frac{d}{dt}\, \frac{d(p_1, \ldots q_n)}{d(a, \ldots h)} = 0.
+        </md>
+        This equation, which may be regarded as expressing the principle
+        of conservation of extension-in-phase, may be derived
+        directly from the identity
+        <md>
+            \frac{d(p_1, \ldots q_n)}{d(a, \ldots h)} = \frac{d(p_1, \ldots q_n)}{d(p_1', \ldots q_n')}\, \frac{d(p_1', \ldots q_n')}{d(a, \ldots h)}
+        </md>
+        in connection with equation <xref ref="ch1-eq-33"/>.
+    </p>
+    <p>
+        Since the coördinates and momenta are functions of <m>a, \ldots h</m>,
+        and <m>t</m>, the determinant in <xref ref="ch1-eq-36"/> must be a function of the same
+        variables, and since it does not vary with the time, it must
+        be a function of <m>a, \ldots h</m> alone. We have therefore
+        <!-- Original: (37) -->
+        <md xml:id="ch1-eq-37" number="yes">
+            \frac{d(p_1, \ldots q_n)}{d(a, \ldots h)} = \text{func.}\ (a, \ldots h).
+        </md>
+    </p>
+    <!-- page 16 (PDF 40) -->
+    <p>
+        It is the relative numbers of systems which fall within different
+        limits, rather than the absolute numbers, with which we
+        are most concerned. It is indeed only with regard to relative
+        numbers that such discussions as the preceding will apply
+        with literal precision, since the nature of our reasoning implies
+        that the number of systems in the smallest element of space
+        which we consider is very great. This is evidently inconsistent
+        with a finite value of the total number of systems, or of
+        the density-in-phase. Now if the value of <m>D</m> is infinite, we
+        cannot speak of any definite number of systems within any
+        finite limits, since all such numbers are infinite. But the
+        ratios of these infinite numbers may be perfectly definite. If
+        we write <m>N</m> for the total number of systems, and set
+        <!-- Original: (38) -->
+        <md xml:id="ch1-eq-38" number="yes">
+            P = \frac{D}{N},
+        </md>
+        <m>P</m> may remain finite, when <m>N</m> and <m>D</m> become infinite. The
+        integral
+        <!-- Original: (39) -->
+        <md xml:id="ch1-eq-39" number="yes">
+            \int \ldots \int P\, dp_1 \ldots dq_n
+        </md>
+        taken within any given limits, will evidently express the ratio
+        of the number of systems falling within those limits to the
+        whole number of systems. This is the same thing as the
+        <em>probability</em> that an unspecified system of the ensemble (<em>i. e.</em>
+        one of which we only know that it belongs to the ensemble)
+        will lie within the given limits. The product
+        <!-- Original: (40) -->
+        <md xml:id="ch1-eq-40" number="yes">
+            P\, dp_1 \ldots dq_n
+        </md>
+        expresses the probability that an unspecified system of the
+        ensemble will be found in the element of extension-in-phase
+        <m>dp_1 \ldots dq_n</m>. We shall call <m>P</m> the <em>coefficient of probability</em> of the
+        phase considered. Its natural logarithm we shall call the
+        <em>index of probability</em> of the phase, and denote it by the letter <m>\eta</m>.
+    </p>
+    <p>
+        If we substitute <m>NP</m> and <m>Ne^\eta</m> for <m>D</m> in equation <xref ref="ch1-eq-19"/>, we get
+        <!-- Original: (41) -->
+        <!-- As printed: the second term is (dP/dq_1) d\dot{q}_1, with a d before \dot{q}_1. -->
+        <md xml:id="ch1-eq-41" number="yes">
+            \left(\frac{dP}{dt}\right)_{p,q} = - \Sigma \left(\frac{dP}{dp_1}\, \dot{p}_1 + \frac{dP}{dq_1}\, d\dot{q}_1\right),
+        </md>
+        and
+        <!-- Original: (42) -->
+        <!-- As printed: the second term is (d\eta/dq_1) d\dot{q}_1, with a d before \dot{q}_1. -->
+        <md xml:id="ch1-eq-42" number="yes">
+            \left(\frac{d\eta}{dt}\right)_{p,q} = - \Sigma \left(\frac{d\eta}{dp_1}\, \dot{p}_1 + \frac{d\eta}{dq_1}\, d\dot{q}_1\right).
+        </md>
+        <!-- page 17 (PDF 41) -->
+        The condition of statistical equilibrium may be expressed
+        by equating to zero the second member of either of these
+        equations.
+    </p>
+    <p>
+        The same substitutions in <xref ref="ch1-eq-22"/> give
+        <!-- Original: (43) -->
+        <md xml:id="ch1-eq-43" number="yes">
+            \left(\frac{dP}{dt}\right)_{a, \ldots h} = 0,
+        </md>
+        and
+        <!-- Original: (44) -->
+        <md xml:id="ch1-eq-44" number="yes">
+            \left(\frac{d\eta}{dt}\right)_{a, \ldots h} = 0.
+        </md>
+        That is, the values of <m>P</m> and <m>\eta</m>, like those of <m>D</m>, are constant
+        in time for moving systems of the ensemble. From this point
+        of view, the principle which otherwise regarded has been
+        called the principle of conservation of density-in-phase or
+        conservation of extension-in-phase, may be called the principle
+        of conservation of the coefficient (or index) of probability
+        of a phase varying according to dynamical laws, or
+        more briefly, the principle of <em>conservation of probability of
+        phase.</em> It is subject to the limitation that the forces must be
+        functions of the coördinates of the system either alone or with
+        the time.
+    </p>
+    <p>
+        The application of this principle is not limited to cases in
+        which there is a formal and explicit reference to an ensemble of
+        systems. Yet the conception of such an ensemble may serve
+        to give precision to notions of probability. It is in fact customary
+        in the discussion of probabilities to describe anything
+        which is imperfectly known as something taken at random
+        from a great number of things which are completely described.
+        But if we prefer to avoid any reference to an ensemble
+        of systems, we may observe that the probability that the
+        phase of a system falls within certain limits at a certain time,
+        is equal to the probability that at some other time the phase
+        will fall within the limits formed by phases corresponding to
+        the first. For either occurrence necessitates the other. That
+        is, if we write <m>P'</m> for the coefficient of probability of the
+        phase <m>p_1', \ldots q_n'</m> at the time <m>t'</m>, and <m>P''</m> for that of the phase
+        <m>p_1'', \ldots q_n''</m> at the time <m>t''</m>,
+        <!-- page 18 (PDF 42) -->
+        <!-- Original: (45) -->
+        <!-- As printed: the first differential on the left is dq_1', not dp_1'. -->
+        <md xml:id="ch1-eq-45" number="yes">
+            \int \ldots \int P'\, dq_1' \ldots dq_n' = \int \ldots \int P''\, dp_1'' \ldots dq_n'',
+        </md>
+        where the limits in the two cases are formed by corresponding
+        phases. When the integrations cover infinitely small variations
+        of the momenta and coördinates, we may regard <m>P'</m> and
+        <m>P''</m> as constant in the integrations and write
+        <!-- As printed, as far as the page shows: the left integral ends dq_n'' and the right coefficient is P'.  A reader's pencil stroke runs from the second accent of dq_n'' to that P'.  See notes. -->
+        <md>
+            P' \int \ldots \int dp_1' \ldots dq_n'' = P' \int \ldots \int dp_1'' \ldots dq_n''.
+        </md>
+        Now the principle of the conservation of extension-in-phase,
+        which has been proved (viz., in the second demonstration given
+        above) independently of any reference to an ensemble of
+        systems, requires that the values of the multiple integrals in
+        this equation shall be equal. This gives
+        <md>
+            P'' = P'.
+        </md>
+    </p>
+    <p>
+        With reference to an important class of cases this principle
+        may be enunciated as follows.
+    </p>
+    <!-- Original: unnumbered statement in italics, page 18 (PDF 42), introduced as "this principle may be enunciated as follows"; the paragraph continues after it in roman. -->
+    <principle xml:id="ch1-principle-coefficient-probability">
+        <statement>
+            <p>
+                When the differential equations of motion are exactly known,
+                but the constants of the integral equations imperfectly determined,
+                the coefficient of probability of any phase at any time is
+                equal to the coefficient of probability of the corresponding phase
+                at any other time.
+            </p>
+        </statement>
+    </principle>
+    <p>
+        By corresponding phases are meant those
+        which are calculated for different times from the same values
+        of the arbitrary constants of the integral equations.
+    </p>
+    <p>
+        Since the sum of the probabilities of all possible cases is
+        necessarily unity, it is evident that we must have
+        <!-- Original: (46) -->
+        <md xml:id="ch1-eq-46" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}} \ldots \int P\, dp_1 \ldots dq_n = 1,
+        </md>
+        where the integration extends over all phases. This is indeed
+        only a different form of the equation
+        <md>
+            N = \int\limits_{\text{phases}}^{\text{all}} \ldots \int D\, dp_1 \ldots dq_n,
+        </md>
+        which we may regard as defining <m>N</m>.
+    </p>
+    <!-- page 19 (PDF 43) -->
+    <p>
+        The values of the coefficient and index of probability of
+        phase, like that of the density-in-phase, are independent of the
+        system of coördinates which is employed to express the distribution
+        in phase of a given ensemble.
+    </p>
+    <p>
+        In dimensions, the coefficient of probability is the reciprocal
+        of an extension-in-phase, that is, the reciprocal of the <m>n</m>th
+        power of the product of time and energy. The index of probability
+        is therefore affected by an additive constant when we
+        change our units of time and energy. If the unit of time is
+        multiplied by <m>c_t</m>, and the unit of energy is multiplied by <m>c_\epsilon</m>, all
+        indices of probability relating to systems of <m>n</m> degrees of
+        freedom will be increased by the addition of
+        <!-- Original: (47) -->
+        <md xml:id="ch1-eq-47" number="yes">
+            n \log c_t + n \log c_\epsilon.
+        </md>
     </p>
 </chapter>

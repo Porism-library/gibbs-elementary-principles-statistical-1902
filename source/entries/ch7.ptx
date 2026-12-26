@@ -2,7 +2,892 @@
 <!-- Original: VII. Farther discussion of averages in a canonical ensemble of systems -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Farther discussion of averages in a canonical ensemble of systems</title>
+
+    <!-- page 68 (PDF 92) -->
+    <!-- The heading is printed in capitals, "CHAPTER VII." over the title, which ends in a full stop. -->
+    <!-- The first word, "Returning", is set in small capitals. -->
     <p>
-        Not yet transcribed (printed pages 68-86).
+        Returning to the case of a canonical distribution, we have
+        for the index of probability of configuration
+        <!-- Original: (178) -->
+        <md xml:id="ch7-eq-178" number="yes">
+            \eta_q = \frac{\psi_q - \epsilon_q}{\Theta}
+        </md>
+        as appears on comparison of formulae (142)<!-- XREF: ch5, (142) --> and (161)<!-- XREF: ch6, (161) -->. It
+        follows immediately from (142)<!-- XREF: ch5, (142) --> that the average value in the
+        ensemble of any quantity <m>u</m> which depends on the configuration
+        alone is given by the formula
+        <!-- Original: (179) -->
+        <md xml:id="ch7-eq-179" number="yes">
+            \bar{u} = \int\limits_{\text{config.}}^{\text{all}}\cdots\int u\, e^{\frac{\psi_q - \epsilon_q}{\Theta}}\, \Delta_q^{\frac{1}{2}}\, dq_1 \ldots dq_n,
+        </md>
+        where the integrations cover all possible configurations. The
+        value of <m>\psi_q</m> is evidently determined by the equation
+        <!-- Original: (180) -->
+        <md xml:id="ch7-eq-180" number="yes">
+            e^{-\frac{\psi_q}{\Theta}} = \int\limits_{\text{config.}}^{\text{all}}\cdots\int e^{-\frac{\epsilon_q}{\Theta}}\, \Delta_q^{\frac{1}{2}}\, dq_1 \ldots dq_n.
+        </md>
+    </p>
+    <p>
+        By differentiating the last equation we may obtain results
+        analogous to those obtained in <xref ref="ch4" text="custom">Chapter IV</xref> from the equation
+        <md>
+            e^{-\frac{\psi}{\Theta}} = \int\limits_{\text{phases}}^{\text{all}}\cdots\int e^{-\frac{\epsilon}{\Theta}}\, dp_1 \ldots dq_n.
+        </md>
+        As the process is identical, it is sufficient to give the results:
+        <!-- Original: (181) -->
+        <md xml:id="ch7-eq-181" number="yes">
+            d\psi_q = \bar{\eta}_q\, d\Theta - \bar{A}_1\, da_1 - \bar{A}_2\, da_2 - \text{etc.},
+        </md>
+        <!-- page 69 (PDF 93) -->
+        or, since
+        <!-- Original: (182) -->
+        <md xml:id="ch7-eq-182" number="yes">
+            \psi_q = \bar{\epsilon}_q + \Theta \bar{\eta}_q,
+        </md>
+        and
+        <!-- Original: (183) -->
+        <md xml:id="ch7-eq-183" number="yes">
+            d\psi_q = d\bar{\epsilon}_q + \bar{\eta}_q\, d\Theta + \Theta\, d\bar{\eta}_q,
+        </md>
+        <!-- Original: (184) -->
+        <md xml:id="ch7-eq-184" number="yes">
+            d\bar{\epsilon}_q = - \Theta\, d\bar{\eta}_q - \bar{A}_1\, da_1 - \bar{A}_2\, da_2 - \text{etc.}
+        </md>
+        It appears from this equation that the differential relations
+        subsisting between the average potential energy in an ensemble
+        of systems canonically distributed, the modulus of distribution,
+        the average index of probability of configuration, taken
+        negatively, and the average forces exerted on external bodies,
+        are equivalent to those enunciated by Clausius for the potential
+        energy of a body, its temperature, a quantity which he called
+        the disgregation, and the forces exerted on external bodies.<!-- Original: footnote * -->
+        <fn xml:id="ch7-fn-clausius"><pubtitle>Pogg. Ann.</pubtitle>, Bd. CXVI, S. 73, (1862); ibid., Bd. CXXV, S. 353, (1865).
+        See also Boltzmann, <pubtitle>Sitzb. der Wiener Akad.</pubtitle>, Bd. LXIII, S. 728, (1871).</fn>
+    </p>
+    <p>
+        For the index of probability of velocity, in the case of canonical
+        distribution, we have by comparison of (144)<!-- XREF: ch5, (144) --> and (163)<!-- XREF: ch6, (163) -->,
+        or of (145)<!-- XREF: ch5, (145) --> and (164)<!-- XREF: ch6, (164) -->,
+        <!-- Original: (185) -->
+        <md xml:id="ch7-eq-185" number="yes">
+            \eta_p = \frac{\psi_p - \epsilon_p}{\Theta}
+        </md>
+        which gives
+        <!-- Original: (186) -->
+        <md xml:id="ch7-eq-186" number="yes">
+            \bar{\eta}_p = \frac{\psi_p - \bar{\epsilon}_p}{\Theta};
+        </md>
+        we have also
+        <!-- Original: (187) -->
+        <md xml:id="ch7-eq-187" number="yes">
+            \bar{\epsilon}_p = \tfrac{1}{2}\, n\, \Theta,
+        </md>
+        and by (140)<!-- XREF: ch5, (140) -->,
+        <!-- Original: (188) -->
+        <md xml:id="ch7-eq-188" number="yes">
+            \psi_p = - \tfrac{1}{2}\, n\, \Theta \log (2 \pi \Theta).
+        </md>
+        From these equations we get by differentiation
+        <!-- Original: (189) -->
+        <md xml:id="ch7-eq-189" number="yes">
+            d\psi_p = \bar{\eta}_p\, d\Theta,
+        </md>
+        and
+        <!-- Original: (190) -->
+        <!-- The full stop after d\bar\eta_p has a speck beside it; read as a full stop. -->
+        <md xml:id="ch7-eq-190" number="yes">
+            d\bar{\epsilon}_p = - \Theta\, d\bar{\eta}_p.
+        </md>
+        The differential relation expressed in this equation between
+        the average kinetic energy, the modulus, and the average index
+        of probability of velocity, taken negatively, is identical with
+        that given by Clausius <em>locis citatis</em> for the kinetic energy of a
+        body, the temperature, and a quantity which he called the
+        transformation-value of the kinetic energy.<!-- Original: footnote † -->
+        <fn xml:id="ch7-fn-verwandlungswerth">Verwandlungswerth des Wärmeinhaltes.</fn> The relations
+        <md>
+            \bar{\epsilon} = \bar{\epsilon}_q + \bar{\epsilon}_p, \qquad \bar{\eta} = \bar{\eta}_q + \bar{\eta}_p
+        </md>
+        <!-- page 70 (PDF 94) -->
+        are also identical with those given by Clausius for the corresponding
+        quantities.
+    </p>
+    <p>
+        Equations (112)<!-- XREF: ch4, (112) --> and <xref ref="ch7-eq-181"/> show that if <m>\psi</m> or <m>\psi_q</m> is known
+        as function of <m>\Theta</m> and <m>a_1</m>, <m>a_2</m>, etc., we can obtain by differentiation
+        <m>\bar{\epsilon}</m> or <m>\bar{\epsilon}_q</m>, and <m>\bar{A}_1</m>, <m>\bar{A}_2</m>, etc. as functions of the same variables.
+        We have in fact
+        <!-- Original: (191) -->
+        <md xml:id="ch7-eq-191" number="yes">
+            \bar{\epsilon} = \psi - \Theta\, \bar{\eta} = \psi - \Theta\, \frac{d\psi}{d\Theta}.
+        </md>
+        <!-- Original: (192) -->
+        <md xml:id="ch7-eq-192" number="yes">
+            \bar{\epsilon}_q = \psi_q - \Theta\, \bar{\eta}_q = \psi_q - \Theta\, \frac{d\psi_q}{d\Theta}.
+        </md>
+        The corresponding equation relating to kinetic energy,
+        <!-- Original: (193) -->
+        <!-- As printed: \eta_p without the bar of the average, where (191) and (192) have \bar\eta and \bar\eta_q (PDF 94, read at 600 dpi). -->
+        <md xml:id="ch7-eq-193" number="yes">
+            \bar{\epsilon}_p = \psi_p - \Theta\, \eta_p = \psi_p - \Theta\, \frac{d\psi_p}{d\Theta}.
+        </md>
+        which may be obtained in the same way, may be verified by
+        the known relations <xref ref="ch7-eq-186"/>, <xref ref="ch7-eq-187"/>, and <xref ref="ch7-eq-188"/> between the
+        variables. We have also
+        <!-- Original: (194) -->
+        <md xml:id="ch7-eq-194" number="yes">
+            \bar{A}_1 = - \frac{d\psi}{da_1} = - \frac{d\psi_q}{da_1},
+        </md>
+        etc., so that the average values of the external forces may be
+        derived alike from <m>\psi</m> or from <m>\psi_q</m>.
+    </p>
+    <p>
+        The average values of the squares or higher powers of the
+        energies (total, potential, or kinetic) may easily be obtained by
+        repeated differentiations of <m>\psi</m>, <m>\psi_q</m>, <m>\psi_p</m>, or <m>\bar{\epsilon}</m>, <m>\bar{\epsilon}_q</m>, <m>\bar{\epsilon}_p</m>, with
+        respect to <m>\Theta</m>. By equation (108)<!-- XREF: ch4, (108) --> we have
+        <!-- Original: (195) -->
+        <md xml:id="ch7-eq-195" number="yes">
+            \bar{\epsilon} = \int\limits_{\text{phases}}^{\text{all}}\cdots\int \epsilon\, e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n,
+        </md>
+        and differentiating with respect to <m>\Theta</m>,
+        <!-- Original: (196) -->
+        <!-- The bar over the epsilon of d\bar\epsilon on the left is worn into a curve; read as the bar of the average. -->
+        <md xml:id="ch7-eq-196" number="yes">
+            \frac{d\bar{\epsilon}}{d\Theta} = \int\limits_{\text{phases}}^{\text{all}}\cdots\int \left(\frac{\epsilon^2 - \psi\, \epsilon}{\Theta^2} + \frac{\epsilon}{\Theta}\, \frac{d\psi}{d\Theta}\right) e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n,
+        </md>
+        whence, again by (108)<!-- XREF: ch4, (108) -->,
+        <md>
+            \frac{d\bar{\epsilon}}{d\Theta} = \frac{\overline{\epsilon^2} - \psi\, \bar{\epsilon}}{\Theta^2} + \frac{\bar{\epsilon}}{\Theta}\, \frac{d\psi}{d\Theta},
+        </md>
+        <!-- page 71 (PDF 95) -->
+        or
+        <!-- Original: (197) -->
+        <md xml:id="ch7-eq-197" number="yes">
+            \overline{\epsilon^2} = \Theta^2\, \frac{d\bar{\epsilon}}{d\Theta} + \bar{\epsilon} \left(\psi - \Theta\, \frac{d\psi}{d\Theta}\right).
+        </md>
+        Combining this with <xref ref="ch7-eq-191"/>,
+        <!-- Original: (198) -->
+        <md xml:id="ch7-eq-198" number="yes">
+            \overline{\epsilon^2} = \bar{\epsilon}^2 + \Theta^2\, \frac{d\bar{\epsilon}}{d\Theta} = \left(\psi - \Theta\, \frac{d\psi}{d\Theta}\right)^2 - \Theta^3\, \frac{d^2\psi}{d\Theta^2}.
+        </md>
+    </p>
+    <p>
+        In precisely the same way, from the equation
+        <!-- Original: (199) -->
+        <md xml:id="ch7-eq-199" number="yes">
+            \bar{\epsilon}_q = \int\limits_{\text{config.}}^{\text{all}}\cdots\int \epsilon_q\, e^{\frac{\psi_q - \epsilon_q}{\Theta}}\, \Delta_q^{\frac{1}{2}}\, dq_1 \ldots dq_n,
+        </md>
+        we may obtain
+        <!-- Original: (200) -->
+        <md xml:id="ch7-eq-200" number="yes">
+            \overline{\epsilon_q^2} = \bar{\epsilon}_q^2 + \Theta^2\, \frac{d\bar{\epsilon}_q}{d\Theta} = \left(\psi_q - \Theta\, \frac{d\psi_q}{d\Theta}\right)^2 - \Theta^3\, \frac{d^2\psi_q}{d\Theta^2}.
+        </md>
+    </p>
+    <p>
+        In the same way also, if we confine ourselves to a particular
+        configuration, from the equation
+        <!-- Original: (201) -->
+        <md xml:id="ch7-eq-201" number="yes">
+            \bar{\epsilon}_p = \int\limits_{\text{veloc.}}^{\text{all}}\cdots\int \epsilon_p\, e^{\frac{\psi_p - \epsilon_p}{\Theta}}\, \Delta_p^{\frac{1}{2}}\, dp_1 \ldots dp_n,
+        </md>
+        we obtain
+        <!-- Original: (202) -->
+        <!-- As printed: d\epsilon_p in the first fraction has no bar, where (198) and (200) have d\bar\epsilon and d\bar\epsilon_q (PDF 95, read at 600 dpi). -->
+        <md xml:id="ch7-eq-202" number="yes">
+            \overline{\epsilon_p^2} = \bar{\epsilon}_p^2 + \Theta^2\, \frac{d\epsilon_p}{d\Theta} = \left(\psi_p - \Theta\, \frac{d\psi_p}{d\Theta}\right)^2 - \Theta^3\, \frac{d^2\psi_p}{d\Theta^2},
+        </md>
+        which by <xref ref="ch7-eq-187"/> reduces to
+        <!-- Original: (203) -->
+        <md xml:id="ch7-eq-203" number="yes">
+            \overline{\epsilon_p^2} = (\tfrac{1}{4}\, n^2 + \tfrac{1}{2}\, n)\, \Theta^2.
+        </md>
+        Since this value is independent of the configuration, we see
+        that the average square of the kinetic energy for every configuration
+        is the same, and therefore the same as for the whole
+        ensemble. Hence <m>\overline{\epsilon_p^2}</m> may be interpreted as the average either
+        for any particular configuration, or for the whole ensemble.
+        It will be observed that the value of this quantity is determined
+        entirely by the modulus and the number of degrees of
+        freedom of the system, and is in other respects independent of
+        the nature of the system.
+    </p>
+    <p>
+        Of especial importance are the anomalies of the energies, or
+        their deviations from their average values. The average value
+        <!-- page 72 (PDF 96) -->
+        of these anomalies is of course zero. The natural measure of
+        such anomalies is the square root of their average square. Now
+        <!-- Original: (204) -->
+        <md xml:id="ch7-eq-204" number="yes">
+            \overline{(\epsilon - \bar{\epsilon})^2} = \overline{\epsilon^2} - \bar{\epsilon}^2,
+        </md>
+        identically. Accordingly
+        <!-- Original: (205) -->
+        <md xml:id="ch7-eq-205" number="yes">
+            \overline{(\epsilon - \bar{\epsilon})^2} = \Theta^2\, \frac{d\bar{\epsilon}}{d\Theta} = - \Theta^3\, \frac{d^2\psi}{d\Theta^2}.
+        </md>
+        In like manner,
+        <!-- Original: (206) -->
+        <md xml:id="ch7-eq-206" number="yes">
+            \overline{(\epsilon_q - \bar{\epsilon}_q)^2} = \Theta^2\, \frac{d\bar{\epsilon}_q}{d\Theta} = - \Theta^3\, \frac{d^2\psi_q}{d\Theta^2}.
+        </md>
+        <!-- Original: (207) -->
+        <md xml:id="ch7-eq-207" number="yes">
+            \overline{(\epsilon_p - \bar{\epsilon}_p)^2} = \Theta^2\, \frac{d\bar{\epsilon}_p}{d\Theta} = - \Theta^3\, \frac{d^2\psi_p}{d\Theta^2} = \tfrac{1}{2}\, n\, \Theta^2.
+        </md>
+        Hence
+        <!-- Original: (208) -->
+        <md xml:id="ch7-eq-208" number="yes">
+            \overline{(\epsilon - \bar{\epsilon})^2} = \overline{(\epsilon_q - \bar{\epsilon}_q)^2} + \overline{(\epsilon_p - \bar{\epsilon}_p)^2}.
+        </md>
+        Equation <xref ref="ch7-eq-206"/> shows that the value of <m>d\bar{\epsilon}_q/d\Theta</m> can never be
+        negative, and that the value of <m>d^2 \psi_q/d\Theta^2</m> or <m>d\bar{\eta}_q/d\Theta</m> can never
+        be positive.<!-- Original: footnote * -->
+        <fn xml:id="ch7-fn-quadratic">In the case discussed in the note on page 54<!-- XREF: ch5, page 54 (PDF 78), the footnote on that page (the case of a potential energy quadratic in the q's) -->, in which the potential
+        energy is a quadratic function of the <m>q</m>'s, and <m>\Delta_q</m><!-- A speck stands at the upper right of the Delta; read as \Delta_q. --> independent of the <m>q</m>'s, we
+        should get for the potential energy
+        <!-- Displayed on its own line in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle \overline{(\epsilon_q - \bar{\epsilon}_q)^2} = \frac{1}{2}\, n\, \Theta^2,</m>
+        and for the total energy
+        <!-- Displayed on its own line in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle \overline{(\epsilon - \bar{\epsilon})^2} = n\, \Theta^2.</m>
+        We may also write in this case,
+        <!-- Displayed on two lines in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle \frac{\overline{(\epsilon_q - \bar{\epsilon}_q)^2}}{(\bar{\epsilon}_q - \epsilon_a)^2} = \frac{2}{n},</m>
+        <m>\displaystyle \frac{\overline{(\epsilon - \bar{\epsilon})^2}}{(\bar{\epsilon} - \epsilon_a)^2} = \frac{1}{n}.</m></fn>
+    </p>
+    <p>
+        To get an idea of the order of magnitude of these quantities,
+        we may use the average kinetic energy as a term of comparison,
+        this quantity being independent of the arbitrary constant involved
+        in the definition of the potential energy. Since
+        <!-- page 73 (PDF 97) -->
+        <md>
+            \bar{\epsilon}_p = \tfrac{1}{2}\, n \Theta,
+        </md>
+        <!-- Original: (209) -->
+        <md xml:id="ch7-eq-209" number="yes">
+            \frac{\overline{(\epsilon_p - \bar{\epsilon}_p)^2}}{\bar{\epsilon}_p^2} = \frac{2}{n},
+        </md>
+        <!-- Original: (210) -->
+        <md xml:id="ch7-eq-210" number="yes">
+            \frac{\overline{(\epsilon_q - \bar{\epsilon}_q)^2}}{\bar{\epsilon}_p^2} = \frac{2}{n}\, \frac{d\bar{\epsilon}_q}{d\bar{\epsilon}_p},
+        </md>
+        <!-- Original: (211) -->
+        <md xml:id="ch7-eq-211" number="yes">
+            \frac{\overline{(\epsilon - \bar{\epsilon})^2}}{\bar{\epsilon}_p^2} = \frac{2}{n}\, \frac{d\bar{\epsilon}}{d\bar{\epsilon}_p} = \frac{2}{n} + \frac{2}{n}\, \frac{d\bar{\epsilon}_q}{d\bar{\epsilon}_p}.
+        </md>
+    </p>
+    <p>
+        These equations show that when the number of degrees of
+        freedom of the systems is very great, the mean squares of the
+        anomalies of the energies (total, potential, and kinetic) are very
+        small in comparison with the mean square of the kinetic
+        energy, unless indeed the differential coefficient <m>d\bar{\epsilon}_q/d\bar{\epsilon}_p</m> is
+        of the same order of magnitude as <m>n</m>. Such values of <m>d\bar{\epsilon}_q/d\bar{\epsilon}_p</m>
+        can only occur within intervals <m>(\bar{\epsilon}_p'' - \bar{\epsilon}_p')</m> which are of the order
+        of magnitude of <m>n^{-1}</m>, unless it be in cases in which <m>\bar{\epsilon}_q</m> is in
+        general of an order of magnitude higher than <m>\bar{\epsilon}_p</m>. Postponing
+        for the moment the consideration of such cases, it will be interesting
+        to examine more closely the case of large values of
+        <m>d\bar{\epsilon}_q/d\bar{\epsilon}_p</m> within narrow limits. Let us suppose that for <m>\bar{\epsilon}_p'</m> and
+        <m>\bar{\epsilon}_p''</m> the value of <m>d\bar{\epsilon}_q/d\bar{\epsilon}_p</m> is of the order of magnitude of unity,
+        but between these values of <m>\bar{\epsilon}_p</m> very great values of the differential
+        coefficient occur. Then in the ensemble having modulus
+        <m>\Theta''</m> and average energies <m>\bar{\epsilon}_p''</m> and <m>\bar{\epsilon}_q''</m>, values of <m>\epsilon_q</m> sensibly greater
+        than <m>\bar{\epsilon}_q''</m> will be so rare that we may call them practically negligible.
+        They will be still more rare in an ensemble of less
+        modulus. For if we differentiate the equation
+        <md>
+            \eta_q = \frac{\psi_q - \epsilon_q}{\Theta}
+        </md>
+        regarding <m>\epsilon_q</m> as constant, but <m>\Theta</m> and therefore <m>\psi_q</m> as variable,
+        we get
+        <!-- Original: (212) -->
+        <md xml:id="ch7-eq-212" number="yes">
+            \left(\frac{d\eta_q}{d\Theta}\right)_{\epsilon_q} = \frac{1}{\Theta}\, \frac{d\psi_q}{d\Theta} - \frac{\psi_q - \epsilon_q}{\Theta^2},
+        </md>
+        whence by <xref ref="ch7-eq-192"/>
+        <!-- Original: (213) -->
+        <md xml:id="ch7-eq-213" number="yes">
+            \left(\frac{d\eta_q}{d\Theta}\right)_{\epsilon_q} = \frac{\epsilon_q - \bar{\epsilon}_q}{\Theta^2}.
+        </md>
+    </p>
+    <!-- page 74 (PDF 98) -->
+    <!-- A reader's pencil marks (a marginal asterisk and a vertical stroke beside the first paragraph, PDF 98; a box round equation (228), PDF 101) are not transcribed. -->
+    <p>
+        That is, a diminution of the modulus will diminish the probability
+        of all configurations for which the potential energy exceeds
+        its average value in the ensemble. Again, in the ensemble
+        having modulus <m>\Theta'</m> and average energies <m>\bar{\epsilon}_p'</m> and <m>\bar{\epsilon}_q'</m>, values of
+        <m>\epsilon_q</m> sensibly less than <m>\bar{\epsilon}_q'</m> will be so rare as to be practically negligible.
+        They will be still more rare in an ensemble of greater
+        modulus, since by the same equation an increase of the
+        modulus will diminish the probability of configurations for
+        which the potential energy is less than its average value in
+        the ensemble. Therefore, for values of <m>\Theta</m> between <m>\Theta'</m> and <m>\Theta''</m>,
+        and of <m>\bar{\epsilon}_p</m> between <m>\bar{\epsilon}_p'</m> and <m>\bar{\epsilon}_p''</m>, the individual values of <m>\epsilon_q</m> will
+        be practically limited to the interval between <m>\bar{\epsilon}_q'</m> and <m>\bar{\epsilon}_q''</m>.
+    </p>
+    <p>
+        In the cases which remain to be considered, viz., when
+        <m>d\bar{\epsilon}_q/d\bar{\epsilon}_p</m> has very large values not confined to narrow limits,
+        and consequently the differences of the mean potential energies
+        in ensembles of different moduli are in general very large
+        compared with the differences of the mean kinetic energies, it
+        appears by <xref ref="ch7-eq-210"/> that the anomalies of mean square of potential
+        energy, if not small in comparison with the mean kinetic
+        energy, will yet in general be very small in comparison with
+        differences of mean potential energy in ensembles having
+        moderate differences of mean kinetic energy, <mdash/> the exceptions
+        being of the same character as described for the case when
+        <m>d\bar{\epsilon}_q/d\bar{\epsilon}_p</m> is not in general large.
+    </p>
+    <p>
+        It follows that to human experience and observation with
+        respect to such an ensemble as we are considering, or with
+        respect to systems which may be regarded as taken at random
+        from such an ensemble, when the number of degrees of freedom
+        is of such order of magnitude as the number of molecules
+        in the bodies subject to our observation and experiment, <m>\epsilon - \bar{\epsilon}</m>,
+        <m>\epsilon_p - \bar{\epsilon}_p</m>, <m>\epsilon_q - \bar{\epsilon}_q</m> would be in general vanishing quantities,
+        since such experience would not be wide enough to embrace
+        the more considerable divergencies from the mean values, and
+        such observation not nice enough to distinguish the ordinary
+        divergencies. In other words, such ensembles would appear
+        to human observation as ensembles of systems of uniform
+        energy, and in which the potential and kinetic energies (supposing
+        <!-- page 75 (PDF 99) -->
+        that there were means of measuring these quantities
+        separately) had each separately uniform values.<!-- Original: footnote * -->
+        <fn xml:id="ch7-fn-constant-in-time">This implies that the kinetic and potential energies of individual systems
+        would each separately have values sensibly constant in time.</fn> Exceptions
+        might occur when for particular values of the modulus the
+        differential coefficient <m>d\bar{\epsilon}_q/d\bar{\epsilon}_p</m> takes a very large value. To
+        human observation the effect would be, that in ensembles in
+        which <m>\Theta</m> and <m>\bar{\epsilon}_p</m> had certain critical values, <m>\bar{\epsilon}_q</m> would be indeterminate
+        within certain limits, viz., the values which would
+        correspond to values of <m>\Theta</m> and <m>\epsilon_p</m><!-- As printed: \epsilon_p without a bar, where the line above has \bar\epsilon_p (PDF 99, read at 600 dpi). --> slightly less and slightly
+        greater than the critical values. Such indeterminateness corresponds
+        precisely to what we observe in experiments on the
+        bodies which nature presents to us.<!-- Original: footnote † -->
+        <fn xml:id="ch7-fn-piston">As an example, we may take a system consisting of a fluid in a cylinder
+        under a weighted piston, with a vacuum between the piston and the top of
+        the cylinder, which is closed. The weighted piston is to be regarded as a
+        part of the system. (This is formally necessary in order to satisfy the condition
+        of the invariability of the external coördinates.) It is evident that at
+        a certain temperature, viz., when the pressure of saturated vapor balances
+        the weight of the piston, there is an indeterminateness in the values of the
+        potential and total energies as functions of the temperature.</fn>
+    </p>
+    <p>
+        To obtain general formulae for the average values of powers
+        of the energies, we may proceed as follows. If <m>h</m> is any positive
+        whole number, we have identically
+        <!-- Original: (214) -->
+        <md xml:id="ch7-eq-214" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int \epsilon^h e^{-\frac{\epsilon}{\Theta}}\, dp_1 \ldots dq_n = \Theta^2\, \frac{d}{d\Theta} \int\limits_{\text{phases}}^{\text{all}}\cdots\int \epsilon^{h-1} e^{-\frac{\epsilon}{\Theta}}\, dp_1 \ldots dq_n,
+        </md>
+        <em>i. e.</em>, by (108)<!-- XREF: ch4, (108) -->,
+        <!-- Original: (215) -->
+        <md xml:id="ch7-eq-215" number="yes">
+            \overline{\epsilon^h}\, e^{-\frac{\psi}{\Theta}} = \Theta^2\, \frac{d}{d\Theta} \left(\overline{\epsilon^{h-1}}\, e^{-\frac{\psi}{\Theta}}\right).
+        </md>
+        Hence
+        <!-- Original: (216) -->
+        <md xml:id="ch7-eq-216" number="yes">
+            \overline{\epsilon^h}\, e^{-\frac{\psi}{\Theta}} = \left(\Theta^2\, \frac{d}{d\Theta}\right)^h e^{-\frac{\psi}{\Theta}},
+        </md>
+        and
+        <!-- Original: (217) -->
+        <md xml:id="ch7-eq-217" number="yes">
+            \overline{\epsilon^h} = e^{\frac{\psi}{\Theta}} \left(\Theta^2\, \frac{d}{d\Theta}\right)^h e^{-\frac{\psi}{\Theta}}.
+        </md>
+        <!-- page 76 (PDF 100) -->
+        For <m>h = 1</m>, this gives
+        <!-- Original: (218) -->
+        <md xml:id="ch7-eq-218" number="yes">
+            \bar{\epsilon} = - \Theta^2\, \frac{d}{d\Theta} \left(\frac{\psi}{\Theta}\right)
+        </md>
+        which agrees with <xref ref="ch7-eq-191"/>.
+    </p>
+    <!-- The line "From (215) we have also" begins at the margin, without an indent. -->
+    <p>
+        From <xref ref="ch7-eq-215"/> we have also
+        <!-- Original: (219) -->
+        <!-- As printed: the last factor \epsilon^{h-1} has no bar (PDF 100, read at 600 dpi). -->
+        <md xml:id="ch7-eq-219" number="yes">
+            \overline{\epsilon^h} = \bar{\epsilon}\, \overline{\epsilon^{h-1}} + \Theta^2\, \frac{d\overline{\epsilon^{h-1}}}{d\Theta} = \left(\bar{\epsilon} + \Theta^2\, \frac{d}{d\Theta}\right) \epsilon^{h-1},
+        </md>
+        <!-- Original: (220) -->
+        <md xml:id="ch7-eq-220" number="yes">
+            \overline{\epsilon^h} = \left(\bar{\epsilon} + \Theta^2\, \frac{d}{d\Theta}\right)^{h-1} \bar{\epsilon}.
+        </md>
+    </p>
+    <p>
+        In like manner from the identical equation
+        <!-- Original: (221) -->
+        <md xml:id="ch7-eq-221" number="yes">
+            \int\limits_{\text{config.}}^{\text{all}}\cdots\int \epsilon_q^h e^{-\frac{\epsilon_q}{\Theta}}\, \Delta_q^{\frac{1}{2}}\, dq_1 \ldots dq_n = \Theta^2\, \frac{d}{d\Theta} \int\limits_{\text{config.}}^{\text{all}}\cdots\int \epsilon_q^{h-1} e^{-\frac{\epsilon_q}{\Theta}}\, \Delta_q^{\frac{1}{2}}\, dq_1 \ldots dq_n,
+        </md>
+        we get
+        <!-- Original: (222) -->
+        <md xml:id="ch7-eq-222" number="yes">
+            \overline{\epsilon_q^h} = e^{\frac{\psi_q}{\Theta}} \left(\Theta^2\, \frac{d}{d\Theta}\right)^h e^{-\frac{\psi_q}{\Theta}},
+        </md>
+        and
+        <!-- Original: (223) -->
+        <md xml:id="ch7-eq-223" number="yes">
+            \overline{\epsilon_q^h} = \left(\bar{\epsilon}_q + \Theta^2\, \frac{d}{d\Theta}\right)^{h-1} \bar{\epsilon}_q.
+        </md>
+    </p>
+    <p>
+        With respect to the kinetic energy similar equations will
+        hold for averages taken for any particular configuration, or
+        for the whole ensemble. But since
+        <md>
+            \bar{\epsilon}_p = \frac{n}{2}\, \Theta,
+        </md>
+        the equation
+        <!-- Original: (224) -->
+        <md xml:id="ch7-eq-224" number="yes">
+            \overline{\epsilon_p^h} = \left(\bar{\epsilon}_p + \Theta^2\, \frac{d}{d\Theta}\right) \overline{\epsilon_p^{h-1}}
+        </md>
+        reduces to
+        <!-- Original: (225) -->
+        <!-- As printed: the first bracket has the exponent 2 set before the Theta ({}^2\Theta), where the second has \Theta^2 (PDF 100, read at 600 dpi). -->
+        <!-- In \overline{\epsilon_p^{h-1}} the subscript is a broken mark under the epsilon, in the place of the p of (224); read as p. -->
+        <md xml:id="ch7-eq-225" number="yes">
+            \overline{\epsilon_p^h} = \left(\frac{n}{2}\, \Theta + {}^2\Theta\, \frac{d}{d\Theta}\right) \overline{\epsilon_p^{h-1}} = \frac{n}{2} \left(\frac{n}{2}\, \Theta + \Theta^2\, \frac{d}{d\Theta}\right)^{h-1} \Theta.
+        </md>
+        <!-- page 77 (PDF 101) -->
+        We have therefore
+        <!-- Original: (226) -->
+        <md xml:id="ch7-eq-226" number="yes">
+            \overline{\epsilon_p^2} = \left(\frac{n}{2} + 1\right) \frac{n}{2}\, \Theta^2.
+        </md>
+        <!-- Original: (227) -->
+        <md xml:id="ch7-eq-227" number="yes">
+            \overline{\epsilon_p^3} = \left(\frac{n}{2} + 2\right) \left(\frac{n}{2} + 1\right) \frac{n}{2}\, \Theta^3.
+        </md>
+        <!-- Original: *(228); the footnote mark * stands before the equation number. -->
+        <md xml:id="ch7-eq-228" number="yes">
+            \overline{\epsilon_p^h} = \frac{\Gamma (\frac{1}{2}\, n + h)}{\Gamma (\frac{1}{2}\, n)}\, \Theta^h.
+        </md><!-- Original: footnote *, its mark printed before the number (228) -->
+        <fn xml:id="ch7-fn-powers-quadratic">In the case discussed in the note on page 54<!-- XREF: ch5, page 54 (PDF 78), the footnote on that page (the case of a potential energy quadratic in the q's) --> we may easily get
+        <!-- The displays of this footnote are set on their own lines in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle \overline{(\epsilon_q - \epsilon_a)^h} = \left(\bar{\epsilon}_q - \epsilon_a + \Theta^2\, \frac{d}{d\Theta}\right) \overline{(\epsilon_q - \epsilon_a)^{h-1}},</m>
+        which, with
+        <m>\displaystyle \bar{\epsilon}_q - \epsilon_a = \frac{n}{2}\, \Theta,</m>
+        gives
+        <m>\displaystyle \overline{(\epsilon_q - \epsilon_a)^h} = \left(\frac{n}{2}\, \Theta + \Theta^2\, \frac{d}{d\Theta}\right) \overline{(\epsilon_q - \epsilon_a)^{h-1}} = \frac{n}{2} \left(\frac{n}{2}\, \Theta + \Theta^2\, \frac{d}{d\Theta}\right)^{h-1} \Theta.</m>
+        Hence
+        <m>\displaystyle \overline{(\epsilon_q - \epsilon_a)^h} = \overline{\epsilon_p^h}.</m>
+        Again
+        <m>\displaystyle \overline{(\epsilon - \epsilon_a)^h} = \left(\bar{\epsilon} - \epsilon_a + \Theta^2\, \frac{d}{d\Theta}\right) \overline{(\epsilon - \epsilon_a)^{h-1}},</m>
+        which with
+        <m>\displaystyle \bar{\epsilon} - \epsilon_a = n\, \Theta</m>
+        gives
+        <m>\displaystyle \overline{(\epsilon - \epsilon_a)^h} = \left(n\, \Theta + \Theta^2\, \frac{d}{d\Theta}\right) \overline{(\epsilon - \epsilon_a)^{h-1}} = n \left(n\, \Theta + \Theta^2\, \frac{d}{d\Theta}\right)^{h-1} \Theta,</m>
+        hence
+        <m>\displaystyle \overline{(\epsilon - \epsilon_a)^h} = \frac{\Gamma (n + h)}{\Gamma (n)}\, \Theta^h.</m></fn>
+    </p>
+    <p>
+        The average values of the powers of the anomalies of the
+        energies are perhaps most easily found as follows. We have
+        identically, since <m>\bar{\epsilon}</m> is a function of <m>\Theta</m>, while <m>\epsilon</m> is a function of
+        the <m>p</m>'s and <m>q</m>'s,
+        <md>
+            <mrow>\Theta^2\, \frac{d}{d\Theta} \int\limits_{\text{phases}}^{\text{all}}\cdots\int (\epsilon - \bar{\epsilon})^h e^{-\frac{\epsilon}{\Theta}}\, dp_1, \ldots dq_n =</mrow>
+            <!-- Original: (229) -->
+            <mrow xml:id="ch7-eq-229" number="yes">\int\limits_{\text{phases}}^{\text{all}}\cdots\int \left[\epsilon\, (\epsilon - \bar{\epsilon})^h - h\, (\epsilon - \bar{\epsilon})^{h-1}\, \Theta^2\, \frac{d\bar{\epsilon}}{d\Theta}\right] e^{-\frac{\epsilon}{\Theta}}\, dp_1, \ldots dq_n</mrow>
+        </md>
+        <em>i. e.</em>, by (108)<!-- XREF: ch4, (108) -->,
+        <!-- Original: (230) -->
+        <md xml:id="ch7-eq-230" number="yes">
+            \Theta^2\, \frac{d}{d\Theta} \left[\overline{(\epsilon - \bar{\epsilon})^h}\, e^{-\frac{\psi}{\Theta}}\right] = \left[\overline{\epsilon\, (\epsilon - \bar{\epsilon})^h} - h\, \overline{(\epsilon - \bar{\epsilon})^{h-1}}\, \Theta^2\, \frac{d\bar{\epsilon}}{d\Theta}\right] e^{-\frac{\psi}{\Theta}},
+        </md>
+        <!-- page 78 (PDF 102) -->
+        or since by <xref ref="ch7-eq-218"/>
+        <md>
+            <mrow>\Theta^2\, \frac{d}{d\Theta}\, e^{-\frac{\psi}{\Theta}} = \bar{\epsilon}\, e^{-\frac{\psi}{\Theta}},</mrow>
+            <mrow>\Theta^2\, \frac{d}{d\Theta}\, \overline{(\epsilon - \bar{\epsilon})^h} + \overline{(\epsilon - \bar{\epsilon})^h}\, \bar{\epsilon} = \overline{\epsilon\, (\epsilon - \bar{\epsilon})^h} - h\, \overline{(\epsilon - \bar{\epsilon})^{h-1}}\, \Theta^2\, \frac{d\bar{\epsilon}}{d\Theta},</mrow>
+            <!-- Original: (231) -->
+            <mrow xml:id="ch7-eq-231" number="yes">\overline{(\epsilon - \bar{\epsilon})^{h+1}} = \Theta^2\, \frac{d}{d\Theta}\, \overline{(\epsilon - \bar{\epsilon})^h} + h\, \overline{(\epsilon - \bar{\epsilon})^{h-1}}\, \Theta^2\, \frac{d\bar{\epsilon}}{d\Theta}.</mrow>
+        </md>
+    </p>
+    <p>
+        In precisely the same way we may obtain for the potential
+        energy
+        <!-- Original: (232) -->
+        <md xml:id="ch7-eq-232" number="yes">
+            \overline{(\epsilon_q - \bar{\epsilon}_q)^{h+1}} = \Theta^2\, \frac{d}{d\Theta}\, \overline{(\epsilon_q - \bar{\epsilon}_q)^h} + h\, \overline{(\epsilon_q - \bar{\epsilon}_q)^{h-1}}\, \Theta^2\, \frac{d\bar{\epsilon}_q}{d\Theta}.
+        </md>
+    </p>
+    <p>
+        By successive applications of <xref ref="ch7-eq-231"/> we obtain
+        <md>
+            <mrow>\overline{(\epsilon - \bar{\epsilon})^2} \amp = D\bar{\epsilon}</mrow>
+            <mrow>\overline{(\epsilon - \bar{\epsilon})^3} \amp = D^2\bar{\epsilon}</mrow>
+            <mrow>\overline{(\epsilon - \bar{\epsilon})^4} \amp = D^3\bar{\epsilon} + 3\, (D\bar{\epsilon})^2</mrow>
+            <mrow>\overline{(\epsilon - \bar{\epsilon})^5} \amp = D^4\bar{\epsilon} + 10\, D\bar{\epsilon}\, D^2\bar{\epsilon}</mrow>
+            <mrow>\overline{(\epsilon - \bar{\epsilon})^6} \amp = D^5\bar{\epsilon} + 15\, D\bar{\epsilon}\, D^3\bar{\epsilon} + 10\, (D^2\bar{\epsilon})^2 + 15\, (D\bar{\epsilon})^3 \text{ etc.}</mrow>
+        </md>
+        where <m>D</m> represents the operator <m>\Theta^2\, d/d\Theta</m>. Similar expressions
+        relating to the potential energy may be derived from
+        <xref ref="ch7-eq-232"/>.
+    </p>
+    <p>
+        For the kinetic energy we may write similar equations in
+        which the averages may be taken either for a single configuration
+        or for the whole ensemble. But since
+        <md>
+            \frac{d\bar{\epsilon}_p}{d\Theta} = \frac{n}{2}
+        </md>
+        the general formula reduces to
+        <!-- Original: (233) -->
+        <md xml:id="ch7-eq-233" number="yes">
+            \overline{(\epsilon_p - \bar{\epsilon}_p)^{h+1}} = \Theta^2\, \frac{d}{d\Theta}\, \overline{(\epsilon_p - \bar{\epsilon}_p)^h} + \tfrac{1}{2}\, n h \Theta^2\, \overline{(\epsilon_p - \bar{\epsilon}_p)^{h-1}}
+        </md>
+        or
+        <!-- Original: (234) -->
+        <md xml:id="ch7-eq-234" number="yes">
+            \frac{\overline{(\epsilon_p - \bar{\epsilon}_p)^{h+1}}}{\bar{\epsilon}_p^{h+1}} = \frac{2 \Theta}{n}\, \frac{d}{d\Theta}\, \frac{\overline{(\epsilon_p - \bar{\epsilon}_p)^h}}{\bar{\epsilon}_p^h} + \frac{2 h}{n}\, \frac{\overline{(\epsilon_p - \bar{\epsilon}_p)^h}}{\bar{\epsilon}_p^h} + \frac{2 h}{n}\, \frac{\overline{(\epsilon_p - \bar{\epsilon}_p)^{h-1}}}{\bar{\epsilon}_p^{h-1}}
+        </md>
+        <!-- page 79 (PDF 103) -->
+        But since identically
+        <md>
+            \frac{\overline{(\epsilon_p - \bar{\epsilon}_p)^0}}{\bar{\epsilon}_p^0} = 1, \qquad \frac{\overline{(\epsilon - \bar{\epsilon})^1}}{\bar{\epsilon}} = 0,
+        </md>
+        the value of the corresponding expression for any index will
+        be independent of <m>\Theta</m> and the formula reduces to
+        <!-- Original: (235) -->
+        <md xml:id="ch7-eq-235" number="yes">
+            \overline{\left(\frac{\epsilon_p - \bar{\epsilon}_p}{\bar{\epsilon}_p}\right)^{h+1}} = \frac{2 h}{n}\, \overline{\left(\frac{\epsilon_p - \bar{\epsilon}_p}{\bar{\epsilon}_p}\right)^h} + \frac{2 h}{n}\, \overline{\left(\frac{\epsilon_p - \bar{\epsilon}_p}{\bar{\epsilon}_p}\right)^{h-1}}
+        </md>
+        we have therefore
+        <!-- Set in two columns in the original: the left column has the indices 0, 1, 2, the right column 3, 4 and "etc." -->
+        <md>
+            <mrow>\overline{\left(\frac{\epsilon_p - \bar{\epsilon}_p}{\bar{\epsilon}_p}\right)^0} = 1, \amp\qquad \overline{\left(\frac{\epsilon_p - \bar{\epsilon}_p}{\bar{\epsilon}_p}\right)^3} = \frac{8}{n^2},</mrow>
+            <mrow>\overline{\left(\frac{\epsilon_p - \bar{\epsilon}_p}{\bar{\epsilon}_p}\right)^1} = 0, \amp\qquad \overline{\left(\frac{\epsilon_p - \bar{\epsilon}_p}{\bar{\epsilon}_p}\right)^4} = \frac{48}{n^3} + \frac{12}{n^2},</mrow>
+            <mrow>\overline{\left(\frac{\epsilon_p - \bar{\epsilon}_p}{\bar{\epsilon}_p}\right)^2} = \frac{2}{n}, \amp\qquad \text{etc.}</mrow>
+        </md><!-- Original: footnote *, its mark printed after "etc." in the display -->
+        <fn xml:id="ch7-fn-anomalies-quadratic">In the case discussed in the preceding foot-notes we get easily
+        <!-- The displays of this footnote are set on their own lines in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle \overline{(\epsilon_q - \bar{\epsilon}_q)^h} = \overline{(\epsilon_p - \bar{\epsilon}_p)^h},</m>
+        and
+        <m>\displaystyle \overline{\left(\frac{\epsilon_q - \bar{\epsilon}_q}{\bar{\epsilon}_q - \epsilon_a}\right)^h} = \overline{\left(\frac{\epsilon_p - \bar{\epsilon}_p}{\bar{\epsilon}_p}\right)^h}.</m>
+        For the total energy we have in this case
+        <m>\displaystyle \overline{\left(\frac{\epsilon - \bar{\epsilon}}{\bar{\epsilon} - \epsilon_a}\right)^{h+1}} = \frac{h}{n}\, \overline{\left(\frac{\epsilon - \bar{\epsilon}}{\bar{\epsilon} - \epsilon_a}\right)^h} + \frac{h}{n}\, \overline{\left(\frac{\epsilon - \bar{\epsilon}}{\bar{\epsilon} - \epsilon_a}\right)^{h-1}}.</m>
+        <!-- Set in two columns in the original: indices 2 and 3 on the left, 4 and "etc." on the right. -->
+        <m>\displaystyle \overline{\left(\frac{\epsilon - \bar{\epsilon}}{\bar{\epsilon} - \epsilon_a}\right)^2} = \frac{1}{n}.</m>
+        <m>\displaystyle \overline{\left(\frac{\epsilon - \bar{\epsilon}}{\bar{\epsilon} - \epsilon_a}\right)^4} = \frac{3}{n^2} + \frac{6}{n^3},</m>
+        <m>\displaystyle \overline{\left(\frac{\epsilon - \bar{\epsilon}}{\bar{\epsilon} - \epsilon_a}\right)^3} = \frac{2}{n^2},</m>
+        etc.</fn>
+    </p>
+    <p>
+        It will be observed that when <m>\psi</m> or <m>\bar{\epsilon}</m> is given as function of
+        <m>\Theta</m>, all averages of the form <m>\overline{\epsilon^h}</m> or <m>\overline{(\epsilon - \bar{\epsilon})^h}</m> are thereby deter<!-- page 80 (PDF 104): the word "determined" is divided "deter-" / "mined" across the page turn -->mined.
+        <!-- PDF 104 (p. 80) is faded and out of focus in the scan, and the library's text layer has nothing for it. Every word and symbol of this page was read from 300-dpi zooms of the blurred image; see the notes. -->
+        So also if <m>\psi_q</m> or <m>\bar{\epsilon}_q</m> is given as function of <m>\Theta</m>, all
+        averages of the form <m>\overline{\epsilon_q^h}</m> or <m>\overline{(\epsilon_q - \bar{\epsilon}_q)^h}</m> are determined. But
+        <md>
+            \bar{\epsilon}_q = \bar{\epsilon} - \tfrac{1}{2}\, n \Theta.
+        </md>
+        Therefore if any one of the quantities <m>\psi</m>, <m>\psi_q</m>, <m>\bar{\epsilon}</m>, <m>\bar{\epsilon}_q</m> is known
+        as function of <m>\Theta</m>, and <m>n</m> is also known, all averages of any of
+        the forms mentioned are thereby determined as functions of
+        the same variable. In any case all averages of the form
+        <md>
+            \overline{\left(\frac{\epsilon_p - \bar{\epsilon}_p}{\bar{\epsilon}_p}\right)^h}
+        </md>
+        are known in terms of <m>n</m> alone, and have the same value
+        whether taken for the whole ensemble or limited to any
+        particular configuration.
+    </p>
+    <p>
+        If we differentiate the equation
+        <!-- Original: (236) -->
+        <md xml:id="ch7-eq-236" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n = 1
+        </md>
+        with respect to <m>a_1</m>, and multiply by <m>\Theta</m>, we have
+        <!-- Original: (237) -->
+        <md xml:id="ch7-eq-237" number="yes">
+            \int \cdots \int \left[\frac{d\psi}{da_1} - \frac{d\epsilon}{da_1}\right] e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n = 0.
+        </md>
+        Differentiating again, with respect to <m>a_1</m>, with respect to <m>a_2</m>,
+        and with respect to <m>\Theta</m>, we have
+        <!-- Original: (238) -->
+        <md xml:id="ch7-eq-238" number="yes">
+            \int \cdots \int \left[\frac{d^2\psi}{da_1^2} - \frac{d^2\epsilon}{da_1^2} + \frac{1}{\Theta} \left(\frac{d\psi}{da_1} - \frac{d\epsilon}{da_1}\right)^2\right] e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n = 0,
+        </md>
+        <md>
+            <mrow>\int \cdots \int \left[\frac{d^2\psi}{da_1\, da_2} - \frac{d^2\epsilon}{da_1\, da_2} + \frac{1}{\Theta} \left(\frac{d\psi}{da_1} - \frac{d\epsilon}{da_1}\right) \left(\frac{d\psi}{da_2} - \frac{d\epsilon}{da_2}\right)\right]</mrow>
+            <!-- Original: (239) -->
+            <mrow xml:id="ch7-eq-239" number="yes">\qquad\qquad e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n = 0,</mrow>
+        </md>
+        <md>
+            <mrow>\int \cdots \int \left[\frac{d^2\psi}{da_1\, d\Theta} + \left(\frac{d\psi}{da_1} - \frac{d\epsilon}{da_1}\right) \left(\frac{1\, d\psi}{\Theta\, d\Theta} - \frac{\psi - \epsilon}{\Theta^2}\right)\right]</mrow>
+            <!-- Original: (240) -->
+            <mrow xml:id="ch7-eq-240" number="yes">\qquad\qquad e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n = 0.</mrow>
+        </md>
+    </p>
+    <!-- page 81 (PDF 105) -->
+    <p>
+        The multiple integrals in the last four equations represent the
+        average values of the expressions in the brackets, which we
+        may therefore set equal to zero. The first gives
+        <!-- Original: (241) -->
+        <md xml:id="ch7-eq-241" number="yes">
+            \frac{d\psi}{da_1} = \frac{\overline{d\epsilon}}{da_1} = - \bar{A}_1,
+        </md>
+        as already obtained. With this relation and <xref ref="ch7-eq-191"/> we get
+        from the other equations
+        <!-- Original: (242) -->
+        <md xml:id="ch7-eq-242" number="yes">
+            \overline{(A_1 - \bar{A}_1)^2} = \Theta \left(\frac{\overline{d^2\epsilon}}{da_1^2} - \frac{d^2\psi}{da_1^2}\right) = \Theta \left(\frac{d\bar{A}_1}{da_1} - \frac{\overline{dA_1}}{da_1}\right)
+        </md>
+        <md>
+            <mrow>\overline{(A_1 - \bar{A}_1)\, (A_2 - \bar{A}_2)} \amp = \Theta \left(\frac{\overline{d^2\epsilon}}{da_1\, da_2} - \frac{d^2\psi}{da_1\, da_2}\right)</mrow>
+            <!-- Original: (243), printed beside the second of these three lines -->
+            <mrow xml:id="ch7-eq-243" number="yes">\amp = \Theta \left(\frac{d\bar{A}_1}{da_2} - \frac{\overline{dA_1}}{da_2}\right) = \Theta \left(\frac{d\bar{A}_2}{da_1} - \frac{\overline{dA_2}}{da_1}\right)</mrow>
+            <mrow>\overline{(A_1 - \bar{A}_1)\, (\epsilon - \bar{\epsilon})} \amp = - \Theta^2\, \frac{d^2\psi}{da_1\, d\Theta} = \Theta^2\, \frac{d\bar{A}_1}{d\Theta} = - \Theta^2\, \frac{d\bar{\eta}}{da_1}.</mrow>
+        </md>
+        We may add for comparison equation <xref ref="ch7-eq-205"/>, which might be
+        derived from <xref ref="ch7-eq-236"/> by differentiating twice with respect to <m>\Theta</m>:
+        <!-- Original: (244) -->
+        <md xml:id="ch7-eq-244" number="yes">
+            \overline{(\epsilon - \bar{\epsilon})^2} = - \Theta^3\, \frac{d^2\psi}{d\Theta^2} = \Theta^2\, \frac{d\bar{\epsilon}}{d\Theta}.
+        </md>
+        The two last equations give
+        <!-- Original: (245) -->
+        <!-- As printed: d\bar{A} in the fraction has no subscript 1 (PDF 105, read at 600 dpi). -->
+        <md xml:id="ch7-eq-245" number="yes">
+            \overline{(A_1 - \bar{A}_1)\, (\epsilon - \bar{\epsilon})} = \frac{d\bar{A}}{d\bar{\epsilon}}\, \overline{(\epsilon - \bar{\epsilon})^2}.
+        </md>
+    </p>
+    <p>
+        If <m>\psi</m> or <m>\bar{\epsilon}</m> is known as function of <m>\Theta</m>, <m>a_1</m>, <m>a_2</m>, etc., <m>\overline{(\epsilon - \bar{\epsilon})^2}</m> may
+        be obtained by differentiation as function of the same variables.
+        And if <m>\psi</m>, or <m>\bar{A}_1</m>, or <m>\bar{\eta}</m> is known as function of <m>\Theta</m>, <m>a_1</m>, etc.,
+        <m>\overline{(A_1 - A_1)\, (\epsilon - \bar{\epsilon})}</m><!-- As printed: the second A_1 has no bar of its own under the long overline (PDF 105, read at 900 dpi), where (243), (245) and the same expression four lines below have \bar{A}_1. --> may be obtained by differentiation. But
+        <m>\overline{(A_1 - \bar{A}_1)^2}</m> and <m>\overline{(A_1 - \bar{A}_1)\, (A_2 - \bar{A}_2)}</m> cannot be obtained in any
+        similar manner. We have seen that <m>\overline{(\epsilon - \bar{\epsilon})^2}</m> is in general a
+        vanishing quantity for very great values of <m>n</m>, which we may
+        regard as contained implicitly in <m>\Theta</m> as a divisor. The same is
+        true of <m>\overline{(A_1 - \bar{A}_1)\, (\epsilon - \bar{\epsilon})}</m>. It does not appear that we can
+        assert the same of <m>\overline{(A_1 - \bar{A}_1)^2}</m> or <m>\overline{(A_1 - \bar{A}_1)\, (A_2 - \bar{A}_2)}</m>, since
+        <!-- page 82 (PDF 106) -->
+        <m>d^2\epsilon/da_1^2</m> may be very great. The quantities <m>d^2\epsilon/da_1^2</m> and <m>d^2\psi/da_1^2</m>
+        belong to the class called elasticities. The former expression
+        represents an elasticity measured under the condition that
+        while <m>a_1</m> is varied the internal coördinates <m>q_1, \ldots q_n</m> all remain
+        fixed. The latter is an elasticity measured under the condition
+        that when <m>a_1</m> is varied the ensemble remains canonically
+        distributed within the same modulus. This corresponds to
+        an elasticity in physics measured under the condition of constant
+        temperature. It is evident that the former is greater
+        than the latter, and it may be enormously greater.
+    </p>
+    <p>
+        The divergences of the force <m>A_1</m> from its average value are
+        due in part to the differences of energy in the systems of the
+        ensemble, and in part to the differences in the value of
+        the forces which exist in systems of the same energy. If we
+        write <m>\overline{A_1}|_{\epsilon}</m> for the average value of <m>A_1</m> in systems of the
+        ensemble which have any same energy, it will be determined
+        by the equation
+        <!-- Original: (246) -->
+        <md xml:id="ch7-eq-246" number="yes">
+            \overline{A_1}|_{\epsilon} = \frac{\displaystyle\int \cdots \int - \frac{d\epsilon}{da_1}\, e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n}{\displaystyle\int \cdots \int e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n}
+        </md>
+        where the limits of integration in both multiple integrals are
+        two values of the energy which differ infinitely little, say <m>\epsilon</m> and
+        <m>\epsilon + d\epsilon</m>. This will make the factor <m>e^{\frac{\psi - \epsilon}{\Theta}}</m> constant within the
+        limits of integration, and it may be cancelled in the numerator
+        and denominator, leaving
+        <!-- Original: (247) -->
+        <md xml:id="ch7-eq-247" number="yes">
+            \overline{A_1}|_{\epsilon} = \frac{\displaystyle\int \cdots \int - \frac{d\epsilon}{da_1}\, dp_1 \ldots dq_n}{\displaystyle\int \cdots \int dp_1 \ldots dq_n}
+        </md>
+        where the integrals as before are to be taken between <m>\epsilon</m> and
+        <m>\epsilon + d\epsilon</m>. <m>\overline{A_1}|_{\epsilon}</m> is therefore independent of <m>\Theta</m>, being a function
+        of the energy and the external coördinates.
+    </p>
+    <!-- page 83 (PDF 107) -->
+    <p>
+        Now we have identically
+        <md>
+            A_1 - \bar{A}_1 = (A_1 - \overline{A_1}|_{\epsilon}) + (\overline{A_1}|_{\epsilon} - \bar{A}_1),
+        </md>
+        where <m>A_1 - \overline{A_1}|_{\epsilon}</m> denotes the excess of the force (tending to
+        increase <m>a_1</m>) exerted by any system above the average of such
+        forces for systems of the same energy. Accordingly,
+        <md>
+            \overline{(A_1 - \bar{A}_1)^2} = \overline{(A_1 - \overline{A_1}|_{\epsilon})^2} + 2\, \overline{(A_1 - \overline{A_1}|_{\epsilon})(\overline{A_1}|_{\epsilon} - \bar{A}_1)} + \overline{(\overline{A_1}|_{\epsilon} - \bar{A}_1)^2}.
+        </md>
+        But the average value of <m>(A_1 - \overline{A_1}|_{\epsilon})\, (\overline{A_1}|_{\epsilon} - \bar{A}_1)</m> for systems
+        of the ensemble which have the same energy is zero, since for
+        such systems the second factor is constant. Therefore the
+        average for the whole ensemble is zero, and
+        <!-- Original: (248) -->
+        <md xml:id="ch7-eq-248" number="yes">
+            \overline{(A_1 - \bar{A}_1)^2} = \overline{(A_1 - \overline{A_1}|_{\epsilon})^2} + \overline{(\overline{A_1}|_{\epsilon} - \bar{A}_1)^2}.
+        </md>
+        In the same way it may be shown that
+        <!-- Original: (249) -->
+        <md xml:id="ch7-eq-249" number="yes">
+            \overline{(A_1 - \bar{A}_1)\, (\epsilon - \bar{\epsilon})} = \overline{(\overline{A_1}|_{\epsilon} - \bar{A}_1)\, (\epsilon - \bar{\epsilon})}.
+        </md>
+        It is evident that in ensembles in which the anomalies of
+        energy <m>\epsilon - \bar{\epsilon}</m> may be regarded as insensible the same will be
+        true of the quantities represented by <m>\overline{A_1}|_{\epsilon} - \bar{A}_1</m>.
+    </p>
+    <p>
+        The properties of quantities of the form <m>\overline{A_1}|_{\epsilon}</m> will be
+        farther considered in <xref ref="ch10" text="custom">Chapter X</xref>, which will be devoted to
+        ensembles of constant energy.
+    </p>
+    <p>
+        It may not be without interest to consider some general
+        formulae relating to averages in a canonical ensemble, which
+        embrace many of the results which have been given in this
+        chapter.
+    </p>
+    <p>
+        Let <m>u</m> be any function of the internal and external coördinates
+        with the momenta and modulus. We have by definition
+        <!-- Original: (250) -->
+        <md xml:id="ch7-eq-250" number="yes">
+            \bar{u} = \int\limits_{\text{phases}}^{\text{all}}\cdots\int u\, e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n
+        </md>
+        If we differentiate with respect to <m>\Theta</m>, we have
+        <md>
+            \frac{d\bar{u}}{d\Theta} = \int\limits_{\text{phases}}^{\text{all}}\cdots\int \left(\frac{du}{d\Theta} - \frac{u}{\Theta^2}\, (\psi - \epsilon) + \frac{u}{\Theta}\, \frac{d\psi}{d\Theta}\right) e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n,
+        </md>
+        <!-- page 84 (PDF 108) -->
+        or
+        <!-- Original: (251) -->
+        <md xml:id="ch7-eq-251" number="yes">
+            \frac{d\bar{u}}{d\Theta} = \frac{\overline{du}}{d\Theta} - \frac{\overline{u\, (\psi - \epsilon)}}{\Theta^2} + \frac{\bar{u}}{\Theta}\, \frac{d\psi}{d\Theta}.
+        </md>
+        Setting <m>u = 1</m> in this equation, we get
+        <md>
+            \frac{d\psi}{d\Theta} = \frac{\psi - \bar{\epsilon}}{\Theta},
+        </md>
+        and substituting this value, we have
+        <md>
+            \frac{d\bar{u}}{d\Theta} = \frac{\overline{du}}{d\Theta} + \frac{\overline{u\epsilon}}{\Theta^2} - \frac{\bar{u}\bar{\epsilon}}{\Theta^2}
+        </md>
+        or
+        <!-- Original: (252) -->
+        <md xml:id="ch7-eq-252" number="yes">
+            \Theta^2\, \frac{d\bar{u}}{d\Theta} - \Theta^2\, \frac{\overline{du}}{d\Theta} = \overline{u\epsilon} - \bar{u}\bar{\epsilon} = \overline{(u - \bar{u})\, (\epsilon - \bar{\epsilon})}.
+        </md>
+    </p>
+    <p>
+        If we differentiate equation <xref ref="ch7-eq-250"/> with respect to <m>a</m> (which
+        may represent any of the external coördinates), and write <m>A</m>
+        for the force <m>- \dfrac{d\epsilon}{dA}</m><!-- As printed: dA, a capital A, in the denominator, where the external coördinate is a (PDF 108). -->, we get
+        <md>
+            \frac{d\bar{u}}{da} = \int\limits_{\text{phases}}^{\text{all}}\cdots\int \left(\frac{du}{da} + \frac{u}{\Theta}\, \frac{d\psi}{da} + \frac{u}{\Theta}\, A\right) e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n
+        </md>
+        or
+        <!-- Original: (253) -->
+        <md xml:id="ch7-eq-253" number="yes">
+            \frac{d\bar{u}}{da} = \frac{\overline{du}}{da} + \frac{\bar{u}}{\Theta}\, \frac{d\psi}{da} + \frac{\overline{uA}}{\Theta}
+        </md>
+        Setting <m>u = 1</m> in this equation, we get
+        <md>
+            \frac{d\psi}{da} = - \bar{A}.
+        </md>
+        Substituting this value, we have
+        <!-- Original: (254) -->
+        <md xml:id="ch7-eq-254" number="yes">
+            \frac{d\bar{u}}{da} = \frac{\overline{du}}{da} + \frac{\overline{uA}}{\Theta} - \frac{\bar{u}\bar{A}}{\Theta},
+        </md>
+        or
+        <!-- Original: (255) -->
+        <md xml:id="ch7-eq-255" number="yes">
+            \Theta\, \frac{d\bar{u}}{da} - \Theta\, \frac{\overline{du}}{da} = \overline{uA} - \bar{u}\bar{A} = \overline{(u - \bar{u})\, (A - \bar{A})}.
+        </md>
+    </p>
+    <p>
+        Repeated applications of the principles expressed by equations
+        <xref ref="ch7-eq-252"/> and <xref ref="ch7-eq-255"/> are perhaps best made in the particular
+        cases. Yet we may write <xref ref="ch7-eq-252"/> in this form
+        <!-- page 85 (PDF 109) -->
+        <!-- Original: (256) -->
+        <md xml:id="ch7-eq-256" number="yes">
+            \overline{(\epsilon + D)\, (u - \bar{u})} = 0,
+        </md>
+        where <m>D</m> represents the operator <m>\Theta^2\, d/d\Theta</m>.
+        Hence
+        <!-- Original: (257) -->
+        <md xml:id="ch7-eq-257" number="yes">
+            \overline{(\epsilon + D)^h\, (u - \bar{u})} = 0,
+        </md>
+        where <m>h</m> is any positive whole number. It will be observed,
+        that since <m>\epsilon</m> is not function of <m>\Theta</m>, <m>(\epsilon + D)^h</m> may be expanded by
+        the binomial theorem. Or, we may write
+        <!-- Original: (258) -->
+        <md xml:id="ch7-eq-258" number="yes">
+            \overline{(\epsilon + D)\, u} = (\bar{\epsilon} + D)\, \bar{u},
+        </md>
+        whence
+        <!-- Original: (259) -->
+        <md xml:id="ch7-eq-259" number="yes">
+            \overline{(\epsilon + D)^h\, u} = (\bar{\epsilon} + D)^h\, \bar{u}.
+        </md>
+        But the operator <m>(\bar{\epsilon} + D)^h</m>, although in some respects more
+        simple than the operator without the average sign on the <m>\epsilon</m>,
+        cannot be expanded by the binomial theorem, since <m>\bar{\epsilon}</m> is a
+        function of <m>\Theta</m> with the external coördinates.
+    </p>
+    <p>
+        So from equation <xref ref="ch7-eq-254"/> we have
+        <!-- Original: (260) -->
+        <md xml:id="ch7-eq-260" number="yes">
+            \overline{\left(\frac{A}{\Theta} + \frac{d}{da}\right) (u - \bar{u})} = 0,
+        </md>
+        whence
+        <!-- Original: (261) -->
+        <md xml:id="ch7-eq-261" number="yes">
+            \overline{\left(\frac{A}{\Theta} + \frac{d}{da}\right)^h (u - \bar{u})} = 0;
+        </md>
+        and
+        <!-- Original: (262) -->
+        <md xml:id="ch7-eq-262" number="yes">
+            \overline{\left(\frac{A}{\Theta} + \frac{d}{da}\right) u} = \left(\frac{\bar{A}}{\Theta} + \frac{d}{da}\right) \bar{u},
+        </md>
+        whence
+        <!-- Original: (263) -->
+        <md xml:id="ch7-eq-263" number="yes">
+            \overline{\left(\frac{A}{\Theta} + \frac{d}{da}\right)^h u} = \left(\frac{\bar{A}}{\Theta} + \frac{d}{da}\right)^h \bar{u}.
+        </md>
+        The binomial theorem cannot be applied to these operators.
+    </p>
+    <p>
+        Again, if we now distinguish, as usual, the several external
+        coördinates by suffixes, we may apply successively to the
+        expression <m>u - \bar{u}</m> any or all of the operators
+        <!-- Original: (264) -->
+        <md xml:id="ch7-eq-264" number="yes">
+            \epsilon + \Theta^2\, \frac{d}{d\Theta}, \quad A_1 + \Theta\, \frac{d}{da_1}, \quad A_2 + \Theta\, \frac{d}{da_2}, \quad \text{etc.}
+        </md>
+        <!-- page 86 (PDF 110) -->
+        as many times as we choose, and in any order, the average
+        value of the result will be zero. Or, if we apply the same
+        operators to <m>u</m>, and finally take the average value, it will be the
+        same as the value obtained by writing the sign of average
+        separately as <m>u</m>, and on <m>\epsilon</m>, <m>A_1</m>, <m>A_2</m>, etc., in all the operators.
+    </p>
+    <p>
+        If <m>u</m> is independent of the momenta, formulae similar to
+        the preceding, but having <m>\epsilon_q</m> in place of <m>\epsilon</m>, may be derived
+        from equation <xref ref="ch7-eq-179"/>.
     </p>
 </chapter>

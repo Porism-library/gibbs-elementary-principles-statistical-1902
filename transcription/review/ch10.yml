@@ -1,0 +1,3 @@
+entry: ch10
+decisions: []
+summary: "The single reviewer (claude) checked PDF pages 139-152 and reported no findings. The misprints the reviewer confirmed as printed (ϵ^φ dϵ on p. 123, the missing square in (407), 'de' in (417), 'dφ d log V' on p. 121, 'If n < 2' on p. 127, the bare first bar of (400)) are already kept as printed with comments. A read-through of the file found no further error, so nothing was changed."

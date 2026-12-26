@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: J. Willard Gibbs, Elementary principles in statistical mechanics, New York, Charles Scribner's Sons, 1902. -->
+<!-- Catalog record: books/gibbs-elementary-principles-statistical-1902.yml.  Scan: internet-archive elementaryprinci00gibbrich. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-gibbs-elementary-principles-statistical-1902">
+        <title>Elementary principles in statistical mechanics</title>
+        <subtitle>Developed with especial reference to the rational foundation of thermodynamics</subtitle>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Preface, printed pages vii-xii -->
+            <xi:include href="entries/preface.ptx"/>
+            <!-- contents: Contents, made by PreTeXt -->
+        </frontmatter>
+
+        <!-- Original: I. General notions. The principle of conservation of extension-in-phase, printed pages 3-19 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. Application of the principle of conservation of extension-in-phase to the theory of errors, printed pages 20-25 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. Application of the principle of conservation of extension-in-phase to the integration of the differential equations of motion, printed pages 26-31 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. On the distribution in phase called canonical, in which the index of probability is a linear function of the energy, printed pages 32-45 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. Average values in a canonical ensemble of systems, printed pages 46-56 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. Extension in configuration and extension in velocity, printed pages 57-67 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. Farther discussion of averages in a canonical ensemble of systems, printed pages 68-86 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: VIII. On certain important functions of the energies of a system, printed pages 87-99 -->
+        <xi:include href="entries/ch8.ptx"/>
+        <!-- Original: IX. The function φ and the canonical distribution, printed pages 100-114 -->
+        <xi:include href="entries/ch9.ptx"/>
+        <!-- Original: X. On a distribution in phase called microcanonical in which all the systems have the same energy, printed pages 115-128 -->
+        <xi:include href="entries/ch10.ptx"/>
+        <!-- Original: XI. Maximum and minimum properties of various distributions in phase, printed pages 129-138 -->
+        <xi:include href="entries/ch11.ptx"/>
+        <!-- Original: XII. On the motion of systems and ensembles of systems through long periods of time, printed pages 139-151 -->
+        <xi:include href="entries/ch12.ptx"/>
+        <!-- Original: XIII. Effect of various processes on an ensemble of systems, printed pages 152-164 -->
+        <xi:include href="entries/ch13.ptx"/>
+        <!-- Original: XIV. Discussion of thermodynamic analogies, printed pages 165-186 -->
+        <xi:include href="entries/ch14.ptx"/>
+        <!-- Original: XV. Systems composed of molecules, printed pages 187-207 -->
+        <xi:include href="entries/ch15.ptx"/>
+
+    </book>
+</pretext>

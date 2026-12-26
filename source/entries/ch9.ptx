@@ -1,8 +1,671 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: IX. The function φ and the canonical distribution -->
 <chapter xml:id="ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>The function φ and the canonical distribution</title>
+    <title>The function <m>\phi</m> and the canonical distribution</title>
+    <!-- A short title without mathematics, as PreTeXt asks for a title containing m (running heads, contents). -->
+    <shorttitle>The function φ and the canonical distribution</shorttitle>
+
+    <!-- page 100 (PDF 124) -->
+    <!-- The heading is printed in capitals, "CHAPTER IX." over the title, which ends in a full stop. -->
+    <!-- A reader's pencil marks (underlines, a box round "density-in-energy") on this and later pages are not transcribed. -->
     <p>
-        Not yet transcribed (printed pages 100-114).
+        In this chapter we shall return to the consideration of the
+        canonical distribution, in order to investigate those properties
+        which are especially related to the function of the energy
+        which we have denoted by <m>\phi</m>.
+    </p>
+    <p>
+        If we denote by <m>N</m>, as usual, the total number of systems
+        in the ensemble,
+        <md>
+            N e^{\frac{\psi-\epsilon}{\Theta}+\phi}\, d\epsilon
+        </md>
+        will represent the number having energies between the limits
+        <m>\epsilon</m> and <m>\epsilon + d\epsilon</m>. The expression
+        <!-- Original: (317) -->
+        <md xml:id="ch9-eq-317" number="yes">
+            N e^{\frac{\psi-\epsilon}{\Theta}+\phi}
+        </md>
+        represents what may be called the <em>density-in-energy</em>. This
+        vanishes for <m>\epsilon = \infty</m>, for otherwise the necessary equation
+        <!-- Original: (318) -->
+        <md xml:id="ch9-eq-318" number="yes">
+            \int\limits_{V=0}^{\epsilon=\infty} e^{\frac{\psi-\epsilon}{\Theta}+\phi}\, d\epsilon = 1
+        </md>
+        could not be fulfilled. For the same reason the density-in-energy
+        will vanish for <m>\epsilon = -\infty</m>, if that is a possible value of
+        the energy. Generally, however, the least possible value of
+        the energy will be a finite value, for which, if <m>n \gt 2</m>, <m>e^{\phi}</m> will
+        vanish,<!-- Original: footnote * on page 100 --><fn xml:id="ch9-fn-1">See page 96<!-- XREF: ch8, between (305) and (306), page 96 (PDF 120), the statement that e^φ vanishes for the least possible value of ε when n > 2 -->.</fn>
+        and therefore the density-in-energy. Now the density-in-energy
+        is necessarily positive, and since it vanishes for
+        extreme values of the energy if <m>n \gt 2</m>, it must have a maximum
+        in such cases, in which the energy may be said to have
+        <!-- page 101 (PDF 125) -->
+        its most common or most probable value, and which is
+        determined by the equation
+        <!-- Original: (319) -->
+        <md xml:id="ch9-eq-319" number="yes">
+            \frac{d\phi}{d\epsilon} = \frac{1}{\Theta}.
+        </md>
+    </p>
+    <p>
+        This value of <m>d\phi/d\epsilon</m> is also, when <m>n \gt 2</m>, its average value
+        in the ensemble. For we have identically, by integration by
+        parts,
+        <!-- Original: (320) -->
+        <md xml:id="ch9-eq-320" number="yes">
+            \int\limits_{V=0}^{\epsilon=\infty} \frac{d\phi}{d\epsilon}\, e^{\frac{\psi-\epsilon}{\Theta}+\phi}\, d\epsilon = \left[e^{\frac{\psi-\epsilon}{\Theta}+\phi}\right]_{V=0}^{\epsilon=\infty} + \frac{1}{\Theta} \int\limits_{V=0}^{\epsilon=\infty} e^{\frac{\psi-\epsilon}{\Theta}+\phi}\, d\epsilon.
+        </md>
+    </p>
+    <p xml:id="ch9-p-brackets-vanish">
+        If <m>n \gt 2</m>, the expression in the brackets, which multiplied by <m>N</m>
+        would represent the density-in-energy, vanishes at the limits,
+        and we have by (269)<!-- XREF: ch8, (269) --> and <xref ref="ch9-eq-318"/>
+        <!-- Original: (321) -->
+        <!-- The bar of average is printed over the numerator d\phi only, the book's way of marking the average of a differential coefficient; written over the whole fraction, as in ch10. -->
+        <md xml:id="ch9-eq-321" number="yes">
+            \overline{\frac{d\phi}{d\epsilon}} = \frac{1}{\Theta}.
+        </md>
+    </p>
+    <p>
+        It appears, therefore, that for systems of more than two degrees
+        of freedom, the average value of <m>d\phi/d\epsilon</m> in an ensemble canonically
+        distributed is identical with the value of the same differential
+        coefficient as calculated for the most common energy
+        in the ensemble, both values being reciprocals of the modulus.
+    </p>
+    <p>
+        Hitherto, in our consideration of the quantities <m>V</m>, <m>V_q</m>, <m>V_p</m>, <m>\phi</m>,
+        <m>\phi_q</m>, <m>\phi_p</m>, we have regarded the external coördinates as constant.
+        It is evident, however, from their definitions that <m>V</m> and <m>\phi</m> are
+        in general functions of the external coördinates and the energy
+        (<m>\epsilon</m>), that <m>V_q</m> and <m>\phi_q</m> are in general functions of the external
+        coördinates and the potential energy (<m>\epsilon_q</m>). <m>V_p</m> and <m>\phi_p</m> we have
+        found to be functions of the kinetic energy (<m>\epsilon_p</m>) alone. In the
+        equation
+        <!-- Original: (322) -->
+        <md xml:id="ch9-eq-322" number="yes">
+            e^{-\frac{\psi}{\Theta}} = \int\limits_{V=0}^{\epsilon=\infty} e^{-\frac{\epsilon}{\Theta}+\phi}\, d\epsilon,
+        </md>
+        by which <m>\psi</m> may be determined, <m>\Theta</m> and the external coördinates
+        (contained implicitly in <m>\phi</m>) are constant in the integration.
+        The equation shows that <m>\psi</m> is a function of these constants.
+        <!-- page 102 (PDF 126) -->
+        If their values are varied, we shall have by differentiation, if
+        <m>n \gt 2</m>,
+        <md>
+            <mrow>e^{-\frac{\psi}{\Theta}} \left(-\frac{1}{\Theta}\, d\psi + \frac{\psi}{\Theta^2}\, d\Theta\right) \amp = \frac{1}{\Theta^2}\, d\Theta \int\limits_{V=0}^{\epsilon=\infty} \epsilon\, e^{-\frac{\epsilon}{\Theta}+\phi}\, d\epsilon</mrow>
+            <!-- Original: (323) -->
+            <mrow xml:id="ch9-eq-323" number="yes">\amp \quad + da_1 \int\limits_{V=0}^{\epsilon=\infty} \frac{d\phi}{da_1}\, e^{-\frac{\epsilon}{\Theta}+\phi}\, d\epsilon + da_2 \int\limits_{V=0}^{\epsilon=\infty} \frac{d\phi}{da_2}\, e^{-\frac{\epsilon}{\Theta}+\phi}\, d\epsilon + \text{etc.}</mrow>
+        </md>
+        (Since <m>e^{\phi}</m> vanishes with <m>V</m>, when <m>n \gt 2</m>, there are no terms due
+        to the variations of the limits.) Hence by (269)<!-- XREF: ch8, (269) -->
+        <!-- Original: (324) -->
+        <md xml:id="ch9-eq-324" number="yes">
+            -\frac{1}{\Theta}\, d\psi + \frac{\psi}{\Theta^2}\, d\Theta = \frac{\bar{\epsilon}}{\Theta^2}\, d\Theta + \overline{\frac{d\phi}{da_1}}\, da_1 + \overline{\frac{d\phi}{da_2}}\, da_2 + \text{etc.},
+        </md>
+        or, since
+        <!-- Original: (325) -->
+        <!-- As printed, a plus sign in the numerator; a reader's pencil blot covers the top of it. (331) and the definition of \eta imply a minus. Kept as printed. -->
+        <md xml:id="ch9-eq-325" number="yes">
+            \frac{\psi + \bar{\epsilon}}{\Theta} = \bar{\eta},
+        </md>
+        <!-- Original: (326) -->
+        <md xml:id="ch9-eq-326" number="yes">
+            d\psi = \bar{\eta}\, d\Theta - \Theta\, \overline{\frac{d\phi}{da_1}}\, da_1 - \Theta\, \overline{\frac{d\phi}{da_2}}\, da_2 - \text{etc.}
+        </md>
+        Comparing this with <xref ref="ch4-eq-112"/>, we get
+        <!-- Original: (327) -->
+        <md xml:id="ch9-eq-327" number="yes">
+            \overline{\frac{d\phi}{da_1}} = \frac{\overline{A_1}}{\Theta}, \quad \overline{\frac{d\phi}{da_2}} = \frac{\overline{A_2}}{\Theta}, \quad \text{etc.}
+        </md>
+        The first of these equations might be written<!-- Original: footnote * on page 102 --><fn xml:id="ch9-fn-2">See equations <xref ref="ch9-eq-321"/> and <xref ref="ch4-eq-104"/>. Suffixes are here added to the differential
+        coefficients, to make the meaning perfectly distinct, although the same quantities
+        may be written elsewhere without the suffixes, when it is believed that
+        there is no danger of misapprehension. The suffixes indicate the quantities
+        which are constant in the differentiation, the single letter <m>a</m> standing for all
+        the letters <m>a_1</m>, <m>a_2</m>, etc., or all except the one which is explicitly varied.</fn>
+        <!-- Original: (328) -->
+        <!-- The suffix of the last factor reads "a, q" on the page (600 dpi), where p, q might be expected. Kept as printed. -->
+        <md xml:id="ch9-eq-328" number="yes">
+            \overline{\left(\frac{d\phi}{da_1}\right)_{\epsilon, a}} = -\overline{\left(\frac{d\phi}{d\epsilon}\right)_{a}}\; \overline{\left(\frac{d\epsilon}{da_1}\right)_{a, q}}
+        </md>
+        but must not be confounded with the equation
+        <!-- Original: (329) -->
+        <md xml:id="ch9-eq-329" number="yes">
+            \overline{\left(\frac{d\phi}{da_1}\right)_{\epsilon, a}} = -\overline{\left(\frac{d\phi}{d\epsilon}\right)_{a} \left(\frac{d\epsilon}{da_1}\right)_{\phi, a}}
+        </md>
+        which is derived immediately from the identity
+        <!-- Original: (330) -->
+        <md xml:id="ch9-eq-330" number="yes">
+            \left(\frac{d\phi}{da_1}\right)_{\epsilon, a} = -\left(\frac{d\phi}{d\epsilon}\right)_{a} \left(\frac{d\epsilon}{da_1}\right)_{\phi, a}
+        </md>
+    </p>
+    <!-- page 103 (PDF 127) -->
+    <p>
+        Moreover, if we eliminate <m>d\psi</m> from <xref ref="ch9-eq-326"/> by the equation
+        <!-- Original: (331) -->
+        <md xml:id="ch9-eq-331" number="yes">
+            d\psi = \Theta\, d\bar{\eta} + \bar{\eta}\, d\Theta + d\bar{\epsilon},
+        </md>
+        obtained by differentiating <xref ref="ch9-eq-325"/>, we get
+        <!-- Original: (332) -->
+        <md xml:id="ch9-eq-332" number="yes">
+            d\bar{\epsilon} = -\Theta\, d\bar{\eta} - \Theta\, \overline{\frac{d\phi}{da_1}}\, da_1 - \Theta\, \overline{\frac{d\phi}{da_2}}\, da_2 - \text{etc.},
+        </md>
+        or by <xref ref="ch9-eq-321"/>,
+        <!-- Original: (333) -->
+        <md xml:id="ch9-eq-333" number="yes">
+            -d\bar{\eta} = \overline{\frac{d\phi}{d\epsilon}}\, d\bar{\epsilon} + \overline{\frac{d\phi}{da_1}}\, da_1 + \overline{\frac{d\phi}{da_2}}\, da_2 + \text{etc.}
+        </md>
+        Except for the signs of average, the second member of this
+        equation is the same as that of the identity
+        <!-- Original: (334) -->
+        <md xml:id="ch9-eq-334" number="yes">
+            d\phi = \frac{d\phi}{d\epsilon}\, d\epsilon + \frac{d\phi}{da_1}\, da_1 + \frac{d\phi}{da_2}\, da_2 + \text{etc.}
+        </md>
+        For the more precise comparison of these equations, we may
+        suppose that the energy in the last equation is some definite
+        and fairly representative energy in the ensemble. For this
+        purpose we might choose the average energy. It will perhaps
+        be more convenient to choose the most common energy,
+        which we shall denote by <m>\epsilon_0</m>. The same suffix will be applied
+        to functions of the energy determined for this value. Our
+        identity then becomes
+        <!-- Original: (335) -->
+        <md xml:id="ch9-eq-335" number="yes">
+            d\phi_0 = \left(\frac{d\phi}{d\epsilon}\right)_0 d\epsilon_0 + \left(\frac{d\phi}{da_1}\right)_0 da_1 + \left(\frac{d\phi}{da_2}\right)_0 da_2 + \text{etc.}
+        </md>
+        It has been shown that
+        <!-- Original: (336) -->
+        <md xml:id="ch9-eq-336" number="yes">
+            \overline{\frac{d\phi}{d\epsilon}} = \left(\frac{d\phi}{d\epsilon}\right)_0 = \frac{1}{\Theta},
+        </md>
+        when <m>n \gt 2</m>. Moreover, since the external coördinates have
+        constant values throughout the ensemble, the values of
+        <m>d\phi/da_1</m>, <m>d\phi/da_2</m>, etc. vary in the ensemble only on account
+        of the variations of the energy (<m>\epsilon</m>), which, as we have seen,
+        may be regarded as sensibly constant throughout the ensemble,
+        when <m>n</m> is very great. In this case, therefore, we may
+        regard the average values
+        <md>
+            \overline{\frac{d\phi}{da_1}}, \quad \overline{\frac{d\phi}{da_2}}, \quad \text{etc.},
+        </md>
+        <!-- page 104 (PDF 128) -->
+        as practically equivalent to the values relating to the most
+        common energy
+        <md>
+            \left(\frac{d\phi}{da_1}\right)_0, \quad \left(\frac{d\phi}{da_2}\right)_0, \quad \text{etc.}
+        </md>
+        In this case also <m>d\bar{\epsilon}</m> is practically equivalent to <m>d\epsilon_0</m>. We have
+        therefore, for very large values of <m>n</m>,
+        <!-- Original: (337) -->
+        <md xml:id="ch9-eq-337" number="yes">
+            -d\bar{\eta} = d\phi_0
+        </md>
+        approximately. That is, except for an additive constant, <m>-\bar{\eta}</m>
+        may be regarded as practically equivalent to <m>\phi_0</m>, when the
+        number of degrees of freedom of the system is very great.
+        It is not meant by this that the variable part of <m>\bar{\eta} + \phi_0</m> is
+        numerically of a lower order of magnitude than unity. For
+        when <m>n</m> is very great, <m>-\bar{\eta}</m> and <m>\phi_0</m> are very great, and we can
+        only conclude that the variable part of <m>\bar{\eta} + \phi_0</m> is insignificant
+        compared with the variable part of <m>\bar{\eta}</m> or of <m>\phi_0</m>, taken
+        separately.
+    </p>
+    <p>
+        Now we have already noticed a certain correspondence
+        between the quantities <m>\Theta</m> and <m>\bar{\eta}</m> and those which in thermodynamics
+        are called temperature and entropy. The property
+        just demonstrated, with those expressed by equation <xref ref="ch9-eq-336"/>,
+        therefore suggests that the quantities <m>\phi</m> and <m>d\epsilon/d\phi</m> may also
+        correspond to the thermodynamic notions of entropy and temperature.
+        We leave the discussion of this point to a subsequent
+        chapter, and only mention it here to justify the
+        somewhat detailed investigation of the relations of these
+        quantities.
+    </p>
+    <p>
+        We may get a clearer view of the limiting form of the
+        relations when the number of degrees of freedom is indefinitely
+        increased, if we expand the function <m>\phi</m> in a series
+        arranged according to ascending powers of <m>\epsilon - \epsilon_0</m>. This expansion
+        may be written
+        <!-- Original: (338) -->
+        <md xml:id="ch9-eq-338" number="yes">
+            \phi = \phi_0 + \left(\frac{d\phi}{d\epsilon}\right)_0 (\epsilon - \epsilon_0) + \left(\frac{d^2\phi}{d\epsilon^2}\right)_0 \frac{(\epsilon - \epsilon_0)^2}{2} + \left(\frac{d^3\phi}{d\epsilon^3}\right)_0 \frac{(\epsilon - \epsilon_0)^3}{\underline{|3}} + \text{etc.}
+        </md>
+        Adding the identical equation
+        <!-- page 105 (PDF 129) -->
+        <md>
+            \frac{\psi - \epsilon}{\Theta} = \frac{\psi - \epsilon_0}{\Theta} - \frac{\epsilon - \epsilon_0}{\Theta},
+        </md>
+        we get by <xref ref="ch9-eq-336"/>
+        <!-- Original: (339) -->
+        <md xml:id="ch9-eq-339" number="yes">
+            \frac{\psi - \epsilon}{\Theta} + \phi = \frac{\psi - \epsilon_0}{\Theta} + \phi_0 + \left(\frac{d^2\phi}{d\epsilon^2}\right)_0 \frac{(\epsilon - \epsilon_0)^2}{2} + \left(\frac{d^3\phi}{d\epsilon^3}\right)_0 \frac{(\epsilon - \epsilon_0)^3}{\underline{|3}} + \text{etc.}
+        </md>
+        Substituting this value in
+        <md>
+            \int\limits_{\epsilon'}^{\epsilon''} e^{\frac{\psi-\epsilon}{\Theta}+\phi}\, d\epsilon,
+        </md>
+        which expresses the probability that the energy of an unspecified
+        system of the ensemble lies between the limits <m>\epsilon'</m> and <m>\epsilon''</m>,
+        we get
+        <!-- Original: (340) -->
+        <md xml:id="ch9-eq-340" number="yes">
+            e^{\frac{\psi-\epsilon_0}{\Theta}+\phi_0} \int\limits_{\epsilon'}^{\epsilon''} e^{\left(\frac{d^2\phi}{d\epsilon^2}\right)_0 \frac{(\epsilon-\epsilon_0)^2}{2} + \left(\frac{d^3\phi}{d\epsilon^3}\right)_0 \frac{(\epsilon-\epsilon_0)^3}{\underline{|3}} + \text{etc.}}\, d\epsilon.
+        </md>
+    </p>
+    <p>
+        When the number of degrees of freedom is very great, and
+        <m>\epsilon - \epsilon_0</m> in consequence very small, we may neglect the higher
+        powers and write<!-- Original: footnote * on page 105 --><fn xml:id="ch9-fn-3">If a higher degree of accuracy is desired than is afforded by this formula,
+        it may be multiplied by the series obtained from
+        <!-- Displayed on its own line in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle e^{\left(\frac{d^3\phi}{d\epsilon^3}\right)_0 \frac{(\epsilon-\epsilon_0)^3}{\underline{|3}} + \text{etc.}}</m>
+        by the ordinary formula for the expansion in series of an exponential function.
+        There would be no especial analytical difficulty in taking account of
+        a moderate number of terms of such a series, which would commence
+        <!-- Displayed on its own line in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle 1 + \left(\frac{d^3\phi}{d\epsilon^3}\right)_0 \frac{(\epsilon - \epsilon_0)^3}{\underline{|3}} + \left(\frac{d^4\phi}{d\epsilon^4}\right)_0 \frac{(\epsilon - \epsilon_0)^4}{\underline{|4}} + \text{etc.}</m></fn>
+        <!-- Original: (341) -->
+        <md xml:id="ch9-eq-341" number="yes">
+            e^{\frac{\psi-\epsilon_0}{\Theta}+\phi_0} \int\limits_{\epsilon'}^{\epsilon''} e^{\left(\frac{d^2\phi}{d\epsilon^2}\right)_0 \frac{(\epsilon-\epsilon_0)^2}{2}}\, d\epsilon.
+        </md>
+    </p>
+    <p>
+        This shows that for a very great number of degrees of
+        freedom the probability of deviations of energy from the most
+        probable value (<m>\epsilon_0</m>) approaches the form expressed by the
+        <sq>law of errors.</sq> With this approximate law, we get
+        <!-- page 106 (PDF 130) -->
+        <!-- Original: (342) -->
+        <md xml:id="ch9-eq-342" number="yes">
+            e^{\frac{\psi-\epsilon_0}{\Theta}+\phi_0} \left(\frac{-2\pi}{\left(\frac{d^2\phi}{d\epsilon^2}\right)_0}\right)^{\frac{1}{2}} = 1,
+        </md>
+        <!-- Original: (343) -->
+        <!-- A reader's pencil mark covers the 1 of the exponent -1 and the suffix 0; both are legible beneath it. -->
+        <md xml:id="ch9-eq-343" number="yes">
+            \bar{\epsilon} = \epsilon_0, \qquad \overline{(\epsilon - \epsilon_0)^2} = -\left(\frac{d^2\phi}{d\epsilon^2}\right)_0^{-1},
+        </md>
+        whence
+        <!-- Original: (344) -->
+        <md xml:id="ch9-eq-344" number="yes">
+            \frac{\psi - \epsilon_0}{\Theta} + \phi_0 = \tfrac{1}{2} \log \frac{\left(\frac{d^2\phi}{d\epsilon^2}\right)_0}{-2\pi} = -\tfrac{1}{2} \log \left(2\pi \overline{(\epsilon - \bar{\epsilon})^2}\right).
+        </md>
+        Now it has been proved in <xref ref="ch7" text="custom">Chapter VII</xref> that
+        <md>
+            \overline{(\epsilon - \bar{\epsilon})^2} = \frac{2}{n} \frac{d\bar{\epsilon}}{d\bar{\epsilon}_p} \bar{\epsilon}_p^2.
+        </md>
+        We have therefore
+        <!-- Original: (345) -->
+        <md xml:id="ch9-eq-345" number="yes">
+            \bar{\eta} + \phi_0 = \frac{\psi - \bar{\epsilon}}{\Theta} + \phi_0 = -\tfrac{1}{2} \log \left(2\pi \overline{(\epsilon - \bar{\epsilon})^2}\right) = -\tfrac{1}{2} \log \left(\frac{4\pi}{n} \frac{d\bar{\epsilon}}{d\bar{\epsilon}_p} \bar{\epsilon}_p^2\right)
+        </md>
+        approximately. The order of magnitude of <m>\bar{\eta} - \phi_0</m> is therefore
+        that of <m>\log n</m>. This magnitude is mainly constant.
+        The order of magnitude of <m>\bar{\eta} + \phi_0 - \frac{1}{2} \log n</m> is that of unity.
+        The order of magnitude of <m>\phi_0</m>, and therefore of <m>-\bar{\eta}</m>, is that
+        of <m>n</m>.<!-- Original: footnote * on page 106 --><fn xml:id="ch9-fn-4">Compare (289), (314)<!-- XREF: ch8, (289), (314) -->.</fn>
+        <!-- "\bar{\eta} - \phi_0" is printed with a minus (checked at 600 dpi), where (345) has a plus. Kept as printed. -->
+    </p>
+    <p>
+        Equation <xref ref="ch9-eq-338"/> gives for the first approximation
+        <!-- Original: (346) -->
+        <md xml:id="ch9-eq-346" number="yes">
+            \bar{\phi} - \phi_0 = \left(\frac{d^2\phi}{d\epsilon^2}\right)_0 \frac{\overline{(\epsilon - \epsilon_0)^2}}{2} = -\tfrac{1}{2},
+        </md>
+        <!-- Original: (347) -->
+        <md xml:id="ch9-eq-347" number="yes">
+            \overline{(\phi - \phi_0)(\epsilon - \epsilon_0)} = \frac{\overline{(\epsilon - \epsilon_0)^2}}{\Theta} = \frac{d\bar{\epsilon}}{d\bar{\epsilon}_p} \bar{\epsilon}_p,
+        </md>
+        <!-- Original: (348) -->
+        <md xml:id="ch9-eq-348" number="yes">
+            \overline{(\phi - \phi_0)^2} = \frac{\overline{(\epsilon - \epsilon_0)^2}}{\Theta^2} = \frac{n}{2} \frac{d\bar{\epsilon}}{d\bar{\epsilon}_p}
+        </md>
+        The members of the last equation have the order of magnitude
+        of <m>n</m>. Equation <xref ref="ch9-eq-338"/> gives also for the first approximation
+        <md>
+            \frac{d\phi}{d\epsilon} - \frac{1}{\Theta} = \left(\frac{d^2\phi}{d\epsilon^2}\right)_0 (\epsilon - \epsilon_0),
+        </md>
+        <!-- page 107 (PDF 131) -->
+        whence
+        <!-- Original: (349) -->
+        <md xml:id="ch9-eq-349" number="yes">
+            \overline{\left(\frac{d\phi}{d\epsilon} - \frac{1}{\Theta}\right)(\epsilon - \epsilon_0)} = \left(\frac{d^2\phi}{d\epsilon^2}\right)_0 \overline{(\epsilon - \epsilon_0)^2} = -1,
+        </md>
+        <!-- Original: (350) -->
+        <md xml:id="ch9-eq-350" number="yes">
+            \overline{\left(\frac{d\phi}{d\epsilon} - \frac{1}{\Theta}\right)^2} = \left(\frac{d^2\phi}{d\epsilon^2}\right)_0^2 \overline{(\epsilon - \epsilon_0)^2} = \frac{1}{\overline{(\epsilon - \epsilon_0)^2}} = -\left(\frac{d^2\phi}{d\epsilon^2}\right)_0.
+        </md>
+        This is of the order of magnitude of <m>n</m>.<!-- Original: footnote * on page 107 --><fn xml:id="ch9-fn-5">We shall find hereafter that the equation
+        <!-- Displayed on its own line in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle \overline{\left(\frac{d\phi}{d\epsilon} - \frac{1}{\Theta}\right)(\epsilon - \bar{\epsilon})} = -1</m>
+        is exact for any value of <m>n</m> greater than 2, and that the equation
+        <!-- Displayed on its own line in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle \overline{\left(\frac{d\phi}{d\epsilon} - \frac{1}{\Theta}\right)^2} = -\overline{\frac{d^2\phi}{d\epsilon^2}}</m>
+        is exact for any value of <m>n</m> greater than 4.</fn>
+    </p>
+    <p>
+        It should be observed that the approximate distribution of
+        the ensemble in energy according to the <sq>law of errors</sq> is
+        not dependent on the particular form of the function of the
+        energy which we have assumed for the index of probability
+        (<m>\eta</m>). In any case, we must have
+        <!-- Original: (351) -->
+        <md xml:id="ch9-eq-351" number="yes">
+            \int\limits_{V=0}^{\epsilon=\infty} e^{\eta+\phi}\, d\epsilon = 1,
+        </md>
+        where <m>e^{\eta+\phi}</m> is necessarily positive. This requires that it
+        shall vanish for <m>\epsilon = \infty</m>, and also for <m>\epsilon = -\infty</m>, if this is a possible
+        value. It has been shown in the last chapter that if <m>\epsilon</m> has
+        a (finite) least possible value (which is the usual case) and
+        <m>n \gt 2</m>, <m>e^{\phi}</m> will vanish for that least value of <m>\epsilon</m>. In general
+        therefore <m>\eta + \phi</m> will have a maximum, which determines the
+        most probable value of the energy. If we denote this value
+        by <m>\epsilon_0</m>, and distinguish the corresponding values of the functions
+        of the energy by the same suffix, we shall have
+        <!-- Original: (352) -->
+        <md xml:id="ch9-eq-352" number="yes">
+            \left(\frac{d\eta}{d\epsilon}\right)_0 + \left(\frac{d\phi}{d\epsilon}\right)_0 = 0.
+        </md>
+    </p>
+    <p>
+        The probability that an unspecified system of the ensemble
+        <!-- page 108 (PDF 132) -->
+        falls within any given limits of energy (<m>\epsilon'</m> and <m>\epsilon''</m>) is represented
+        by
+        <md>
+            \int\limits_{\epsilon'}^{\epsilon''} e^{\eta+\phi}\, d\epsilon.
+        </md>
+        If we expand <m>\eta</m> and <m>\phi</m> in ascending powers of <m>\epsilon - \epsilon_0</m>, without
+        going beyond the squares, the probability that the energy falls
+        within the given limits takes the form of the <sq>law of errors</sq><mdash/>
+        <!-- A faint dot follows the dash on the page, probably a speck; not printed. -->
+        <!-- Original: (353) -->
+        <!-- The 2 of the first denominator (d\epsilon^2) and of d^2\eta is broken in the print; read as 2. -->
+        <md xml:id="ch9-eq-353" number="yes">
+            e^{\phi_0+\eta_0} \int\limits_{\epsilon'}^{\epsilon''} e^{\left[\left(\frac{d^2\eta}{d\epsilon^2}\right)_0 + \left(\frac{d^2\phi}{d\epsilon^2}\right)_0\right] \frac{(\epsilon-\epsilon_0)^2}{2}}\, d\epsilon.
+        </md>
+        This gives
+        <!-- Original: (354) -->
+        <!-- The first denominator is printed d\epsilon_2^2, with a suffix 2 (checked at 800 dpi). Kept as printed. -->
+        <md xml:id="ch9-eq-354" number="yes">
+            \eta_0 + \phi_0 = \tfrac{1}{2} \log \left[\frac{-1}{2\pi} \left(\frac{d^2\eta}{d\epsilon_2^{\,2}}\right)_0 - \frac{1}{2\pi} \left(\frac{d^2\phi}{d\epsilon^2}\right)_0\right],
+        </md>
+        and
+        <!-- Original: (355) -->
+        <md xml:id="ch9-eq-355" number="yes">
+            \overline{(\epsilon - \epsilon_0)^2} = \left[-\left(\frac{d^2\eta}{d\epsilon^2}\right)_0 - \left(\frac{d^2\phi}{d\epsilon^2}\right)_0\right]^{-1}.
+        </md>
+        We shall have a close approximation in general when the
+        quantities equated in <xref ref="ch9-eq-355"/> are very small, <em>i. e.</em>, when
+        <!-- Original: (356) -->
+        <md xml:id="ch9-eq-356" number="yes">
+            -\left(\frac{d^2\eta}{d\epsilon^2}\right)_0 - \left(\frac{d^2\phi}{d\epsilon^2}\right)_0
+        </md>
+        is very great. Now when <m>n</m> is very great, <m>-d^2\phi/d\epsilon^2</m> is of the
+        same order of magnitude, and the condition that <xref ref="ch9-eq-356"/> shall
+        be very great does not restrict very much the nature of the
+        function <m>\eta</m>.
+    </p>
+    <p>
+        We may obtain other properties pertaining to average values
+        in a canonical ensemble by the method used for the average of
+        <m>d\phi/d\epsilon</m>. Let <m>u</m> be any function of the energy, either alone or
+        with <m>\Theta</m> and the external coördinates. The average value of <m>u</m>
+        in the ensemble is determined by the equation
+        <!-- Original: (357) -->
+        <md xml:id="ch9-eq-357" number="yes">
+            \bar{u} = \int\limits_{V=0}^{\epsilon=\infty} u\, e^{\frac{\psi-\epsilon}{\Theta}+\phi}\, d\epsilon.
+        </md>
+        <!-- page 109 (PDF 133) -->
+        Now we have identically
+        <!-- Original: (358) -->
+        <md xml:id="ch9-eq-358" number="yes">
+            \int\limits_{V=0}^{\epsilon=\infty} \left(\frac{du}{d\epsilon} - \frac{u}{\Theta} + u\, \frac{d\phi}{d\epsilon}\right) e^{\frac{\psi-\epsilon}{\Theta}+\phi}\, d\epsilon = \left[u\, e^{\frac{\psi-\epsilon}{\Theta}+\phi}\right]_{V=0}^{\epsilon=\infty}
+        </md>
+        Therefore, by the preceding equation
+        <!-- Original: (359), printed "*(359)", the footnote mark standing before the number -->
+        <md xml:id="ch9-eq-359" number="yes">
+            \overline{\frac{du}{d\epsilon}} - \frac{\bar{u}}{\Theta} + \overline{u\, \frac{d\phi}{d\epsilon}} = \left[u\, e^{\frac{\psi-\epsilon}{\Theta}+\phi}\right]_{V=0}^{\epsilon=\infty}
+        </md>
+        <!-- The footnote mark of the next footnote stands before the equation number (359); PreTeXt allows no fn in a display, so the footnote hangs here, after the display. -->
+        <!-- Original: footnote * on page 109 --><fn xml:id="ch9-fn-6">A more general equation, which is not limited to ensembles canonically
+        distributed, is
+        <!-- Displayed on its own line in the original; PreTeXt allows no md in a fn. -->
+        <m>\displaystyle \overline{\frac{du}{d\epsilon}} + \overline{u\, \frac{d\eta}{d\epsilon}} + \overline{u\, \frac{d\phi}{d\epsilon}} = \left[u\, e^{\eta+\phi}\right]_{V=0}^{\epsilon=\infty}</m>
+        where <m>\eta</m> denotes, as usual, the index of probability of phase.</fn>
+    </p>
+    <p>
+        If we set <m>u = 1</m>, (a value which need not be excluded,) the
+        second member of this equation vanishes, as shown on <xref ref="ch9-p-brackets-vanish" text="custom">page
+        101</xref>, if <m>n \gt 2</m>, and we get
+        <!-- Original: (360) -->
+        <md xml:id="ch9-eq-360" number="yes">
+            \overline{\frac{d\phi}{d\epsilon}} = \frac{1}{\Theta},
+        </md>
+        as before. It is evident from the same considerations that the
+        second member of <xref ref="ch9-eq-359"/> will always vanish if <m>n \gt 2</m>, unless <m>u</m>
+        becomes infinite at one of the limits, in which case a more careful
+        examination of the value of the expression will be necessary.
+        To facilitate the discussion of such cases, it will be convenient
+        to introduce a certain limitation in regard to the nature of the
+        system considered. We have necessarily supposed, in all our
+        treatment of systems canonically distributed, that the system
+        considered was such as to be capable of the canonical distribution
+        with the given value of the modulus. We shall now
+        suppose that the system is such as to be capable of a canonical
+        distribution with any (finite)<!-- Original: footnote † on page 109 --><fn xml:id="ch9-fn-7">The term <em>finite</em> applied to the modulus is intended to exclude the value
+        zero as well as infinity.</fn> modulus. Let us see what
+        cases we exclude by this last limitation.
+    </p>
+    <!-- page 110 (PDF 134) -->
+    <p>
+        The impossibility of a canonical distribution occurs when
+        the equation
+        <!-- Original: (361) -->
+        <md xml:id="ch9-eq-361" number="yes">
+            e^{-\frac{\psi}{\Theta}} = \int\limits_{V=0}^{\epsilon=\infty} e^{-\frac{\epsilon}{\Theta}+\phi}\, d\epsilon
+        </md>
+        fails to determine a finite value for <m>\psi</m>. Evidently the equation
+        cannot make <m>\psi</m> an infinite positive quantity, the impossibility
+        therefore occurs when the equation makes <m>\psi = -\infty</m>. Now
+        we get easily from (191)<!-- XREF: ch7, (191) -->
+        <md>
+            d\, \frac{\psi}{\Theta} = -\frac{\bar{\epsilon}}{\Theta^2}\, d\Theta.
+        </md>
+        If the canonical distribution is possible for any values of <m>\Theta</m>,
+        we can apply this equation so long as the canonical distribution
+        is possible. The equation shows that as <m>\Theta</m> is increased
+        (without becoming infinite) <m>-\psi</m> cannot become infinite unless
+        <m>\bar{\epsilon}</m> simultaneously becomes infinite, and that as <m>\Theta</m> is decreased
+        (without becoming zero) <m>-\psi</m> cannot become infinite unless
+        simultaneously <m>\bar{\epsilon}</m> becomes an infinite negative quantity. The
+        corresponding cases in thermodynamics would be bodies which
+        could absorb or give out an infinite amount of heat without
+        passing certain limits of temperature, when no external work
+        is done in the positive or negative sense. Such infinite values
+        present no analytical difficulties, and do not contradict the
+        general laws of mechanics or of thermodynamics, but they
+        are quite foreign to our ordinary experience of nature. In
+        excluding such cases (which are certainly not entirely devoid
+        of interest) we do not exclude any which are analogous to
+        any actual cases in thermodynamics.
+    </p>
+    <p>
+        We assume then that for any finite value of <m>\Theta</m> the second
+        member of <xref ref="ch9-eq-361"/> has a finite value.
+    </p>
+    <p>
+        When this condition is fulfilled, the second member of
+        <xref ref="ch9-eq-359"/> will vanish for <m>u = e^{-\phi} V</m>. For, if we set <m>\Theta' = 2\Theta</m>,
+        <!-- The numerator of the last exponent but one is printed \epsilon' (with a prime, checked at 700 dpi), though the next page speaks of this member vanishing for \epsilon = \infty. Kept as printed. -->
+        <md>
+            e^{-\frac{\epsilon}{\Theta}} V = e^{-\frac{\epsilon}{\Theta}} \int\limits_{V=0}^{\epsilon} e^{\phi}\, d\epsilon \leqq e^{-\frac{\epsilon}{\Theta'}} \int\limits_{V=0}^{\epsilon} e^{-\frac{\epsilon}{\Theta'}+\phi}\, d\epsilon \leqq e^{-\frac{\epsilon'}{\Theta'}}\, e^{-\frac{\psi'}{\Theta'}},
+        </md>
+        <!-- page 111 (PDF 135) -->
+        where <m>\psi'</m> denotes the value of <m>\psi</m> for the modulus <m>\Theta'</m>. Since
+        the last member of this formula vanishes for <m>\epsilon = \infty</m>, the
+        less value represented by the first member must also vanish
+        for the same value of <m>\epsilon</m>. Therefore the second member of
+        <xref ref="ch9-eq-359"/>, which differs only by a constant factor, vanishes at
+        the upper limit. The case of the lower limit remains to be
+        considered. Now
+        <md>
+            e^{-\frac{\epsilon}{\Theta}} V \leqq \int\limits_{V=0}^{\epsilon} e^{-\frac{\epsilon}{\Theta}+\phi}\, d\epsilon.
+        </md>
+        The second member of this formula evidently vanishes for
+        the value of <m>\epsilon</m>, which gives <m>V = 0</m>, whether this be finite or
+        negative infinity. Therefore, the second member of <xref ref="ch9-eq-359"/>
+        vanishes at the lower limit also, and we have
+        <md>
+            1 - \overline{e^{-\phi} V \frac{d\phi}{d\epsilon}} - \overline{e^{-\phi} \frac{V}{\Theta}} + \overline{e^{-\phi} V \frac{d\phi}{d\epsilon}} = 0,
+        </md>
+        or
+        <!-- Original: (362) -->
+        <md xml:id="ch9-eq-362" number="yes">
+            \overline{e^{-\phi} V} = \Theta.
+        </md>
+        This equation, which is subject to no restriction in regard to
+        the value of <m>n</m>, suggests a connection or analogy between the
+        function of the energy of a system which is represented by
+        <m>e^{-\phi} V</m> and the notion of temperature in thermodynamics. We
+        shall return to this subject in <xref ref="ch14" text="custom">Chapter XIV</xref>.
+    </p>
+    <p>
+        If <m>n \gt 2</m>, the second member of <xref ref="ch9-eq-359"/> may easily be shown
+        to vanish for any of the following values of <m>u</m> viz.: <m>\phi</m>, <m>e^{\phi}</m>, <m>\epsilon</m>,
+        <m>\epsilon^m</m>, where <m>m</m> denotes any positive number. It will also
+        vanish, when <m>n \gt 4</m>, for <m>u = d\phi/d\epsilon</m>, and when <m>n \gt 2h</m> for
+        <m>u = e^{-\phi}\, d^h V/d\epsilon^h</m>. When the second member of <xref ref="ch9-eq-359"/> vanishes,
+        and <m>n \gt 2</m>, we may write
+        <!-- Original: (363) -->
+        <md xml:id="ch9-eq-363" number="yes">
+            \overline{(u - \bar{u}) \left(\frac{d\phi}{d\epsilon} - \frac{1}{\Theta}\right)} = \overline{u\, \frac{d\phi}{d\epsilon}} - \frac{\bar{u}}{\Theta} = -\overline{\frac{du}{d\epsilon}}.
+        </md>
+        We thus obtain the following equations:
+    </p>
+    <p>
+        If <m>n \gt 2</m>,
+        <!-- Original: (364) -->
+        <md xml:id="ch9-eq-364" number="yes">
+            \overline{(\phi - \bar{\phi}) \left(\frac{d\phi}{d\epsilon} - \frac{1}{\Theta}\right)} = \overline{\phi\, \frac{d\phi}{d\epsilon}} - \frac{\bar{\phi}}{\Theta} = -\frac{1}{\Theta},
+        </md>
+        <!-- page 112 (PDF 136) -->
+        <!-- Original: (365) -->
+        <md xml:id="ch9-eq-365" number="yes">
+            \overline{\left(e^{\phi} - \overline{e^{\phi}}\right) \left(\frac{d\phi}{d\epsilon} - \frac{1}{\Theta}\right)} = \overline{e^{\phi}\, \frac{d\phi}{d\epsilon}} - \frac{\overline{e^{\phi}}}{\Theta} = -\overline{e^{\phi}\, \frac{d\phi}{d\epsilon}},
+        </md>
+        or
+        <!-- Original: (366) -->
+        <md xml:id="ch9-eq-366" number="yes">
+            2\, \overline{e^{\phi}\, \frac{d\phi}{d\epsilon}} = \overline{e^{\phi}}\; \overline{\frac{d\phi}{d\epsilon}} = \frac{\overline{e^{\phi}}}{\Theta},
+        </md>
+        <!-- Original: (367), printed "*(367)", the footnote mark standing before the number -->
+        <md xml:id="ch9-eq-367" number="yes">
+            \overline{(\epsilon - \bar{\epsilon}) \left(\frac{d\phi}{d\epsilon} - \frac{1}{\Theta}\right)} = \overline{\epsilon\, \frac{d\phi}{d\epsilon}} - \frac{\bar{\epsilon}}{\Theta} = -1,
+        </md>
+        <!-- The footnote mark of the next footnote stands before the equation number (367); PreTeXt allows no fn in a display, so the footnote hangs here, after the display. -->
+        <!-- Original: footnote * on page 112 --><fn xml:id="ch9-fn-8">This equation may also be obtained from equations (252)<!-- XREF: ch7, (252) --> and <xref ref="ch9-eq-321"/>.
+        Compare also equation <xref ref="ch9-eq-349"/> which was derived by an approximative method.</fn>
+        <!-- Original: (368) -->
+        <md xml:id="ch9-eq-368" number="yes">
+            \overline{\left(\epsilon^m - \overline{\epsilon^m}\right) \left(\frac{d\phi}{d\epsilon} - \frac{1}{\Theta}\right)} = \overline{\epsilon^m\, \frac{d\phi}{d\epsilon}} - \frac{\overline{\epsilon^m}}{\Theta} = -m\, \overline{\epsilon^{m-1}}.
+        </md>
+    </p>
+    <p>
+        If <m>n \gt 4</m>,
+        <!-- Original: (369), printed "†(369)", the footnote mark standing before the number -->
+        <!-- The last member is printed with the square, -\overline{(d^2\phi/d\epsilon^2)^2} (checked at 700 dpi), where the footnote on page 107 and the case h = 2 below have no square. Kept as printed. -->
+        <md xml:id="ch9-eq-369" number="yes">
+            \overline{\left(\frac{d\phi}{d\epsilon} - \frac{1}{\Theta}\right)^2} = \overline{\left(\frac{d\phi}{d\epsilon}\right)^2} - \frac{1}{\Theta^2} = -\overline{\left(\frac{d^2\phi}{d\epsilon^2}\right)^2}.
+        </md>
+        <!-- The footnote mark of the next footnote stands before the equation number (369); PreTeXt allows no fn in a display, so the footnote hangs here, after the display. -->
+        <!-- Original: footnote † on page 112 --><fn xml:id="ch9-fn-9">Compare equation <xref ref="ch9-eq-350"/>, obtained by an approximative method.</fn>
+    </p>
+    <p>
+        If <m>n \gt 2h</m>,
+        <md>
+            \overline{e^{-\phi}\, \frac{d^h V}{d\epsilon^h}\, \frac{d\phi}{d\epsilon}} - \frac{1}{\Theta}\, \overline{e^{-\phi}\, \frac{d^h V}{d\epsilon^h}} = \overline{e^{-\phi}\, \frac{d^h V}{d\epsilon^h}\, \frac{d\phi}{d\epsilon}} - \overline{e^{-\phi}\, \frac{d^{h+1} V}{d\epsilon^{h+1}}}
+        </md>
+        or
+        <!-- Original: (370) -->
+        <md xml:id="ch9-eq-370" number="yes">
+            \overline{e^{-\phi}\, \frac{d^{h+1} V}{d\epsilon^{h+1}}} = \frac{1}{\Theta}\, \overline{e^{-\phi}\, \frac{d^h V}{d\epsilon^h}}
+        </md>
+        whence
+        <!-- Original: (371) -->
+        <md xml:id="ch9-eq-371" number="yes">
+            \overline{e^{-\phi}\, \frac{d^{h+1} V}{d\epsilon^{h+1}}} = \frac{1}{\Theta^h}.
+        </md>
+        Giving <m>h</m> the values 1, 2, 3, etc., we have
+        <md>
+            \overline{\frac{d\phi}{d\epsilon}} = \frac{1}{\Theta}, \quad \text{if } n \gt 2,
+        </md>
+        <md>
+            \overline{\frac{d^2\phi}{d\epsilon^2}} + \overline{\left(\frac{d\phi}{d\epsilon}\right)^2} = \frac{1}{\Theta^2} \quad \text{if } n \gt 4,
+        </md>
+        as already obtained. Also
+        <!-- Original: (372) -->
+        <md xml:id="ch9-eq-372" number="yes">
+            \overline{\frac{d^3\phi}{d\epsilon^3}} + 3\, \overline{\frac{d^2\phi}{d\epsilon^2}\, \frac{d\phi}{d\epsilon}} + \overline{\left(\frac{d\phi}{d\epsilon}\right)^3} = \frac{1}{\Theta^3} \quad \text{if } n \gt 6.
+        </md>
+    </p>
+    <!-- page 113 (PDF 137) -->
+    <p>
+        If <m>V_q</m> is a continuous increasing function of <m>\epsilon_q</m>, commencing
+        with <m>V_q = 0</m>, the average value in a canonical ensemble of any
+        function of <m>\epsilon_q</m>, either alone or with the modulus and the external
+        coördinates, is given by equation (275)<!-- XREF: ch8, (275) -->, which is identical
+        with <xref ref="ch9-eq-357"/> except that <m>\epsilon</m>, <m>\phi</m>, and <m>\psi</m> have the suffix <m>(\ )_q</m>. The
+        equation may be transformed so as to give an equation identical
+        with <xref ref="ch9-eq-359"/> except for the suffixes. If we add the same
+        suffixes to equation <xref ref="ch9-eq-361"/>, the finite value of its members will
+        determine the possibility of the canonical distribution.
+    </p>
+    <p>
+        From these data, it is easy to derive equations similar to
+        <xref ref="ch9-eq-360"/>, <xref first="ch9-eq-362" last="ch9-eq-372"/>, except that the conditions of their validity
+        must be differently stated. The equation
+        <md>
+            \overline{e^{-\phi_q} V_q} = \Theta
+        </md>
+        requires only the condition already mentioned with respect to
+        <m>V_q</m>. This equation corresponds to <xref ref="ch9-eq-362"/>, which is subject to
+        no restriction with respect to the value of <m>n</m>. We may observe,
+        however, that <m>V</m> will always satisfy a condition similar
+        to that mentioned with respect to <m>V_q</m>.
+    </p>
+    <p>
+        If <m>V_q</m> satisfies the condition mentioned, and <m>e^{\phi_q}</m> a similar
+        condition, <em>i. e.</em>, if <m>e^{\phi_q}</m> is a continuous increasing function of <m>\epsilon_q</m>,
+        commencing with the value <m>e^{\phi_q} = 0</m>, equations will hold similar
+        to those given for the case when <m>n \gt 2</m>, viz., similar to
+        <xref ref="ch9-eq-360"/>, <xref first="ch9-eq-364" last="ch9-eq-368"/>. Especially important is
+        <md>
+            \overline{\frac{d\phi_q}{d\epsilon_q}} = \frac{1}{\Theta}.
+        </md>
+    </p>
+    <p>
+        If <m>V_q</m>, <m>e^{\phi_q}</m> (or <m>dV_q/d\epsilon_q</m>), <m>d^2 V_q/d\epsilon_q^2</m> all satisfy similar conditions,
+        we shall have an equation similar to <xref ref="ch9-eq-369"/>, which was subject
+        to the condition <m>n \gt 4</m>. And if <m>d^3 V_q/d\epsilon_q^3</m> also satisfies a
+        similar condition, we shall have an equation similar to <xref ref="ch9-eq-372"/>,
+        for which the condition was <m>n \gt 6</m>. Finally, if <m>V_q</m> and <m>h</m> successive
+        differential coefficients satisfy conditions of the kind
+        mentioned, we shall have equations like <xref ref="ch9-eq-370"/> and <xref ref="ch9-eq-371"/> for
+        which the condition was <m>n \gt 2h</m>.
+    </p>
+    <!-- page 114 (PDF 138) -->
+    <p>
+        These conditions take the place of those given above relating
+        to <m>n</m>. In fact, we might give conditions relating to the
+        differential coefficients of <m>V</m>, similar to those given relating to
+        the differential coefficients of <m>V_q</m>, instead of the conditions
+        relating to <m>n</m>, for the validity of equations <xref ref="ch9-eq-360"/>, <xref first="ch9-eq-363" last="ch9-eq-372"/>.
+        This would somewhat extend the application of the equations.
     </p>
 </chapter>

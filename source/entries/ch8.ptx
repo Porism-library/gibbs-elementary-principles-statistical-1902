@@ -55,7 +55,7 @@
         <md xml:id="ch8-eq-267" number="yes">
             \int_{\epsilon'}^{\epsilon''} e^{\phi}\, d\epsilon.
         </md>
-        And in general, we may substitute <m>e^{\phi}\, d\epsilon</m> for <m>dp_1 \ldots dq_n</m> in a
+        And in general, we may substitute <m>\epsilon^{\phi}\, d\epsilon</m><!-- Misprint kept as printed: the base is a lunate epsilon on the page; e^{\phi} is meant, as in (267) --> for <m>dp_1 \ldots dq_n</m> in a
         <m>2n</m>-fold integral, reducing it to a simple integral, whenever
         the limits can be expressed by the energy alone, and the other
         factor under the integral sign is a function of the energy alone,
@@ -372,7 +372,7 @@
         <md xml:id="ch8-eq-296" number="yes">
             \overline{e^{-\phi_p} V_p} = \Theta.
         </md>
-        If <m>n = 2</m>, <m>e^{\phi_p} = 2\pi</m>, and <m>d\phi_p/d\epsilon_p = 0</m>, for any value of <m>\epsilon_p</m>.
+        If <m>n = 2</m>, <m>\epsilon^{\phi_p} = 2\pi</m><!-- Misprint kept as printed: the base is a lunate epsilon on the page; e^{\phi_p} is meant -->, and <m>d\phi_p/d\epsilon_p = 0</m>, for any value of <m>\epsilon_p</m>.
     </p>
     <p>
         The definitions of <m>V</m>, <m>V_q</m>, and <m>V_p</m> give
@@ -392,14 +392,14 @@
         <md xml:id="ch8-eq-299" number="yes">
             e^{\phi} = \frac{dV}{d\epsilon} = \int\limits_{V_q=0}^{\epsilon_q=\epsilon} e^{\phi_p}\, dV_q,
         </md>
-        where <m>V_p</m> and <m>e^{\phi_p}</m> are connected with <m>V_q</m> by the equation
+        where <m>V_p</m> and <m>\epsilon^{\phi_p}</m><!-- Misprint kept as printed: the base is a lunate epsilon on the page; e^{\phi_p} is meant, as in (299) --> are connected with <m>V_q</m> by the equation
         <!-- Original: (300) -->
         <md xml:id="ch8-eq-300" number="yes">
             \epsilon_p + \epsilon_q = \text{constant} = \epsilon.
         </md>
     </p>
     <p>
-        If <m>n \gt 2</m>, <m>e^{\phi_p}</m> vanishes at the upper limit, <em>i. e.</em>, for <m>\epsilon_p = 0</m>, and
+        If <m>n \gt 2</m>, <m>\epsilon^{\phi_p}</m><!-- Misprint kept as printed: the base is a lunate epsilon on the page; e^{\phi_p} is meant --> vanishes at the upper limit, <em>i. e.</em>, for <m>\epsilon_p = 0</m>, and
         we get by another differentiation
         <!-- Original: (301) -->
         <md xml:id="ch8-eq-301" number="yes">
@@ -421,7 +421,7 @@
         on <xref ref="ch8-p-continuity" text="custom">page 90</xref>.
     </p>
     <p>
-        If we substitute in these equations the values of <m>V_p</m> and <m>e^{\phi_p}</m>
+        If we substitute in these equations the values of <m>V_p</m> and <m>\epsilon^{\phi_p}</m><!-- Misprint kept as printed: the base is a lunate epsilon on the page; e^{\phi_p} is meant -->
         which we have found, we get
         <!-- Original: (304) -->
         <md xml:id="ch8-eq-304" number="yes">
@@ -433,7 +433,7 @@
         </md>
         where <m>e^{\phi_q}\, d\epsilon_q</m> may be substituted for <m>dV_q</m> in the cases above
         described. If, therefore, <m>n</m> is known, and <m>V_q</m> as function of
-        <m>\epsilon_q</m>, <m>V</m> and <m>e^{\phi}</m> may be found by quadratures.
+        <m>\epsilon_q</m>, <m>V</m> and <m>\epsilon^{\phi}</m><!-- Misprint kept as printed: the base is a lunate epsilon on the page; e^{\phi} is meant --> may be found by quadratures.
     </p>
     <p>
         It appears from these equations that <m>V</m> is always a continuous

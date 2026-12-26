@@ -2,7 +2,296 @@
 <!-- Original: II. Application of the principle of conservation of extension-in-phase to the theory of errors -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Application of the principle of conservation of extension-in-phase to the theory of errors</title>
+
+    <!-- page 20 (PDF 44) -->
+    <!-- The heading is printed in capitals, "CHAPTER II." over the title, which ends in a full stop. -->
+    <!-- A reader's pencil marks (marginal asterisks, brackets, underlinings, a loop, quotation marks) on PDF 44-49 are not transcribed. -->
     <p>
-        Not yet transcribed (printed pages 20-25).
+        Let us now proceed to combine the principle which has been
+        demonstrated in the preceding chapter and which in its different
+        applications and regarded from different points of view
+        has been variously designated as the conservation of density-in-phase,
+        or of extension-in-phase, or of probability of phase,
+        with those approximate relations which are generally used in
+        the <sq>theory of errors.</sq>
+    </p>
+    <p>
+        We suppose that the differential equations of the motion of
+        a system are exactly known, but that the constants of the
+        integral equations are only approximately determined. It is
+        evident that the probability that the momenta and coördinates
+        at the time <m>t'</m> fall between the limits <m>p_1'</m> and <m>p_1' + dp_1'</m>, <m>q_1'</m> and
+        <m>q_1' + dq_1'</m>, etc., may be expressed by the formula
+        <!-- Original: (48) -->
+        <md xml:id="ch2-eq-48" number="yes">
+            e^{\eta'}\, dp_1' \ldots dq_n',
+        </md>
+        where <m>\eta'</m> (the index of probability for the phase in question) is
+        a function of the coördinates and momenta and of the time.
+    </p>
+    <p>
+        Let <m>Q_1'</m>, <m>P_1'</m>, etc. be the values of the coördinates and momenta
+        which give the maximum value to <m>\eta'</m>, and let the general
+        value of <m>\eta'</m> be developed by Taylor's theorem according to
+        ascending powers and products of the differences <m>p_1' - P_1'</m>,
+        <m>q_1' - Q_1'</m>, etc., and let us suppose that we have a sufficient
+        approximation without going beyond terms of the second
+        degree in these differences. We may therefore set
+        <!-- Original: (49) -->
+        <md xml:id="ch2-eq-49" number="yes">
+            \eta' = c - F',
+        </md>
+        where <m>c</m> is independent of the differences <m>p_1' - P_1'</m>, <m>q_1' - Q_1'</m>,
+        etc., and <m>F'</m> is a homogeneous quadratic function of these
+        <!-- page 21 (PDF 45) -->
+        differences. The terms of the first degree vanish in virtue
+        of the maximum condition, which also requires that <m>F'</m> must
+        have a positive value except when all the differences mentioned
+        vanish. If we set
+        <!-- Original: (50) -->
+        <md xml:id="ch2-eq-50" number="yes">
+            C = e^{c},
+        </md>
+        we may write for the probability that the phase lies within
+        the limits considered
+        <!-- Original: (51) -->
+        <md xml:id="ch2-eq-51" number="yes">
+            Ce^{-F'}\, dp_1' \ldots dq_n'.
+        </md>
+        <m>C</m> is evidently the maximum value of the coefficient of probability
+        at the time considered.
+    </p>
+    <p>
+        In regard to the degree of approximation represented by
+        these formulæ, it is to be observed that we suppose, as is
+        usual in the <sq>theory of errors,</sq> that the determination (explicit
+        or implicit) of the constants of motion is of such
+        precision that the coefficient of probability <m>e^{\eta'}</m> or <m>Ce^{-F'}</m> is
+        practically zero except for very small values of the differences
+        <m>p_1' - P_1'</m>, <m>q_1' - Q_1'</m>, etc. For very small values of these
+        differences the approximation is evidently in general sufficient,
+        for larger values of these differences the value of <m>Ce^{-F'}</m> will
+        be sensibly zero, as it should be, and in this sense the formula
+        will represent the facts.
+    </p>
+    <p>
+        We shall suppose that the forces to which the system is
+        subject are functions of the coördinates either alone or with
+        the time. The principle of conservation of probability of
+        phase will therefore apply, which requires that at any other
+        time (<m>t''</m>) the maximum value of the coefficient of probability
+        shall be the same as at the time <m>t'</m>, and that the phase
+        (<m>P_1''</m>, <m>Q_1''</m>, etc.) which has this greatest probability-coefficient,
+        shall be that which corresponds to the phase (<m>P_1'</m>, <m>Q_1'</m>, etc.),
+        <em>i. e.</em>, which is calculated from the same values of the constants
+        of the integral equations of motion.
+    </p>
+    <p>
+        We may therefore write for the probability that the phase
+        at the time <m>t''</m> falls within the limits <m>p_1''</m> and <m>p_1'' + dp_1''</m>, <m>q_1''</m>
+        and <m>q_1'' + dq_1''</m>, etc.,
+        <!-- Original: (52) -->
+        <md xml:id="ch2-eq-52" number="yes">
+            Ce^{-F''}\, dp_1'' \ldots dq_n'',
+        </md>
+        <!-- page 22 (PDF 46) -->
+        where <m>C</m> represents the same value as in the preceding
+        formula, viz., the constant value of the maximum coefficient
+        of probability, and <m>F''</m> is a quadratic function of the differences
+        <m>p_1'' - P_1''</m>, <m>q_1'' - Q_1''</m>, etc., the phase (<m>P_1''</m>, <m>Q_1''</m> etc.) being that
+        which at the time <m>t''</m> corresponds to the phase (<m>P_1'</m>, <m>Q_1'</m>, etc.)
+        at the time <m>t'</m>.
+    </p>
+    <p>
+        Now we have necessarily
+        <!-- Original: (53) -->
+        <md xml:id="ch2-eq-53" number="yes">
+            \int \ldots \int Ce^{-F'}\, dp_1' \ldots dq_n' = \int \ldots \int Ce^{-F''}\, dp_1'' \ldots dq_n'' = 1,
+        </md>
+        when the integration is extended over all possible phases.
+        It will be allowable to set <m>\pm \infty</m> for the limits of all the coördinates
+        and momenta, not because these values represent the
+        actual limits of possible phases, but because the portions of
+        the integrals lying outside of the limits of all possible phases
+        will have sensibly the value zero. With <m>\pm \infty</m> for limits, the
+        equation gives
+        <!-- Original: (54) -->
+        <md xml:id="ch2-eq-54" number="yes">
+            \frac{C\pi^n}{\sqrt{f'}} = \frac{C\pi^n}{\sqrt{f''}} = 1,
+        </md>
+        where <m>f'</m> is the discriminant<!-- Original: footnote * -->
+        <fn xml:id="ch2-fn-1">This term is used to denote the determinant having for elements on the
+        principal diagonal the coefficients of the squares in the quadratic function
+        <m>F'</m>, and for its other elements the halves of the coefficients of the products
+        in <m>F'</m>.</fn>
+        of <m>F'</m>, and <m>f''</m> that of <m>F''</m>. This
+        discriminant is therefore constant in time, and like <m>C</m> an absolute
+        invariant in respect to the system of coördinates which
+        may be employed. In dimensions, like <m>C^2</m>, it is the reciprocal
+        of the <m>2n</m>th power of the product of energy and time.
+    </p>
+    <p>
+        Let us see precisely how the functions <m>F'</m> and <m>F''</m> are related.
+        The principle of the conservation of the probability-coefficient
+        requires that any values of the coördinates and momenta at the
+        time <m>t'</m> shall give the function <m>F'</m> the same value as the corresponding
+        coördinates and momenta at the time <m>t''</m> give to <m>F''</m>.
+        Therefore <m>F''</m> may be derived from <m>F'</m> by substituting for
+        <m>p_1', \ldots q_n'</m> their values in terms of <m>p_1'', \ldots q_1''</m>.<!-- As printed: q_1'', where q_n'' is expected (PDF 46, read at 600 dpi). --> Now we
+        have approximately
+        <!-- page 23 (PDF 47) -->
+        <!-- Original: (55) -->
+        <!-- First row: the double accent of P_1'' in (p_1'' - P_1'') is broken in the print (it looks like i'); read as a double accent. -->
+        <md xml:id="ch2-eq-55" number="yes">
+            \left.\begin{array}{l}
+            p_1' - P_1' = \dfrac{dP_1'}{dP_1''}\, (p_1'' - P_1'') \ldots + \dfrac{dP_1'}{dQ_n''}\, (q_n'' - Q_n'') \\
+            \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot\ \cdot \\
+            q_n' - Q_n' = \dfrac{dQ_n'}{dP_1''}\, (p_1'' - P_1'') \ldots + \dfrac{dQ_n'}{dQ_n''}\, (q_n'' - Q_n''),
+            \end{array}\right\}
+        </md>
+        and as in <m>F''</m> terms of higher degree than the second are to be
+        neglected, these equations may be considered accurate for the
+        purpose of the transformation required. Since by equation
+        <xref ref="ch1-eq-33"/> the eliminant of these equations has the value unity,
+        the discriminant of <m>F''</m> will be equal to that of <m>F'</m>, as has
+        already appeared from the consideration of the principle of
+        conservation of probability of phase, which is, in fact, essentially
+        the same as that expressed by equation <xref ref="ch1-eq-33"/>.
+    </p>
+    <p>
+        At the time <m>t'</m>, the phases satisfying the equation
+        <!-- Original: (56) -->
+        <md xml:id="ch2-eq-56" number="yes">
+            F' = k,
+        </md>
+        where <m>k</m> is any positive constant, have the probability-coefficient
+        <m>Ce^{-k}</m>. At the time <m>t''</m>, the corresponding phases satisfy
+        the equation
+        <!-- Original: (57) -->
+        <md xml:id="ch2-eq-57" number="yes">
+            F'' = k,
+        </md>
+        and have the same probability-coefficient. So also the phases
+        within the limits given by one or the other of these equations
+        are corresponding phases, and have probability-coefficients
+        greater than <m>Ce^{-k}</m>, while phases without these limits have less
+        probability-coefficients. The probability that the phase at
+        the time <m>t'</m> falls within the limits <m>F' = k</m> is the same as the
+        probability that it falls within the limits <m>F'' = k</m> at the time <m>t''</m>,
+        since either event necessitates the other. This probability
+        may be evaluated as follows. We may omit the accents, as
+        we need only consider a single time. Let us denote the extension-in-phase
+        within the limits <m>F = k</m> by <m>U</m>, and the probability
+        that the phase falls within these limits by <m>R</m>, also the
+        extension-in-phase within the limits <m>F = 1</m> by <m>U_1</m>. We have
+        then by definition
+        <!-- Original: (58) -->
+        <md xml:id="ch2-eq-58" number="yes">
+            U = \mathop{\int \ldots \int}\limits^{F=k} dp_1 \ldots dq_n,
+        </md>
+        <!-- page 24 (PDF 48) -->
+        <!-- Original: (59) -->
+        <md xml:id="ch2-eq-59" number="yes">
+            R = \mathop{\int \ldots \int}\limits^{F=k} Ce^{-F}\, dp_1 \ldots dq_n,
+        </md>
+        <!-- Original: (60) -->
+        <md xml:id="ch2-eq-60" number="yes">
+            U_1 = \mathop{\int \ldots \int}\limits^{F=1} dp_1 \ldots dq_n.
+        </md>
+    </p>
+    <p>
+        But since <m>F</m> is a homogeneous quadratic function of the
+        differences
+        <md>
+            p_1 - P_1,\ p_2 - P_2, \ldots q_n - Q_n,
+        </md>
+        we have identically
+        <md>
+            <mrow>\amp \mathop{\int \ldots \int}\limits^{F=k} d(p_1 - P_1) \ldots d(q_n - Q_n)</mrow>
+            <mrow>\amp = \mathop{\int \ldots \int}\limits^{kF=k} k^n\, d(p_1 - P_1) \ldots d(q_n - Q_n)</mrow>
+            <mrow>\amp = k^n \mathop{\int \ldots \int}\limits^{F=1} d(p_1 - P_1) \ldots d(q_n - Q_n).</mrow>
+        </md>
+        That is
+        <!-- Original: (61) -->
+        <md xml:id="ch2-eq-61" number="yes">
+            U = k^n\, U_1,
+        </md>
+        whence
+        <!-- Original: (62) -->
+        <md xml:id="ch2-eq-62" number="yes">
+            dU = U_1\, n\, k^{n-1}\, dk.
+        </md>
+        But if <m>k</m> varies, equations <xref ref="ch2-eq-58"/> and <xref ref="ch2-eq-59"/> give
+        <!-- Original: (63) -->
+        <md xml:id="ch2-eq-63" number="yes">
+            dU = \mathop{\int \ldots \int}\limits^{F=k+dk}_{F=k} dp_1 \ldots dq_n
+        </md>
+        <!-- Original: (64) -->
+        <md xml:id="ch2-eq-64" number="yes">
+            dR = \mathop{\int \ldots \int}\limits^{F=k+dk}_{F=k} Ce^{-F}\, dp_1 \ldots dq_n
+        </md>
+    </p>
+    <p>
+        Since the factor <m>Ce^{-F}</m> has the constant value <m>Ce^{-k}</m> in the
+        last multiple integral, we have
+        <!-- Original: (65) -->
+        <md xml:id="ch2-eq-65" number="yes">
+            dR = Ce^{-k}\, dU = C\, U_1\, n\, e^{-k}\, k^{n-1}\, dk,
+        </md>
+        <!-- Original: (66) -->
+        <md xml:id="ch2-eq-66" number="yes">
+            R = - C\, U_1 \underline{|n}\, e^{-k} \left(1 + k + \frac{k^2}{2} + \ldots + \frac{k^{n-1}}{\underline{|n-1}}\right) + \text{const.}
+        </md>
+        We may determine the constant of integration by the condition
+        that <m>R</m> vanishes with <m>k</m>. This gives
+        <!-- page 25 (PDF 49) -->
+        <!-- Original: (67) -->
+        <md xml:id="ch2-eq-67" number="yes">
+            R = C\, U_1 \underline{|n} - C\, U_1 \underline{|n}\, e^{-k} \left(1 + k + \frac{k^2}{2} + \ldots + \frac{k^{n-1}}{\underline{|n-1}}\right).
+        </md>
+        We may determine the value of the constant <m>U_1</m> by the condition
+        that <m>R = 1</m> for <m>k = \infty</m>. This gives <m>C\, U_1 \underline{|n} = 1</m>, and
+        <!-- Original: (68) -->
+        <!-- As printed: no + between k^2/2 and the dots, where (66) and (67) print + ... + . -->
+        <md xml:id="ch2-eq-68" number="yes">
+            R = 1 - e^{-k} \left(1 + k + \frac{k^2}{2} \ldots + \frac{k^{n-1}}{\underline{|n-1}}\right),
+        </md>
+        <!-- Original: (69) -->
+        <md xml:id="ch2-eq-69" number="yes">
+            U = \frac{k^n}{C \underline{|n}}.
+        </md>
+    </p>
+    <p>
+        It is worthy of notice that the form of these equations depends
+        only on the number of degrees of freedom of the system,
+        being in other respects independent of its dynamical nature,
+        except that the forces must be functions of the coördinates
+        either alone or with the time.
+    </p>
+    <p>
+        If we write
+        <md>
+            k_{R=\frac{1}{2}}
+        </md>
+        for the value of <m>k</m> which substituted in equation <xref ref="ch2-eq-68"/> will give
+        <m>R = \frac{1}{2}</m>, the phases determined by the equation
+        <!-- Original: (70) -->
+        <md xml:id="ch2-eq-70" number="yes">
+            F = k_{R=\frac{1}{2}}
+        </md>
+        will have the following properties.
+    </p>
+    <p>
+        The probability that the phase falls within the limits formed
+        by these phases is greater than the probability that it falls
+        within any other limits enclosing an equal extension-in-phase.
+        It is equal to the probability that the phase falls without the
+        same limits.
+    </p>
+    <p>
+        These properties are analogous to those which in the theory
+        of errors in the determination of a single quantity belong to
+        values expressed by <m>A \pm a</m>, when <m>A</m> is the most probable
+        value, and <m>a</m> the <sq>probable error.</sq>
     </p>
 </chapter>

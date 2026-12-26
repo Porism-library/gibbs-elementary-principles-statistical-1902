@@ -2,7 +2,991 @@
 <!-- Original: XIV. Discussion of thermodynamic analogies -->
 <chapter xml:id="ch14" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Discussion of thermodynamic analogies</title>
+
+    <!-- page 165 (PDF 189) -->
     <p>
-        Not yet transcribed (printed pages 165-186).
+        If we wish to find in rational mechanics an <em>a priori</em> foundation
+        for the principles of thermodynamics, we must seek
+        mechanical definitions of temperature and entropy. The
+        quantities thus defined must satisfy (under conditions and
+        with limitations which again must be specified in the language
+        of mechanics) the differential equation
+        <!-- Original: (482) -->
+        <md>
+            <mrow xml:id="ch14-eq-482" number="yes">d\epsilon = T\, d\eta - A_1\, da_1 - A_2\, da_2 - \text{etc.},</mrow>
+        </md>
+        where <m>\epsilon</m>, <m>T</m>, and <m>\eta</m> denote the energy, temperature, and entropy
+        of the system considered, and <m>A_1\, da_1</m>, etc., the mechanical work
+        (in the narrower sense in which the term is used in thermodynamics,
+        <em>i. e.</em>, with exclusion of thermal action) done upon
+        external bodies.
+    </p>
+    <p>
+        This implies that we are able to distinguish in mechanical
+        terms the thermal action of one system on another from that
+        which we call mechanical in the narrower sense, if not indeed
+        in every case in which the two may be combined, at least so as
+        to specify cases of thermal action and cases of mechanical
+        action.
+    </p>
+    <p>
+        Such a differential equation moreover implies a finite equation
+        between <m>\epsilon</m>, <m>\eta</m>, and <m>a_1</m>, <m>a_2</m>, etc., which may be regarded
+        as fundamental in regard to those properties of the system
+        which we call thermodynamic, or which may be called so from
+        analogy. This fundamental thermodynamic equation is determined
+        by the fundamental mechanical equation which
+        expresses the energy of the system as function of its momenta
+        and coördinates with those external coördinates (<m>a_1</m>, <m>a_2</m>,
+        etc.) which appear in the differential expression of the work
+        done on external bodies. We have to show the mathematical
+        operations by which the fundamental thermodynamic equation,
+        <!-- page 166 (PDF 190) -->
+        which in general is an equation of few variables, is derived
+        from the fundamental mechanical equation, which in the case
+        of the bodies of nature is one of an enormous number of
+        variables.
+    </p>
+    <p>
+        We have also to enunciate in mechanical terms, and to
+        prove, what we call the tendency of heat to pass from a system
+        of higher temperature to one of lower, and to show that
+        this tendency vanishes with respect to systems of the same
+        temperature.
+    </p>
+    <p>
+        At least, we have to show by <em>a priori</em> reasoning that for
+        such systems as the material bodies which nature presents to
+        us, these relations hold with such approximation that they
+        are sensibly true for human faculties of observation. This
+        indeed is all that is really necessary to establish the science of
+        thermodynamics on an <em>a priori</em> basis. Yet we will naturally
+        desire to find the exact expression of those principles of which
+        the laws of thermodynamics are the approximate expression.
+        A very little study of the statistical properties of conservative
+        systems of a finite number of degrees of freedom is sufficient
+        to make it appear, more or less distinctly, that the general
+        laws of thermodynamics are the limit toward which the exact
+        laws of such systems approximate, when their number of
+        degrees of freedom is indefinitely increased. And the problem
+        of finding the exact relations, as distinguished from the approximate,
+        for systems of a great number of degrees of freedom,
+        is practically the same as that of finding the relations
+        which hold for any number of degrees of freedom, as distinguished
+        from those which have been established on an empirical
+        basis for systems of a great number of degrees of
+        freedom.
+    </p>
+    <p>
+        The enunciation and proof of these exact laws, for systems
+        of any finite number of degrees of freedom, has been a principal
+        object of the preceding discussion. But it should be distinctly
+        stated that, if the results obtained when the numbers
+        of degrees of freedom are enormous coincide sensibly with
+        the general laws of thermodynamics, however interesting and
+        significant this coincidence may be, we are still far from
+        <!-- page 167 (PDF 191) -->
+        having explained the phenomena of nature with respect to
+        these laws. For, as compared with the case of nature, the
+        systems which we have considered are of an ideal simplicity.
+        Although our only assumption is that we are considering
+        conservative systems of a finite number of degrees of freedom,
+        it would seem that this is assuming far too much, so far as the
+        bodies of nature are concerned. The phenomena of radiant
+        heat, which certainly should not be neglected in any complete
+        system of thermodynamics, and the electrical phenomena
+        associated with the combination of atoms, seem to show that
+        the hypothesis of systems of a finite number of degrees of
+        freedom is inadequate for the explanation of the properties of
+        bodies.
+    </p>
+    <p>
+        Nor do the results of such assumptions in every detail
+        appear to agree with experience. We should expect, for
+        example, that a diatomic gas, so far as it could be treated
+        independently of the phenomena of radiation, or of any sort of
+        electrical manifestations, would have six degrees of freedom
+        for each molecule. But the behavior of such a gas seems to
+        indicate not more than five.
+    </p>
+    <p>
+        But although these difficulties, long recognized by physicists,<!-- Original: footnote * on page 167 --><fn xml:id="ch14-fn-boltzmann">See Boltzmann, <pubtitle>Sitzb. der Wiener Akad.</pubtitle>, Bd. LXIII., S. 418, (1871).</fn>
+        seem to prevent, in the present state of science, any
+        satisfactory explanation of the phenomena of thermodynamics
+        as presented to us in nature, the ideal case of systems of a
+        finite number of degrees of freedom remains as a subject
+        which is certainly not devoid of a theoretical interest, and
+        which may serve to point the way to the solution of the far
+        more difficult problems presented to us by nature. And if
+        the study of the statistical properties of such systems gives
+        us an exact expression of laws which in the limiting case take
+        the form of the received laws of thermodynamics, its interest
+        is so much the greater.
+    </p>
+    <p>
+        Now we have defined what we have called the <em>modulus</em> (<m>\Theta</m>)
+        of an ensemble of systems canonically distributed in phase,
+        and what we have called the index of probability (<m>\eta</m>) of any
+        phase in such an ensemble. It has been shown that between
+        <!-- page 168 (PDF 192) -->
+        the modulus (<m>\Theta</m>), the external coördinates (<m>a_1</m>, etc.), and the
+        average values in the ensemble of the energy (<m>\epsilon</m>), the index
+        of probability (<m>\eta</m>), and the external forces (<m>A_1</m>, etc.) exerted
+        by the systems, the following differential equation will hold:
+        <!-- Original: (483) -->
+        <md>
+            <mrow xml:id="ch14-eq-483" number="yes">d\bar{\epsilon} = -\Theta\, d\bar{\eta} - \bar{A}_1\, da_1 - \bar{A}_2\, da_2 - \text{etc.}</mrow>
+        </md>
+        This equation, if we neglect the sign of averages, is identical
+        in form with the thermodynamic equation <xref ref="ch14-eq-482"/>, the modulus
+        (<m>\Theta</m>) corresponding to temperature, and the index of probability
+        of phase with its sign reversed corresponding to entropy.<!-- Original: footnote * on page 168 --><fn xml:id="ch14-fn-ch4-entropy">See <xref ref="ch4" text="custom">Chapter IV</xref>, pages 44, 45.<!-- XREF: ch4, pages 44, 45 (PDF 68, 69), the comparison there of the modulus with temperature and of the average index of probability with entropy --></fn>
+    </p>
+    <p>
+        We have also shown that the average square of the anomalies
+        of <m>\epsilon</m>, that is, of the deviations of the individual values from
+        the average, is in general of the same order of magnitude as
+        the reciprocal of the number of degrees of freedom, and therefore
+        to human observation the individual values are indistinguishable
+        from the average values when the number of degrees
+        of freedom is very great.<!-- Original: footnote † on page 168 --><fn xml:id="ch14-fn-ch7-anomalies">See <xref ref="ch7" text="custom">Chapter VII</xref>, pages 73<ndash/>75.<!-- XREF: ch7, pages 73-75 (PDF 97-99), the discussion there of the anomalies of the energy in a canonical ensemble --></fn> In this case also the anomalies of <m>\eta</m>
+        are practically insensible. The same is true of the anomalies of
+        the external forces (<m>A_1</m>, etc.), so far as these are the result of
+        the anomalies of energy, so that when these forces are sensibly
+        determined by the energy and the external coördinates, and
+        the number of degrees of freedom is very great, the anomalies
+        of these forces are insensible.
+    </p>
+    <p>
+        The mathematical operations by which the finite equation
+        between <m>\bar{\epsilon}</m>, <m>\bar{\eta}</m>, and <m>a_1</m>, etc., is deduced from that which gives
+        the energy (<m>\epsilon</m>) of a system in terms of the momenta (<m>p_1 \ldots p_n</m>)<!-- The page prints four dots, "p_1 . . . . p_n"; written as \ldots. -->
+        and coördinates both internal (<m>q_1 \ldots q_n</m>) and external (<m>a_1</m>, etc.),
+        are indicated by the equation
+        <!-- Original: (484) -->
+        <md>
+            <mrow xml:id="ch14-eq-484" number="yes">e^{-\frac{\psi}{\Theta}} = \int\limits_{\text{phases}}^{\text{all}} \cdots \int e^{-\frac{\epsilon}{\Theta}}\, dq_1 \ldots dq_n\, dp_1 \ldots dp_n,</mrow>
+        </md>
+        where
+        <md>
+            <mrow>\psi = \Theta \bar{\eta} + \bar{\epsilon}.</mrow>
+        </md>
+    </p>
+    <p>
+        We have also shown that when systems of different ensembles
+        are brought into conditions analogous to thermal contact,
+        the average result is a passage of energy from the ensemble
+        <!-- page 169 (PDF 193) -->
+        of the greater modulus to that of the less,<!-- Original: footnote * on page 169 --><fn xml:id="ch14-fn-ch13-passage">See <xref ref="ch13" text="custom">Chapter XIII</xref>, page 160.<!-- XREF: ch13, page 160 (PDF 184), the passage of energy between canonical ensembles of different moduli brought into thermal contact --></fn> or in case of equal
+        moduli, that we have a condition of statistical equilibrium in
+        regard to the distribution of energy.<!-- Original: footnote † on page 169 --><fn xml:id="ch14-fn-ch4-equilibrium">See <xref ref="ch4" text="custom">Chapter IV</xref>, pages 35<ndash/>37.<!-- XREF: ch4, pages 35-37 (PDF 59-61), the statistical equilibrium of canonical ensembles of equal moduli combined --></fn>
+    </p>
+    <p>
+        Propositions have also been demonstrated analogous to
+        those in thermodynamics relating to a Carnot's cycle,<!-- Original: footnote ‡ on page 169 --><fn xml:id="ch14-fn-ch13-carnot">See <xref ref="ch13" text="custom">Chapter XIII</xref>, pages 162, 163.<!-- XREF: ch13, pages 162, 163 (PDF 186, 187), the propositions there analogous to a Carnot's cycle --></fn> or to
+        the tendency of entropy to increase,<!-- Original: footnote § on page 169 --><fn xml:id="ch14-fn-ch12-entropy">See <xref ref="ch12" text="custom">Chapter XII</xref>, pages 143<ndash/>151.<!-- XREF: ch12, pages 143-151 (PDF 167-175), the discussion there of the tendency of the average index of probability to decrease --></fn> especially when bodies
+        of different temperature are brought into contact.<!-- Original: footnote ‖ on page 169 --><fn xml:id="ch14-fn-ch13-contact">See <xref ref="ch13" text="custom">Chapter XIII</xref>, page 159.<!-- XREF: ch13, page 159 (PDF 183), bodies of different temperature brought into contact --></fn>
+    </p>
+    <p>
+        We have thus precisely defined quantities, and rigorously
+        demonstrated propositions, which hold for any number of
+        degrees of freedom, and which, when the number of degrees
+        of freedom (<m>n</m>) is enormously great, would appear to human
+        faculties as the quantities and propositions of empirical thermodynamics.
+    </p>
+    <p>
+        It is evident, however, that there may be more than one
+        quantity defined for finite values of <m>n</m>, which approach the
+        same limit, when <m>n</m> is increased indefinitely, and more than one
+        proposition relating to finite values of <m>n</m>, which approach the
+        same limiting form for <m>n = \infty</m>. There may be therefore,
+        and there are, other quantities which may be thought to have
+        some claim to be regarded as temperature and entropy with
+        respect to systems of a finite number of degrees of freedom.
+    </p>
+    <p>
+        The definitions and propositions which we have been considering
+        relate essentially to what we have called a canonical
+        ensemble of systems. This may appear a less natural and
+        simple conception than what we have called a microcanonical
+        ensemble of systems, in which all have the same energy, and
+        which in many cases represents simply the <em>time-ensemble</em>, or
+        ensemble of phases through which a single system passes in
+        the course of time.
+    </p>
+    <p>
+        It may therefore seem desirable to find definitions and
+        propositions relating to these microcanonical ensembles, which
+        shall correspond to what in thermodynamics are based on
+        experience. Now the differential equation
+        <!-- Original: (485) -->
+        <md>
+            <mrow xml:id="ch14-eq-485" number="yes">d\epsilon = e^{-\phi} V\, d\log V - \overline{A_1}|_{\epsilon}\, da_1 - \overline{A_2}|_{\epsilon}\, da_2 - \text{etc.},</mrow>
+        </md>
+        <!-- page 170 (PDF 194) -->
+        which has been demonstrated in <xref ref="ch10" text="custom">Chapter X</xref>, and which relates to
+        a microcanonical ensemble, <m>\overline{A_1}|_{\epsilon}</m> denoting the average value of
+        <m>A_1</m> in such an ensemble, corresponds precisely to the thermodynamic
+        equation, except for the sign of average applied to the
+        external forces. But as these forces are not entirely determined
+        by the energy with the external coördinates, the use of
+        average values is entirely germane to the subject, and affords
+        the readiest means of getting perfectly determined quantities.
+        These averages, which are taken for a microcanonical ensemble,
+        may seem from some points of view a more simple and natural
+        conception than those which relate to a canonical ensemble.
+        Moreover, the energy, and the quantity corresponding to entropy,
+        are free from the sign of average in this equation.
+    </p>
+    <p>
+        The quantity in the equation which corresponds to entropy
+        is <m>\log V</m>, the quantity <m>V</m> being defined as the extension-in-phase
+        within which the energy is less than a certain limiting
+        value (<m>\epsilon</m>). This is certainly a more simple conception than the
+        average value in a canonical ensemble of the index of probability
+        of phase. Log <m>V</m> has the property that when it is constant
+        <!-- Original: (486) -->
+        <md>
+            <mrow xml:id="ch14-eq-486" number="yes">d\epsilon = -\overline{A_1}|_{\epsilon}\, da_1 - \overline{A_2}|_{\epsilon}\, da_2 + \text{etc.},</mrow>
+        </md>
+        which closely corresponds to the thermodynamic property of
+        entropy, that when it is constant
+        <!-- Original: (487) -->
+        <md>
+            <mrow xml:id="ch14-eq-487" number="yes">d\epsilon = -A_1\, da_1 - A_2\, da_2 + \text{etc.}</mrow>
+        </md>
+    </p>
+    <p>
+        The quantity in the equation which corresponds to temperature
+        is <m>\epsilon^{-\phi} V</m>,<!-- As printed: the base of the power is the energy's lunate epsilon, not the e of e^{-\phi} V in (485); the same on page 171 (PDF 195), twice. --> or <m>d\epsilon/d\log V</m>. In a canonical ensemble, the
+        average value of this quantity is equal to the modulus, as has
+        been shown by different methods in <xref ref="ch9" text="custom">Chapters IX</xref> and <xref ref="ch10" text="custom">X</xref>.
+    </p>
+    <p>
+        In <xref ref="ch10" text="custom">Chapter X</xref> it has also been shown that if the systems
+        of a microcanonical ensemble consist of parts with separate
+        energies, the average value of <m>\epsilon^{-\phi} V</m><!-- As printed, with the lunate epsilon as base. --> for any part is equal to its
+        average value for any other part, and to the uniform value
+        of the same expression for the whole ensemble. This corresponds
+        to the theorem in the theory of heat that in case of
+        thermal equilibrium the temperatures of the parts of a body
+        are equal to one another and to that of the whole body.
+        <!-- page 171 (PDF 195) -->
+        Since the energies of the parts of a body cannot be supposed
+        to remain absolutely constant, even where this is the case
+        with respect to the whole body, it is evident that if we regard
+        the temperature as a function of the energy, the taking of
+        average or of probable values, or some other statistical process,
+        must be used with reference to the parts, in order to get a
+        perfectly definite value corresponding to the notion of temperature.
+    </p>
+    <p>
+        It is worthy of notice in this connection that the average
+        value of the kinetic energy, either in a microcanonical ensemble,
+        or in a canonical, divided by one half the number of
+        degrees of freedom, is equal to <m>\epsilon^{-\phi} V</m>,<!-- As printed, with the lunate epsilon as base. --> or to its average value,
+        and that this is true not only of the whole system which is
+        distributed either microcanonically or canonically, but also
+        of any part, although the corresponding theorem relating to
+        temperature hardly belongs to empirical thermodynamics, since
+        neither the (inner) kinetic energy of a body, nor its number
+        of degrees of freedom is immediately cognizable to our faculties,
+        and we meet the gravest difficulties when we endeavor
+        to apply the theorem to the theory of gases, except in the
+        simplest case, that of the gases known as monatomic.
+    </p>
+    <p>
+        But the correspondence between <m>\epsilon^{-\phi} V</m><!-- As printed, with the lunate epsilon as base. --> or <m>d\epsilon/d\log V</m> and
+        temperature is imperfect. If two isolated systems have such
+        energies that
+        <md>
+            <mrow>\frac{d\epsilon_1}{d\log V_1} = \frac{d\epsilon_2}{d\log V_2},</mrow>
+        </md>
+        and the two systems are regarded as combined to form a third
+        system with energy
+        <md>
+            <mrow>\epsilon_{12} = \epsilon_1 + \epsilon_2,</mrow>
+        </md>
+        we shall not have in general
+        <md>
+            <mrow>\frac{d\epsilon_{12}}{d\log V_{12}} = \frac{d\epsilon_1}{d\log V_1} = \frac{d\epsilon_2}{d\log V_2},</mrow>
+        </md>
+        as analogy with temperature would require. In fact, we have
+        seen that
+        <md>
+            <mrow>\frac{d\epsilon_{12}}{d\log V_{12}} = \left.\overline{\frac{d\epsilon_1}{d\log V_1}}\right|_{\epsilon_{12}} = \left.\overline{\frac{d\epsilon_2}{d\log V_2}}\right|_{\epsilon_{12}},</mrow>
+        </md>
+        <!-- page 172 (PDF 196) -->
+        where the second and third members of the equation denote
+        average values in an ensemble in which the compound system
+        is microcanonically distributed in phase. Let us suppose the
+        two original systems to be identical in nature. Then
+        <md>
+            <mrow>\epsilon_1 = \epsilon_2 = \overline{\epsilon_1}|_{\epsilon_{12}} = \overline{\epsilon_2}|_{\epsilon_{12}}.</mrow>
+        </md>
+        The equation in question would require that
+        <md>
+            <mrow>\frac{d\epsilon_1}{d\log V_1} = \left.\overline{\frac{d\epsilon_1}{d\log V_1}}\right|_{\epsilon_{12}},</mrow>
+        </md>
+        <em>i. e.</em>, that we get the same result, whether we take the value
+        of <m>d\epsilon_1/d\log V_1</m> determined for the average value of <m>\epsilon_1</m> in the
+        ensemble, or take the average value of <m>d\epsilon_1/d\log V_1</m>. This
+        will be the case where <m>d\epsilon_1/d\log V_1</m> is a linear function of <m>\epsilon_1</m>.
+        Evidently this does not constitute the most general case.
+        Therefore the equation in question cannot be true in general.
+        It is true, however, in some very important particular cases, as
+        when the energy is a quadratic function of the <m>p</m>'s and <m>q</m>'s, or
+        of the <m>p</m>'s alone.<!-- Original: footnote * on page 172 --><fn xml:id="ch14-fn-gases">This last case is important on account of its relation to the theory of
+        gases, although it must in strictness be regarded as a limit of possible cases,
+        rather than as a case which is itself possible.</fn> When the equation holds, the case is analogous
+        to that of bodies in thermodynamics for which the
+        specific heat for constant volume is constant.
+    </p>
+    <p>
+        Another quantity which is closely related to temperature is
+        <m>d\phi/d\epsilon</m>. It has been shown in <xref ref="ch9" text="custom">Chapter IX</xref> that in a canonical
+        ensemble, if <m>n \gt 2</m>, the average value of <m>d\phi/d\epsilon</m> is <m>1/\Theta</m>, and
+        that the most common value of the energy in the ensemble is
+        that for which <m>d\phi/d\epsilon = 1/\Theta</m>. The first of these properties
+        may be compared with that of <m>d\epsilon/d\log V</m>, which has been
+        seen to have the average value <m>\Theta</m> in a canonical ensemble,
+        without restriction in regard to the number of degrees of
+        freedom.
+    </p>
+    <p>
+        With respect to microcanonical ensembles also, <m>d\phi/d\epsilon</m> has
+        a property similar to what has been mentioned with respect to
+        <m>d\epsilon/d\log V</m>. That is, if a system microcanonically distributed
+        in phase consists of two parts with separate energies, and each
+        <!-- page 173 (PDF 197) -->
+        with more than two degrees of freedom, the average values in
+        the ensemble of <m>d\phi/d\epsilon</m> for the two parts are equal to one
+        another and to the value of same expression for the whole.
+        In our usual notations
+        <md>
+            <mrow>\left.\overline{\frac{d\phi_1}{d\epsilon_1}}\right|_{\epsilon_{12}} = \left.\overline{\frac{d\phi_2}{d\epsilon_2}}\right|_{\epsilon_{12}} = \frac{d\phi_{12}}{d\epsilon_{12}}</mrow>
+        </md>
+        if <m>n_1 \gt 2</m>, and <m>n_2 \gt 2</m>.
+    </p>
+    <p>
+        This analogy with temperature has the same incompleteness
+        which was noticed with respect to <m>d\epsilon/d\log V</m>, viz., if two systems
+        have such energies (<m>\epsilon_1</m> and <m>\epsilon_2</m>) that
+        <md>
+            <mrow>\frac{d\phi_1}{d\epsilon_1} = \frac{d\phi_2}{d\epsilon_2},</mrow>
+        </md>
+        and they are combined to form a third system with energy
+        <md>
+            <mrow>\epsilon_{12} = \epsilon_1 + \epsilon_2,</mrow>
+        </md>
+        we shall not have in general
+        <md>
+            <mrow>\frac{d\phi_{12}}{d\epsilon_{12}} = \frac{d\phi_1}{d\epsilon_1} = \frac{d\phi_2}{d\epsilon_2}.</mrow>
+        </md>
+        Thus, if the energy is a quadratic function of the <m>p</m>'s and <m>q</m>'s,
+        we have<!-- Original: footnote * on page 173 --><fn xml:id="ch14-fn-quadratic">See foot-note on page 93.<!-- XREF: ch8, page 93 (PDF 117), the footnote on that page --> We have here made the least value of the
+        energy consistent with the values of the external coördinates zero instead
+        of <m>\epsilon_a</m>, as is evidently allowable when the external coördinates are supposed
+        invariable.</fn>
+        <md>
+            <mrow>\frac{d\phi_1}{d\epsilon_1} = \frac{n_1 - 1}{\epsilon_1}, \qquad \frac{d\phi_2}{d\epsilon_2} = \frac{n_2 - 1}{\epsilon_2},</mrow>
+            <mrow>\frac{d\phi_{12}}{d\epsilon_{12}} = \frac{n_{12} - 1}{\epsilon_{12}} = \frac{n_1 + n_2 - 1}{\epsilon_1 + \epsilon_2},</mrow>
+        </md>
+        where <m>n_1</m>, <m>n_2</m>, <m>n_{12}</m>, are the numbers of degrees of freedom of the
+        separate and combined systems. But
+        <md>
+            <mrow>\frac{d\phi_1}{d\epsilon_1} = \frac{d\phi_2}{d\epsilon_2} = \frac{n_1 + n_2 - 2}{\epsilon_1 + \epsilon_2}.</mrow>
+        </md>
+        If the energy is a quadratic function of the <m>p</m>'s alone, the case
+        would be the same except that we should have <m>\frac{1}{2} n_1</m>, <m>\frac{1}{2} n_2</m>, <m>\frac{1}{2} n_{12}</m>,
+        instead of <m>n_1</m>, <m>n_2</m>, <m>n_{12}</m>. In these particular cases, the analogy
+        <!-- page 174 (PDF 198) -->
+        between <m>d\epsilon/d\log V</m> and temperature would be complete, as has
+        already been remarked. We should have
+        <md>
+            <mrow>\frac{d\epsilon_1}{d\log V_1} = \frac{\epsilon_1}{n_1}, \qquad \frac{d\epsilon_2}{d\log V_2} = \frac{\epsilon_2}{n_2},</mrow>
+            <mrow>\frac{d\epsilon_{12}}{d\log V_{12}} = \frac{\epsilon_{12}}{n_{12}} = \frac{d\epsilon_1}{d\log V_1} = \frac{d\epsilon_2}{d\log V_2},</mrow>
+        </md>
+        when the energy is a quadratic function of the <m>p</m>'s and <m>q</m>'s, and
+        similar equations with <m>\frac{1}{2} n_1</m>, <m>\frac{1}{2} n_2</m>, <m>\frac{1}{2} n_{12}</m>, instead of <m>n_1</m>, <m>n_2</m>, <m>n_{12}</m>,
+        when the energy is a quadratic function of the <m>p</m>'s alone.
+    </p>
+    <p>
+        More characteristic of <m>d\phi/d\epsilon</m> are its properties relating to
+        most probable values of energy. If a system having two parts
+        with separate energies and each with more than two degrees
+        of freedom is microcanonically distributed in phase, the most
+        probable division of energy between the parts, in a system
+        taken at random from the ensemble, satisfies the equation
+        <!-- Original: (488) -->
+        <md>
+            <mrow xml:id="ch14-eq-488" number="yes">\frac{d\phi_1}{d\epsilon_1} = \frac{d\phi_2}{d\epsilon_2},</mrow>
+        </md>
+        which corresponds to the thermodynamic theorem that the
+        distribution of energy between the parts of a system, in case of
+        thermal equilibrium, is such that the temperatures of the parts
+        are equal.
+    </p>
+    <p>
+        To prove the theorem, we observe that the fractional part
+        of the whole number of systems which have the energy of one
+        part (<m>\epsilon_1</m>) between the limits <m>\epsilon_1'</m> and <m>\epsilon_1''</m> is expressed by
+        <md>
+            <mrow>e^{-\phi_{12}} \int_{\epsilon_1'}^{\epsilon_1''} e^{\phi_1 + \phi_2}\, d\epsilon_1,</mrow>
+        </md>
+        where the variables are connected by the equation
+        <md>
+            <mrow>\epsilon_1 + \epsilon_2 = \text{constant} = \epsilon_{12}.</mrow>
+        </md>
+        The greatest value of this expression, for a constant infinitesimal
+        value of the difference <m>\epsilon_1'' - \epsilon_1'</m>, determines a value of <m>\epsilon_1</m>,
+        which we may call its most probable value. This depends on
+        the greatest possible value of <m>\phi_1 + \phi_2</m>. Now if <m>n_1 \gt 2</m>, and
+        <m>n_2 \gt 2</m>, we shall have <m>\phi_1 = -\infty</m> for the least possible value of
+        <!-- page 175 (PDF 199) -->
+        <m>\epsilon_1</m>, and <m>\phi_2 = -\infty</m> for the least possible value of <m>\epsilon_2</m>. Between
+        these limits <m>\phi_1</m> and <m>\phi_2</m> will be finite and continuous. Hence
+        <m>\phi_1 + \phi_2</m> will have a maximum satisfying the equation <xref ref="ch14-eq-488"/>.
+    </p>
+    <p>
+        But if <m>n_1 \leqq 2</m>, or <m>n_2 \leqq 2</m>, <m>d\phi_1/d\epsilon_1</m> or <m>d\phi_2/d\epsilon_2</m> may be negative,
+        or zero, for all values of <m>\epsilon_1</m> or <m>\epsilon_2</m>, and can hardly be
+        regarded as having properties analogous to temperature.
+    </p>
+    <p>
+        It is also worthy of notice that if a system which is microcanonically
+        distributed in phase has three parts with separate
+        energies, and each with more than two degrees of freedom, the
+        most probable division of energy between these parts satisfies
+        the equation
+        <md>
+            <mrow>\frac{d\phi_1}{d\epsilon_1} = \frac{d\phi_2}{d\epsilon_2} = \frac{d\phi_3}{d\epsilon_3}.</mrow>
+        </md>
+        That is, this equation gives the most probable set of values
+        of <m>\epsilon_1</m>, <m>\epsilon_2</m>, and <m>\epsilon_3</m>. But it does not give the most probable
+        value of <m>\epsilon_1</m>, or of <m>\epsilon_2</m>, or of <m>\epsilon_3</m>. Thus, if the energies are quadratic
+        functions of the <m>p</m>'s and <m>q</m>'s, the most probable division
+        of energy is given by the equation
+        <md>
+            <mrow>\frac{n_1 - 1}{\epsilon_1} = \frac{n_2 - 1}{\epsilon_1} = \frac{n_3 - 1}{\epsilon_3}.</mrow><!-- As printed: the middle denominator is epsilon_1, where the sense requires epsilon_2. -->
+        </md>
+        But the most probable value of <m>\epsilon_1</m> is given by
+        <md>
+            <mrow>\frac{n_1 - 1}{\epsilon_1} = \frac{n_2 + n_3 - 1}{\epsilon_2 + \epsilon_3},</mrow>
+        </md>
+        while the preceding equations give
+        <md>
+            <mrow>\frac{n_1 - 1}{\epsilon_1} = \frac{n_2 + n_3 - 2}{\epsilon_2 + \epsilon_3}.</mrow>
+        </md>
+    </p>
+    <p>
+        These distinctions vanish for very great values of <m>n_1</m>, <m>n_2</m>, <m>n_3</m>.
+        For small values of these numbers, they are important. Such
+        facts seem to indicate that the consideration of the most
+        probable division of energy among the parts of a system does
+        not afford a convenient foundation for the study of thermodynamic
+        analogies in the case of systems of a small number of
+        degrees of freedom. The fact that a certain division of energy
+        is the most probable has really no especial physical importance,
+        except when the ensemble of possible divisions are grouped so
+        <!-- page 176 (PDF 200) -->
+        closely together that the most probable division may fairly
+        represent the whole. This is in general the case, to a very
+        close approximation, when <m>n</m> is enormously great; it entirely
+        fails when <m>n</m> is small.
+    </p>
+    <p>
+        If we regard <m>d\phi/d\epsilon</m> as corresponding to the reciprocal of
+        temperature, or, in other words, <m>d\epsilon/d\phi</m> as corresponding to
+        temperature, <m>\phi</m> will correspond to entropy. It has been defined
+        as <m>\log (dV/d\epsilon)</m>. In the considerations on which its definition
+        is founded, it is therefore very similar to <m>\log V</m>. We have
+        seen that <m>d\phi/d\log V</m> approaches the value unity when <m>n</m> is
+        very great.<!-- Original: footnote * on page 176 --><fn xml:id="ch14-fn-ch10-unity">See <xref ref="ch10" text="custom">Chapter X</xref>, pages 120, 121.<!-- XREF: ch10, pages 120, 121 (PDF 144, 145), the passage there on d\phi/d\log V approaching unity for very great n --></fn>
+    </p>
+    <p>
+        To form a differential equation on the model of the thermodynamic
+        equation <xref ref="ch14-eq-482"/>, in which <m>d\epsilon/d\phi</m> shall take the place
+        of temperature, and <m>\phi</m> of entropy, we may write
+        <!-- Original: (489) -->
+        <md>
+            <mrow xml:id="ch14-eq-489" number="yes">d\epsilon = \left(\frac{d\epsilon}{d\phi}\right)_{a} d\phi + \left(\frac{d\epsilon}{da_1}\right)_{\phi, a} da_1 + \left(\frac{d\epsilon}{da_2}\right)_{\phi, a} da_2 + \text{etc.},</mrow>
+        </md>
+        or
+        <!-- Original: (490) -->
+        <md>
+            <mrow xml:id="ch14-eq-490" number="yes">d\phi = \frac{d\phi}{d\epsilon}\, d\epsilon + \frac{d\phi}{da_1}\, da_1 + \frac{d\phi}{da_2}\, da_2 + \text{etc.}</mrow>
+        </md>
+        With respect to the differential coefficients in the last equation,
+        which corresponds exactly to <xref ref="ch14-eq-482"/> solved with respect
+        to <m>d\eta</m>, we have seen that their average values in a canonical
+        ensemble are equal to <m>1/\Theta</m>, and the averages of <m>A_1/\Theta</m>, <m>A_2/\Theta</m>,
+        etc.<!-- Original: footnote † on page 176 --><fn xml:id="ch14-fn-ch9-equations">See <xref ref="ch9" text="custom">Chapter IX</xref>, equations (321), (327).<!-- XREF: ch9, (321), (327) --></fn> We have also seen that <m>d\epsilon/d\phi</m> (or <m>d\phi/d\epsilon</m>) has relations
+        to the most probable values of energy in parts of a microcanonical
+        ensemble. That <m>(d\epsilon/da_1)_{\phi,a}</m>, etc., have properties
+        somewhat analogous, may be shown as follows.
+    </p>
+    <p>
+        In a physical experiment, we measure a force by balancing it
+        against another. If we should ask what force applied to increase
+        or diminish <m>a_1</m> would balance the action of the systems,
+        it would be one which varies with the different systems. But
+        we may ask what single force will make a given value of <m>a_1</m>
+        the most probable, and we shall find that under certain conditions
+        <m>(d\epsilon/da_1)_{\phi,a}</m> represents that force.
+    </p>
+    <!-- page 177 (PDF 201) -->
+    <p>
+        To make the problem definite, let us consider a system consisting
+        of the original system together with another having
+        the coördinates <m>a_1</m>, <m>a_2</m>, etc., and forces <m>A_1'</m>, <m>A_2'</m>, etc., tending
+        to increase those coördinates. These are in addition to the
+        forces <m>A_1</m>, <m>A_2</m>, etc., exerted by the original system, and are derived
+        from a force-function (<m>-\epsilon_q'</m>) by the equations
+        <md>
+            <mrow>A_1' = -\frac{d\epsilon_q'}{da_1}, \qquad A_2' = -\frac{d\epsilon_q'}{da_2}, \qquad \text{etc.}</mrow>
+        </md>
+        For the energy of the whole system we may write
+        <md>
+            <mrow>\mathrm{E} = \epsilon + \epsilon_q' + \tfrac{1}{2} m_1 \dot{a}_1^2 + \tfrac{1}{2} m_2 \dot{a}_2^2 + \text{etc.},</mrow>
+        </md>
+        and for the extension-in-phase of the whole system within any
+        limits
+        <md>
+            <mrow>\int \cdots \int dp_1 \ldots dq_n\, da_1\, m_1\, d\dot{a}_1\, da_2\, m_2\, d\dot{a}_2 \ldots</mrow>
+        </md>
+        or
+        <md>
+            <mrow>\int \cdots \int e^{\phi}\, d\epsilon\, da_1\, m_1\, d\dot{a}_1\, da_2\, m_2\, d\dot{a}_2 \ldots,</mrow>
+        </md>
+        or again
+        <md>
+            <mrow>\int \cdots \int e^{\phi}\, d\mathrm{E}\, da_1\, m_1\, d\dot{a}_1\, da_2\, m_2\, d\dot{a}_2 \ldots,</mrow>
+        </md>
+        since <m>d\epsilon = d\mathrm{E}</m>, when <m>a_1</m>, <m>\dot{a}_1</m>, <m>a_2</m>, <m>\dot{a}_2</m>, etc., are constant. If the
+        limits are expressed by <m>\mathrm{E}</m> and <m>\mathrm{E} + d\mathrm{E}</m>, <m>a_1</m> and <m>a_1 + da_1</m>, <m>\dot{a}_1</m> and
+        <m>a_1 + d\dot{a}_1</m>,<!-- As printed: the a_1 at the start of the line has no dot. --> etc., the integral reduces to
+        <md>
+            <mrow>e^{\phi}\, d\mathrm{E}\, da_1\, m_1\, d\dot{a}_1\, da_2\, m_2\, d\dot{a}_2 \ldots</mrow>
+        </md>
+        The values of <m>a_1</m>, <m>\dot{a}_1</m>, <m>a_2</m>, <m>\dot{a}_2</m>, etc., which make this expression
+        a maximum for constant values of the energy of the whole
+        system and of the differentials <m>d\mathrm{E}</m>, <m>da_1</m>, <m>d\dot{a}_1</m>, etc., are what may
+        be called the most probable values of <m>a_1</m>, <m>\dot{a}_1</m>, etc., in an ensemble
+        in which the whole system is distributed microcanonically.
+        To determine these values we have
+        <md>
+            <mrow>de^{\phi} = 0,</mrow>
+        </md>
+        when
+        <md>
+            <mrow>d(\epsilon + \epsilon_q' + \tfrac{1}{2} m\, \dot{a}_1^2 + \tfrac{1}{2} m_2 \dot{a}_2^2 + \text{etc.}) = 0.</mrow><!-- As printed: "m" without the subscript 1 that the energy above has. -->
+        </md>
+        That is,
+        <md>
+            <mrow>d\phi = 0,</mrow>
+        </md>
+        <!-- page 178 (PDF 202) -->
+        when
+        <md>
+            <mrow>\left(\frac{d\epsilon}{d\phi}\right)_{a} d\phi + \left(\frac{d\epsilon}{da_1}\right)_{\phi, a} da_1 - A_1'\, da_1 + \text{etc.} + m_1 \dot{a}_1\, d\dot{a}_1 + \text{etc.} = 0.</mrow>
+        </md>
+        This requires
+        <md>
+            <mrow>\dot{a}_1 = 0, \quad \dot{a}_2 = 0, \quad \text{etc.},</mrow>
+        </md>
+        and
+        <md>
+            <mrow>\left(\frac{d\epsilon}{da_1}\right)_{\phi, a} = A_1', \quad \left(\frac{d\epsilon}{da_2}\right)_{\phi, a} = A_2', \quad \text{etc.}</mrow>
+        </md>
+        This shows that for any given values of <m>\mathrm{E}</m>, <m>a_1</m>, <m>a_2</m>, etc.
+        <m>\left(\frac{d\epsilon}{da_1}\right)_{\phi, a}</m>, <m>\left(\frac{d\epsilon}{da_2}\right)_{\phi, a}</m>, etc., represent the forces (in the generalized
+        sense) which the external bodies would have to exert
+        to make these values of <m>a_1</m>, <m>a_2</m>, etc., the most probable under
+        the conditions specified. When the differences of the external
+        forces which are exerted by the different systems are negligible,
+        <m>-(d\epsilon/da_1)_{\phi, a}</m>,<!-- The sign before the parenthesis is printed long, like a dash; read as a minus sign. --> etc., represent these forces.
+    </p>
+    <p>
+        It is certainly in the quantities relating to a canonical
+        ensemble, <m>\bar{\epsilon}</m>, <m>\Theta</m>, <m>\bar{\eta}</m>, <m>\bar{A}_1</m>, etc., <m>a_1</m>, etc., that we find the most
+        complete correspondence with the quantities of the thermodynamic
+        equation <xref ref="ch14-eq-482"/>. Yet the conception itself of the canonical
+        ensemble may seem to some artificial, and hardly germane
+        to a natural exposition of the subject; and the quantities
+        <m>\epsilon</m>, <m>\frac{d\epsilon}{d\log V}</m>, <m>\log V</m>, <m>\overline{A_1}|_{\epsilon}</m>, etc., <m>a_1</m>, etc., or <m>\epsilon</m>, <m>\frac{d\epsilon}{d\phi}</m>, <m>\phi</m>, <m>\left(\frac{d\epsilon}{da_1}\right)_{\phi, a}</m>,
+        etc., <m>a_1</m>, etc., which are closely related to ensembles of constant
+        energy, and to average and most probable values in such
+        ensembles, and most of which are defined without reference
+        to any ensemble, may appear the most natural analogues of
+        the thermodynamic quantities.
+    </p>
+    <p>
+        In regard to the naturalness of seeking analogies with the
+        thermodynamic behavior of bodies in canonical or microcanonical
+        ensembles of systems, much will depend upon how we
+        approach the subject, especially upon the question whether we
+        regard energy or temperature as an independent variable.
+    </p>
+    <p>
+        It is very natural to take energy for an independent variable
+        rather than temperature, because ordinary mechanics furnishes
+        us with a perfectly defined conception of energy, whereas the
+        idea of something relating to a mechanical system and corresponding
+        <!-- page 179 (PDF 203) -->
+        to temperature is a notion but vaguely defined. Now
+        if the state of a system is given by its energy and the external
+        coördinates, it is incompletely defined, although its partial definition
+        is perfectly clear as far as it goes. The ensemble of
+        phases microcanonically distributed, with the given values of
+        the energy and the external coördinates, will represent the imperfectly
+        defined system better than any other ensemble or
+        single phase. When we approach the subject from this side,
+        our theorems will naturally relate to average values, or most
+        probable values, in such ensembles.
+    </p>
+    <p>
+        In this case, the choice between the variables of <xref ref="ch14-eq-485"/> or of
+        <xref ref="ch14-eq-489"/> will be determined partly by the relative importance
+        which is attached to average and probable values. It would
+        seem that in general average values are the most important, and
+        that they lend themselves better to analytical transformations.
+        This consideration would give the preference to the system of
+        variables in which <m>\log V</m> is the analogue of entropy. Moreover,
+        if we make <m>\phi</m> the analogue of entropy, we are embarrassed by
+        the necessity of making numerous exceptions for systems of
+        one or two degrees of freedom.
+    </p>
+    <p>
+        On the other hand, the definition of <m>\phi</m> may be regarded as a
+        little more simple than that of <m>\log V</m>, and if our choice is determined
+        by the simplicity of the definitions of the analogues of
+        entropy and temperature, it would seem that the <m>\phi</m> system
+        should have the preference. In our definition of these quantities,
+        <m>V</m> was defined first, and <m>e^{\phi}</m> derived from <m>V</m> by differentiation.
+        This gives the relation of the quantities in the most
+        simple analytical form. Yet so far as the notions are concerned,
+        it is perhaps more natural to regard <m>V</m> as derived from
+        <m>e^{\phi}</m> by integration. At all events, <m>e^{\phi}</m> may be defined independently
+        of <m>V</m>, and its definition may be regarded as more
+        simple as not requiring the determination of the zero from
+        which <m>V</m> is measured, which sometimes involves questions
+        of a delicate nature. In fact, the quantity <m>e^{\phi}</m> may exist,
+        when the definition of <m>V</m> becomes illusory for practical purposes,
+        as the integral by which it is determined becomes infinite.
+    </p>
+    <p>
+        The case is entirely different, when we regard the temperature
+        <!-- page 180 (PDF 204) -->
+        as an independent variable, and we have to consider a
+        system which is described as having a certain temperature and
+        certain values for the external coördinates. Here also the
+        state of the system is not completely defined, and will be
+        better represented by an ensemble of phases than by any single
+        phase. What is the nature of such an ensemble as will best
+        represent the imperfectly defined state?
+    </p>
+    <p>
+        When we wish to give a body a certain temperature, we
+        place it in a bath of the proper temperature, and when we
+        regard what we call thermal equilibrium as established, we say
+        that the body has the same temperature as the bath. Perhaps
+        we place a second body of standard character, which we
+        call a thermometer, in the bath, and say that the first body,
+        the bath, and the thermometer, have all the same temperature.
+    </p>
+    <p>
+        But the body under such circumstances, as well as the
+        bath, and the thermometer, even if they were entirely isolated
+        from external influences (which it is convenient to suppose
+        in a theoretical discussion), would be continually changing in
+        phase, and in energy as well as in other respects, although
+        our means of observation are not fine enough to perceive
+        these variations.
+    </p>
+    <p>
+        The series of phases through which the whole system runs
+        in the course of time may not be entirely determined by the
+        energy, but may depend on the initial phase in other respects.
+        In such cases the ensemble obtained by the microcanonical
+        distribution of the whole system, which includes all possible
+        time-ensembles combined in the proportion which seems least
+        arbitrary, will represent better than any one time-ensemble
+        the effect of the bath. Indeed a single time-ensemble, when
+        it is not also a microcanonical ensemble, is too ill-defined a
+        notion to serve the purposes of a general discussion. We
+        will therefore direct our attention, when we suppose the body
+        placed in a bath, to the microcanonical ensemble of phases
+        thus obtained.
+    </p>
+    <p>
+        If we now suppose the quantity of the substance forming
+        the bath to be increased, the anomalies of the separate energies
+        of the body and of the thermometer in the microcanonical
+        <!-- page 181 (PDF 205) -->
+        ensemble will be increased, but not without limit. The anomalies
+        of the energy of the bath, considered in comparison with
+        its whole energy, diminish indefinitely as the quantity of the
+        bath is increased, and become in a sense negligible, when
+        the quantity of the bath is sufficiently increased. The
+        ensemble of phases of the body, and of the thermometer,
+        approach a standard form as the quantity of the bath is indefinitely
+        increased. This limiting form is easily shown to be
+        what we have described as the canonical distribution.
+    </p>
+    <p>
+        Let us write <m>\epsilon</m> for the energy of the whole system consisting
+        of the body first mentioned, the bath, and the thermometer
+        (if any), and let us first suppose this system to be distributed
+        canonically with the modulus <m>\Theta</m>. We have by (205)<!-- XREF: ch7, (205) -->
+        <md>
+            <mrow>\overline{(\epsilon - \bar{\epsilon})^2} = \Theta^2 \frac{d\bar{\epsilon}}{d\Theta},</mrow>
+        </md>
+        and since
+        <md>
+            <mrow>\bar{\epsilon}_p = \frac{n}{2} \Theta,</mrow>
+        </md>
+        <md>
+            <mrow>\frac{d\bar{\epsilon}}{d\Theta} = \frac{n}{2} \frac{d\bar{\epsilon}}{d\bar{\epsilon}_p}.</mrow>
+        </md>
+        If we write <m>\Delta\epsilon</m> for the anomaly of mean square, we have
+        <md>
+            <mrow>(\Delta\epsilon)^2 = \overline{(\epsilon - \bar{\epsilon})^2}.</mrow>
+        </md>
+        If we set
+        <md>
+            <mrow>\Delta\Theta = \frac{d\Theta}{d\bar{\epsilon}} \Delta\epsilon,</mrow>
+        </md>
+        <m>\Delta\Theta</m> will represent approximately the increase of <m>\Theta</m> which
+        would produce an increase in the average value of the energy
+        equal to its anomaly of mean square. Now these equations
+        give
+        <md>
+            <mrow>(\Delta\Theta)^2 = \frac{2\Theta^2}{n} \frac{d\bar{\epsilon}_p}{d\bar{\epsilon}},</mrow>
+        </md>
+        which shows that we may diminish <m>\Delta\Theta</m> indefinitely by increasing
+        the quantity of the bath.
+    </p>
+    <p>
+        Now our canonical ensemble consists of an infinity of microcanonical
+        ensembles, which differ only in consequence of the
+        different values of the energy which is constant in each. If
+        we consider separately the phases of the first body which
+        <!-- page 182 (PDF 206) -->
+        occur in the canonical ensemble of the whole system, these
+        phases will form a canonical ensemble of the same modulus.
+        This canonical ensemble of phases of the first body will consist
+        of parts which belong to the different microcanonical
+        ensembles into which the canonical ensemble of the whole
+        system is divided.
+    </p>
+    <p>
+        Let us now imagine that the modulus of the principal canonical
+        ensemble is increased by <m>2\Delta\Theta</m>, and its average energy
+        by <m>2\Delta\epsilon</m>. The modulus of the canonical ensemble of the
+        phases of the first body considered separately will be increased
+        by <m>2\Delta\Theta</m>. We may regard the infinity of microcanonical ensembles
+        into which we have divided the principal canonical
+        ensemble as each having its energy increased by <m>2\Delta\epsilon</m>. Let
+        us see how the ensembles of phases of the first body contained
+        in these microcanonical ensembles are affected. We
+        may assume that they will all be affected in about the same
+        way, as all the differences which come into account may be
+        treated as small. Therefore, the canonical ensemble formed by
+        taking them together will also be affected in the same way.
+        But we know how this is affected. It is by the increase of
+        its modulus by <m>2\Delta\Theta</m>, a quantity which vanishes when the
+        quantity of the bath is indefinitely increased.
+    </p>
+    <p>
+        In the case of an infinite bath, therefore, the increase of the
+        energy of one of the microcanonical ensembles by <m>2\Delta\epsilon</m>, produces
+        a vanishing effect on the distribution in energy of the
+        phases of the first body which it contains. But <m>2\Delta\epsilon</m> is more
+        than the average difference of energy between the microcanonical
+        ensembles. The distribution in energy of these
+        phases is therefore the same in the different microcanonical
+        ensembles, and must therefore be canonical, like that of the
+        ensemble which they form when taken together.<!-- Original: footnote * on page 182 --><fn xml:id="ch14-fn-fineness">In order to appreciate the above reasoning, it should be understood that
+        the differences of energy which occur in the canonical ensemble of phases of
+        the first body are not here regarded as vanishing quantities. To fix one's
+        ideas, one may imagine that he has the fineness of perception to make these
+        differences seem large. The difference between the part of these phases
+        which belong to one microcanonical ensemble of the whole system and the
+        part which belongs to another would still be imperceptible, when the quantity
+        of the bath is sufficiently increased.</fn>
+    </p>
+    <!-- page 183 (PDF 207) -->
+    <p>
+        As a general theorem, the conclusion may be expressed in
+        the words:<mdash/>If a system of a great number of degrees of
+        freedom is microcanonically distributed in phase, any very
+        small part of it may be regarded as canonically distributed.<!-- Original: footnote * on page 183 --><fn xml:id="ch14-fn-separate-energy">It is assumed<mdash/>and without this assumption the theorem would have
+        no distinct meaning<mdash/>that the part of the ensemble considered may be
+        regarded as having separate energy.</fn>
+    </p>
+    <p>
+        It would seem, therefore, that a canonical ensemble of
+        phases is what best represents, with the precision necessary
+        for exact mathematical reasoning, the notion of a body with
+        a given temperature, if we conceive of the temperature as the
+        state produced by such processes as we actually use in physics
+        to produce a given temperature. Since the anomalies of the
+        body increase with the quantity of the bath, we can only get
+        rid of all that is arbitrary in the ensemble of phases which is
+        to represent the notion of a body of a given temperature by
+        making the bath infinite, which brings us to the canonical
+        distribution.
+    </p>
+    <p>
+        A comparison of temperature and entropy with their analogues
+        in statistical mechanics would be incomplete without a
+        consideration of their differences with respect to units and
+        zeros, and the numbers used for their numerical specification.
+        If we apply the notions of statistical mechanics to such bodies
+        as we usually consider in thermodynamics, for which the
+        kinetic energy is of the same order of magnitude as the unit
+        of energy, but the number of degrees of freedom is enormous,
+        the values of <m>\Theta</m>, <m>d\epsilon/d\log V</m>, and <m>d\epsilon/d\phi</m> will be of the same
+        order of magnitude as <m>1/n</m>, and the variable part of <m>\bar{\eta}</m>, <m>\log V</m>,
+        and <m>\phi</m> will be of the same order of magnitude as <m>n</m>.<!-- Original: footnote † on page 183 --><fn xml:id="ch14-fn-order">See equations (124), (288), (289), and (314)<!-- XREF: probably ch5, (124); ch8, (288), (289), (314) -->; also page 106.<!-- XREF: ch9, page 106 (PDF 130), the passage on that page --></fn> If these
+        quantities, therefore, represent in any sense the notions of temperature
+        and entropy, they will nevertheless not be measured
+        in units of the usual order of magnitude,<mdash/>a fact which must
+        be borne in mind in determining what magnitudes may be
+        regarded as insensible to human observation.
+    </p>
+    <p>
+        Now nothing prevents our supposing energy and time in
+        our statistical formulae to be measured in such units as may
+        <!-- page 184 (PDF 208) -->
+        be convenient for physical purposes. But when these units
+        have been chosen, the numerical values of <m>\Theta</m>, <m>d\epsilon/d\log V</m>,
+        <m>d\epsilon/d\phi</m>, <m>\bar{\eta}</m>, <m>\log V</m>, <m>\phi</m>, are entirely determined,<!-- Original: footnote * on page 184 --><fn xml:id="ch14-fn-unit-time">The unit of time only affects the last three quantities, and these only
+        by an additive constant, which disappears (with the additive constant of
+        entropy), when differences of entropy are compared with their statistical
+        analogues. See page 19.<!-- XREF: ch1, page 19 (PDF 43), the passage on that page --></fn> and in order to
+        compare them with temperature and entropy, the numerical
+        values of which depend upon an arbitrary unit, we must multiply
+        all values of <m>\Theta</m>, <m>d\epsilon/d\log V</m>, <m>d\epsilon/d\phi</m> by a constant (<m>K</m>),
+        and divide all values of <m>\bar{\eta}</m>, <m>\log V</m>, and <m>\phi</m> by the same constant.
+        This constant is the same for all bodies, and depends only on
+        the units of temperature and energy which we employ. For
+        ordinary units it is of the same order of magnitude as the
+        numbers of atoms in ordinary bodies.
+    </p>
+    <p>
+        We are not able to determine the numerical value of <m>K</m>,
+        as it depends on the number of molecules in the bodies with
+        which we experiment. To fix our ideas, however, we may
+        seek an expression for this value, based upon very probable
+        assumptions, which will show how we would naturally proceed
+        to its evaluation, if our powers of observation were fine
+        enough to take cognizance of individual molecules.
+    </p>
+    <p>
+        If the unit of mass of a monatomic gas contains <m>\nu</m> atoms,
+        and it may be treated as a system of <m>3\nu</m> degrees of freedom,
+        which seems to be the case, we have for canonical
+        distribution
+        <!-- Original: (491), printed against the second line -->
+        <md>
+            <mrow>\bar{\epsilon}_p = \tfrac{3}{2} \nu \Theta,</mrow>
+            <mrow xml:id="ch14-eq-491" number="yes">\frac{d\bar{\epsilon}_p}{d\Theta} = \tfrac{3}{2} \nu.</mrow>
+        </md>
+        If we write <m>T</m> for temperature, and <m>c_v</m> for the specific heat of
+        the gas for constant volume (or rather the limit toward
+        which this specific heat tends, as rarefaction is indefinitely
+        increased), we have
+        <!-- Original: (492) -->
+        <md>
+            <mrow xml:id="ch14-eq-492" number="yes">\frac{d\epsilon_p}{dT} = c_v,</mrow>
+        </md>
+        since we may regard the energy as entirely kinetic. We may
+        set the <m>\epsilon_p</m> of this equation equal to the <m>\bar{\epsilon}_p</m> of the preceding,
+        <!-- page 185 (PDF 209) -->
+        where indeed the individual values of which the average is
+        taken would appear to human observation as identical. This
+        gives
+        <md>
+            <mrow>\frac{d\Theta}{dT} = \frac{2 c_v}{3 \nu},</mrow>
+        </md>
+        whence
+        <!-- Original: (493) -->
+        <md>
+            <mrow xml:id="ch14-eq-493" number="yes">\frac{1}{K} = \frac{2 c_v}{3 \nu}.</mrow>
+        </md>
+        a value recognized by physicists as a constant independent of
+        the kind of monatomic gas considered.
+    </p>
+    <p>
+        We may also express the value of <m>K</m> in a somewhat different
+        form, which corresponds to the indirect method by which
+        physicists are accustomed to determine the quantity <m>c_v</m>. The
+        kinetic energy due to the motions of the centers of mass of
+        the molecules of a mass of gas sufficiently expanded is easily
+        shown to be equal to
+        <md>
+            <mrow>\tfrac{3}{2} p v,</mrow>
+        </md>
+        where <m>p</m> and <m>v</m> denote the pressure and volume. The average
+        value of the same energy in a canonical ensemble of such
+        a mass of gas is
+        <md>
+            <mrow>\tfrac{3}{2} \Theta \nu,</mrow>
+        </md>
+        where <m>\nu</m> denotes the number of molecules in the gas. Equating
+        these values, we have
+        <!-- Original: (494) -->
+        <md>
+            <mrow xml:id="ch14-eq-494" number="yes">p v = \Theta \nu,</mrow>
+        </md>
+        whence
+        <!-- Original: (495) -->
+        <md>
+            <mrow xml:id="ch14-eq-495" number="yes">\frac{1}{K} = \frac{\Theta}{T} = \frac{p v}{\nu T}.</mrow>
+        </md>
+        Now the laws of Boyle, Charles, and Avogadro may be expressed
+        by the equation
+        <!-- Original: (496) -->
+        <md>
+            <mrow xml:id="ch14-eq-496" number="yes">p v = A \nu T,</mrow>
+        </md>
+        where <m>A</m> is a constant depending only on the units in which
+        energy and temperature are measured. <m>1/K</m>, therefore, might
+        be called the constant of the law of Boyle, Charles, and
+        Avogadro as expressed with reference to the true number of
+        molecules in a gaseous body.
+    </p>
+    <p>
+        Since such numbers are unknown to us, it is more convenient
+        to express the law with reference to relative values. If
+        we denote by <m>M</m> the so-called molecular weight of a gas, that
+        <!-- page 186 (PDF 210) -->
+        is, a number taken from a table of numbers proportional to
+        the weights of various molecules and atoms, but having one
+        of the values, perhaps the atomic weight of hydrogen, arbitrarily
+        made unity, the law of Boyle, Charles, and Avogadro
+        may be written in the more practical form
+        <!-- Original: (497) -->
+        <md>
+            <mrow xml:id="ch14-eq-497" number="yes">p v = A' T \frac{m}{M},</mrow>
+        </md>
+        where <m>A'</m> is a constant and <m>m</m> the weight of gas considered.
+        It is evident that <m>1/K</m><!-- UNREADABLE: PDF page 210, the solidus of "1/K" is not printed; the page shows "1", a gap, and "K". Supplied as 1/K, the form printed on page 185 (PDF 209), "1/K, therefore, might be called the constant". --> is equal to the product of the constant
+        of the law in this form and the (true) weight of an atom of
+        hydrogen, or such other atom or molecule as may be given
+        the value unity in the table of molecular weights.
+    </p>
+    <p>
+        In the <xref ref="ch15" text="custom">following chapter</xref> we shall consider the necessary
+        modifications in the theory of equilibrium, when the quantity
+        of matter contained in a system is to be regarded as variable,
+        or, if the system contains more than one kind of matter,
+        when the quantities of the several kinds of matter in the
+        system are to be regarded as independently variable. This
+        will give us yet another set of variables in the statistical
+        equation, corresponding to those of the amplified form of
+        the thermodynamic equation.
     </p>
 </chapter>

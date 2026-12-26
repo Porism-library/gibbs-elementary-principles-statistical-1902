@@ -287,7 +287,7 @@
         Initially, we suppose that we have two separate ensembles
         of systems, <m>E_1</m> and <m>E_2</m>. The numbers of degrees of freedom
         of the systems in the two ensembles will be denoted by <m>n_1</m> and
-        <m>n_2</m> respectively, and the probability-coefficients by <m>e^{\eta_1}</m> and <m>e^{\eta_2}</m>.
+        <m>n_2</m> respectively, and the probability-coefficients by <m>e^{\eta_1}</m> and <m>e^{\eta_2}</m>,<!-- sic: the page prints a comma here, though the next sentence opens with a capital -->
         Now we may regard any system of the first ensemble combined
         with any system of the second as forming a single
         system of <m>n_1 + n_2</m> degrees of freedom. Let us consider the

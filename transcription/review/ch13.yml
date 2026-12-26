@@ -1,0 +1,10 @@
+entry: ch13
+decisions:
+  - pdf_page: 182
+    where: "paragraph 'Initially, we suppose...', after 'the probability-coefficients by e^{η1} and e^{η2}'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi, the mark after e^{η2} has a clear comma tail, though 'Now' that follows is capitalised. Kept the printed comma as a misprint with a sic comment; the transcription had silently put a full stop."
+summary: "The only finding was right: page 158 (PDF 182) prints a comma, a misprint, where the transcription had a full stop. It now keeps the comma with a sic comment. Nothing else changed."

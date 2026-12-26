@@ -126,9 +126,9 @@
         The probability that the configuration lies within any given
         limits is expressed by the value of
         <!-- Original: (127) -->
-        <!-- The numerator of the exponent of M is filled in and prints like an 8; read as 1, which the integrals of (121) over the velocities require. -->
+        <!-- The numerator of the exponent of M is filled in and prints like an 8: it is the book's small 3, as (122) requires (three velocity integrals per particle). -->
         <md xml:id="ch5-eq-127" number="yes">
-            M^{\frac{1}{2}} (2\pi\Theta)^{\frac{3\nu}{2}} \int \ldots \int e^{\frac{\psi-\epsilon_q}{\Theta}}\, dx_1 \ldots dz_\nu
+            M^{\frac{3}{2}} (2\pi\Theta)^{\frac{3\nu}{2}} \int \ldots \int e^{\frac{\psi-\epsilon_q}{\Theta}}\, dx_1 \ldots dz_\nu
         </md>
         for those limits, where <m>M</m> denotes the product of all the
         masses. This is derived from <xref ref="ch5-eq-121"/> by substitution of the

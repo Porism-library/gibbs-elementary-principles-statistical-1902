@@ -2,7 +2,618 @@
 <!-- Original: XIII. Effect of various processes on an ensemble of systems -->
 <chapter xml:id="ch13" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Effect of various processes on an ensemble of systems</title>
+
+    <!-- page 152 (PDF 176) -->
     <p>
-        Not yet transcribed (printed pages 152-164).
+        In the last chapter and in <xref ref="ch1" text="custom">Chapter I</xref> we have considered the
+        changes which take place in the course of time in an ensemble
+        of isolated systems. Let us now proceed to consider the
+        changes which will take place in an ensemble of systems under
+        external influences. These external influences will be of two
+        kinds, the variation of the coördinates which we have called
+        <em>external</em>, and the action of other ensembles of systems. The
+        essential difference of the two kinds of influence consists in
+        this, that the bodies to which the external coördinates relate
+        are not distributed in phase, while in the case of interaction
+        of the systems of two ensembles, we have to regard the fact
+        that both are distributed in phase. To find the effect produced
+        on the ensemble with which we are principally concerned,
+        we have therefore to consider single values of what
+        we have called external coördinates, but an infinity of values
+        of the internal coördinates of any other ensemble with which
+        there is interaction.
+    </p>
+    <p>
+        Or,<mdash/> to regard the subject from another point of view,<mdash/>
+        the action between an unspecified system of an ensemble and
+        the bodies represented by the external coördinates, is the
+        action between a system imperfectly determined with respect
+        to phase and one which is perfectly determined; while the
+        interaction between two unspecified systems belonging to
+        different ensembles is the action between two systems both of
+        which are imperfectly determined with respect to phase.<fn xml:id="ch13-fn-1">In the development of the subject, we shall find that this distinction
+        corresponds to the distinction in thermodynamics between mechanical and
+        thermal action.</fn>
+    </p>
+    <p>
+        We shall suppose the ensembles which we consider to be
+        distributed in phase in the manner described in <xref ref="ch1" text="custom">Chapter I</xref>, and
+        <!-- page 153 (PDF 177) -->
+        represented by the notations of that chapter, especially by the
+        index of probability of phase (<m>\eta</m>). There are therefore <m>2\,n</m>
+        independent variations in the phases which constitute the
+        ensembles considered. This excludes ensembles like the
+        microcanonical, in which, as energy is constant, there are
+        only <m>2\,n - 1</m> independent variations of phase. This seems
+        necessary for the purposes of a general discussion. For
+        although we may imagine a microcanonical ensemble to have
+        a permanent existence when isolated from external influences,
+        the effect of such influences would generally be to destroy the
+        uniformity of energy in the ensemble. Moreover, since the
+        microcanonical ensemble may be regarded as a limiting case of
+        such ensembles as are described in <xref ref="ch1" text="custom">Chapter I</xref>, (and that in
+        more than one way, as shown in <xref ref="ch10" text="custom">Chapter X</xref>,) the exclusion is
+        rather formal than real, since any properties which belong to
+        the microcanonical ensemble could easily be derived from those
+        of the ensembles of <xref ref="ch1" text="custom">Chapter I</xref>, which in a certain sense may
+        be regarded as representing the general case.
+    </p>
+    <p>
+        Let us first consider the effect of variation of the external
+        coördinates. We have already had occasion to regard these
+        quantities as variable in the differentiation of certain equations
+        relating to ensembles distributed according to certain laws
+        called canonical or microcanonical. That variation of the
+        external coördinates was, however, only carrying the attention
+        of the mind from an ensemble with certain values of the
+        external coördinates, and distributed in phase according to
+        some general law depending upon those values, to another
+        ensemble with different values of the external coördinates, and
+        with the distribution changed to conform to these new values.
+    </p>
+    <p>
+        What we have now to consider is the effect which would
+        actually result in the course of time in an ensemble of systems
+        in which the external coördinates should be varied in any
+        arbitrary manner. Let us suppose, in the first place, that
+        these coördinates are varied abruptly at a given instant, being
+        constant both before and after that instant. By the definition
+        of the external coördinates it appears that this variation does
+        not affect the phase of any system of the ensemble at the time
+        <!-- page 154 (PDF 178) -->
+        when it takes place. Therefore it does not affect the index of
+        probability of phase (<m>\eta</m>) of any system, or the average value
+        of the index (<m>\bar{\eta}</m>)<!-- A small slanting mark follows the closing parenthesis, before "at"; read as a speck. --> at that time. And if these quantities are
+        constant in time before the variation of the external coördinates,
+        and after that variation, their constancy in time is not
+        interrupted by that variation. In fact, in the demonstration
+        of the conservation of probability of phase in <xref ref="ch1" text="custom">Chapter I</xref>, the
+        variation of the external coördinates was not excluded.
+    </p>
+    <p>
+        But a variation of the external coördinates will in general
+        disturb a previously existing state of statistical equilibrium.
+        For, although it does not affect (at the first instant) the
+        distribution-in-phase, it does affect the condition necessary for
+        equilibrium. This condition, as we have seen in <xref ref="ch4" text="custom">Chapter IV</xref>,
+        is that the index of probability of phase shall be a function of
+        phase which is constant in time for moving systems. Now
+        a change in the external coördinates, by changing the forces
+        which act on the systems, will change the nature of the
+        functions of phase which are constant in time. Therefore,
+        the distribution in phase which was one of statistical equilibrium
+        for the old values of the external coördinates, will not
+        be such for the new values.
+    </p>
+    <p>
+        Now we have seen, in the last chapter, that when the distribution-in-phase
+        is not one of statistical equilibrium, an
+        ensemble of systems may, and in general will, after a longer or
+        shorter time, come to a state which may be regarded, if very
+        small differences of phase are neglected, as one of statistical
+        equilibrium, and in which consequently the average value of
+        the index (<m>\bar{\eta}</m>) is less than at first. It is evident, therefore,
+        that a variation of the external coördinates, by disturbing a
+        state of statistical equilibrium, may indirectly cause a diminution,
+        (in a certain sense at least,) of the value of <m>\bar{\eta}</m>.
+    </p>
+    <p>
+        But if the change in the external coördinates is very small,
+        the change in the distribution necessary for equilibrium will
+        in general be correspondingly small. Hence, the original distribution
+        in phase, since it differs little from one which would
+        be in statistical equilibrium with the new values of the external
+        coördinates, may be supposed to have a value of <m>\bar{\eta}</m>
+        <!-- page 155 (PDF 179) -->
+        which differs by a small quantity of the second order from
+        the minimum value which characterizes the state of statistical
+        equilibrium. And the diminution in the average index resulting
+        in the course of time from the very small change in the
+        external coördinates, cannot exceed this small quantity of
+        the second order.
+    </p>
+    <p>
+        Hence also, if the change in the external coördinates of an
+        ensemble initially in statistical equilibrium consists in successive
+        very small changes separated by very long intervals of
+        time in which the disturbance of statistical equilibrium becomes
+        sensibly effaced, the final diminution in the average
+        index of probability will in general be negligible, although the
+        total change in the external coördinates is large. The result
+        will be the same if the change in the external coördinates
+        takes place continuously but sufficiently slowly.
+    </p>
+    <p>
+        Even in cases in which there is no tendency toward the
+        restoration of statistical equilibrium in the lapse of time, a variation
+        of external coördinates which would cause, if it took
+        place in a short time, a great disturbance of a previous state
+        of equilibrium, may, if sufficiently distributed in time, produce
+        no sensible disturbance of the statistical equilibrium.
+    </p>
+    <p>
+        Thus, in the case of three degrees of freedom, let the systems
+        be heavy points suspended by elastic massless cords, and let the
+        ensemble be distributed in phase with a density proportioned
+        to some function of the energy, and therefore in statistical equilibrium.
+        For a change in the external coördinates, we may
+        take a horizontal motion of the point of suspension. If this
+        is moved a given distance, the resulting disturbance of the
+        statistical equilibrium may evidently be diminished indefinitely
+        by diminishing the velocity of the point of suspension.
+        This will be true if the law of elasticity of the string is such
+        that the period of vibration is independent of the energy, in
+        which case there is no tendency in the course of time toward
+        a state of statistical equilibrium, as well as in the more general
+        case, in which there is a tendency toward statistical equilibrium.
+    </p>
+    <p>
+        That something of this kind will be true in general, the
+        following considerations will tend to show.
+    </p>
+
+    <!-- page 156 (PDF 180) -->
+    <p>
+        We define a path as the series of phases through which a
+        system passes in the course of time when the external coördinates
+        have fixed values. When the external coördinates
+        are varied, paths are changed. The path of a phase is the
+        path to which that phase belongs. With reference to any
+        ensemble of systems we shall denote by <m>\overline{D}|_p</m> the average value
+        of the density-in-phase in a path. This implies that we have
+        a measure for comparing different portions of the path. We
+        shall suppose the time required to traverse any portion of a
+        path to be its measure for the purpose of determining this
+        average.
+    </p>
+    <p>
+        With this understanding, let us suppose that a certain ensemble
+        is in statistical equilibrium. In every element of
+        extension-in-phase, therefore, the density-in-phase <m>D</m> is equal
+        to its path-average <m>\overline{D}|_p</m>. Let a sudden small change be made
+        in the external coördinates. The statistical equilibrium will be
+        disturbed and we shall no longer have <m>D = \overline{D}|_p</m> everywhere.
+        This is not because <m>D</m> is changed, but because <m>\overline{D}|_p</m> is changed,
+        the paths being changed. It is evident that if <m>D \gt \overline{D}|_p</m> in
+        a part of a path, we shall have <m>D \lt \overline{D}|_p</m> in other parts of the
+        same path.
+    </p>
+    <p>
+        Now, if we should imagine a further change in the external
+        coördinates of the same kind, we should expect it to produce
+        an effect of the same kind. But the manner in which the
+        second effect will be superposed on the first will be different,
+        according as it occurs immediately after the first change or
+        after an interval of time. If it occurs immediately after the
+        first change, then in any element of phase in which the first
+        change produced a positive value of <m>D - \overline{D}|_p</m> the second change
+        will add a positive value to the first positive value, and where
+        <m>D - \overline{D}|_p</m> was negative, the second change will add a negative
+        value to the first negative value.
+    </p>
+    <p>
+        But if we wait a sufficient time before making the second
+        change in the external coördinates, so that systems have
+        passed from elements of phase in which <m>D - \overline{D}|_p</m> was originally
+        positive to elements in which it was originally negative,
+        and <em>vice versa</em>, (the systems carrying with them the values
+        <!-- page 157 (PDF 181) -->
+        of <m>D - \overline{D}|_p</m>,) the positive values of <m>D - \overline{D}|_p</m> caused by the
+        second change will be in part superposed on negative values
+        due to the first change, and <em>vice versa</em>.
+    </p>
+    <p>
+        The disturbance of statistical equilibrium, therefore, produced
+        by a given change in the values of the external coördinates
+        may be very much diminished by dividing the
+        change into two parts separated by a sufficient interval of
+        time, and a sufficient interval of time for this purpose is one
+        in which the phases of the individual systems are entirely
+        unlike the first, so that any individual system is differently
+        affected by the change, although the whole ensemble is affected
+        in nearly the same way. Since there is no limit to the
+        diminution of the disturbance of equilibrium by division of
+        the change in the external coördinates, we may suppose as
+        a general rule that by diminishing the velocity of the changes
+        in the external coördinates, a given change may be made to
+        produce a very small disturbance of statistical equilibrium.
+    </p>
+    <p>
+        If we write <m>\bar{\eta}'</m> for the value of the average index of probability
+        before the variation of the external coördinates, and <m>\bar{\eta}''</m> for the
+        value after this variation, we shall have in any case
+        <md>
+            \bar{\eta}'' \leqq \bar{\eta}'
+        </md>
+        as the simple result of the variation of the external coördinates.
+        This may be compared with the thermodynamic theorem
+        that the entropy of a body cannot be diminished by
+        mechanical (as distinguished from thermal) action.<fn xml:id="ch13-fn-2">The correspondences to which the reader's attention is called are between
+        <m>-\eta</m> and entropy, and between <m>\Theta</m> and temperature.</fn>
+    </p>
+    <p>
+        If we have (approximate) statistical equilibrium between
+        the times <m>t'</m> and <m>t''</m> (corresponding to <m>\bar{\eta}'</m> and <m>\bar{\eta}''</m>), we shall have
+        approximately
+        <md>
+            \bar{\eta}' = \bar{\eta}'',
+        </md>
+        which may be compared with the thermodynamic theorem that
+        the entropy of a body is not (sensibly) affected by mechanical
+        action, during which the body is at each instant (sensibly) in
+        a state of thermodynamic equilibrium.
+    </p>
+    <p>
+        Approximate statistical equilibrium may usually be attained
+        <!-- page 158 (PDF 182) -->
+        by a sufficiently slow variation of the external coördinates,
+        just as approximate thermodynamic equilibrium may usually
+        be attained by sufficient slowness in the mechanical operations
+        to which the body is subject.
+    </p>
+    <p>
+        We now pass to the consideration of the effect on an ensemble
+        of systems which is produced by the action of other
+        ensembles with which it is brought into dynamical connection.
+        In a previous chapter<fn xml:id="ch13-fn-3">See <xref ref="ch4" text="custom">Chapter IV</xref>, page 37.<!-- XREF: ch4, page 37 (PDF 61), the system C formed by adding forces between systems A and B of two ensembles, eqs. (96), (97) --></fn> we have imagined a dynamical
+        connection arbitrarily created between the systems of two
+        ensembles. We shall now regard the action between the
+        systems of the two ensembles as a result of the variation
+        of the external coördinates, which causes such variations
+        of the internal coördinates as to bring the systems of the
+        two ensembles within the range of each other's action.
+    </p>
+    <p>
+        Initially, we suppose that we have two separate ensembles
+        of systems, <m>E_1</m> and <m>E_2</m>. The numbers of degrees of freedom
+        of the systems in the two ensembles will be denoted by <m>n_1</m> and
+        <m>n_2</m> respectively, and the probability-coefficients by <m>e^{\eta_1}</m> and <m>e^{\eta_2}</m>,<!-- sic: the page prints a comma here, though the next sentence opens with a capital -->
+        Now we may regard any system of the first ensemble combined
+        with any system of the second as forming a single
+        system of <m>n_1 + n_2</m> degrees of freedom. Let us consider the
+        ensemble (<m>E_{12}</m>) obtained by thus combining each system of the
+        first ensemble with each of the second.
+    </p>
+    <p>
+        At the initial moment, which may be specified by a single
+        accent, the probability-coefficient of any phase of the combined
+        systems is evidently the product of the probability-coefficients
+        of the phases of which it is made up. This may be expressed
+        by the equation,
+        <!-- Original: (455) -->
+        <md xml:id="ch13-eq-455" number="yes">
+            e^{\eta_{12}'} = e^{\eta_1'}\, e^{\eta_2'},
+        </md>
+        or
+        <!-- Original: (456) -->
+        <md xml:id="ch13-eq-456" number="yes">
+            \eta_{12}' = \eta_1' + \eta_2',
+        </md>
+        which gives
+        <!-- Original: (457) -->
+        <md xml:id="ch13-eq-457" number="yes">
+            \bar{\eta}_{12}' = \bar{\eta}_1' + \bar{\eta}_2'.
+        </md>
+    </p>
+    <p>
+        The forces tending to vary the internal coördinates of the
+        combined systems, together with those exerted by either
+        system upon the bodies represented by the coördinates called
+        <!-- page 159 (PDF 183) -->
+        external, may be derived from a single force-function, which,
+        taken negatively, we shall call the potential energy of the
+        combined systems and denote by <m>\epsilon_{12}</m>. But we suppose that
+        initially none of the systems of the two ensembles <m>E_1</m> and
+        <m>E_2</m> come within range of each other's action, so that the
+        potential energy of the combined system falls into two parts
+        relating separately to the systems which are combined. The
+        same is obviously true of the kinetic energy of the combined
+        compound system, and therefore of its total energy. This
+        may be expressed by the equation
+        <!-- Original: (458) -->
+        <md xml:id="ch13-eq-458" number="yes">
+            \epsilon_{12}' = \epsilon_1' + \epsilon_2',
+        </md>
+        which gives
+        <!-- Original: (459) -->
+        <md xml:id="ch13-eq-459" number="yes">
+            \bar{\epsilon}_{12}' = \bar{\epsilon}_1' + \bar{\epsilon}_2'.
+        </md>
+    </p>
+    <p>
+        Let us now suppose that in the course of time, owing to the
+        motion of the bodies represented by the coördinates called
+        external, the forces acting on the systems and consequently
+        their positions are so altered, that the systems of the ensembles
+        <m>E_1</m> and <m>E_2</m> are brought within range of each other's action,
+        and after such mutual influence has lasted for a time, by a
+        further change in the external coördinates, perhaps a return
+        to their original values, the systems of the two original ensembles
+        are brought again out of range of each other's action.
+        Finally, then, at a time specified by double accents, we shall
+        have as at first
+        <!-- Original: (460) -->
+        <md xml:id="ch13-eq-460" number="yes">
+            \bar{\epsilon}_{12}'' = \bar{\epsilon}_1'' + \bar{\epsilon}_2''.
+        </md>
+        But for the indices of probability we must write<fn xml:id="ch13-fn-4">See <xref ref="ch11" text="custom">Chapter XI</xref>, <xref ref="ch11-theorem-7" text="custom">Theorem VII</xref>.</fn>
+        <!-- Original: (461) -->
+        <md xml:id="ch13-eq-461" number="yes">
+            \bar{\eta}_1'' + \bar{\eta}_2'' \leqq \bar{\eta}_{12}''.
+        </md>
+    </p>
+    <p>
+        The considerations adduced in the last chapter show that it
+        is safe to write
+        <!-- Original: (462) -->
+        <md xml:id="ch13-eq-462" number="yes">
+            \bar{\eta}_{12}'' \leqq \bar{\eta}_{12}'.
+        </md>
+        We have therefore
+        <!-- Original: (463) -->
+        <md xml:id="ch13-eq-463" number="yes">
+            \bar{\eta}_1'' + \bar{\eta}_2'' \leqq \bar{\eta}_1' + \bar{\eta}_2',
+        </md>
+        which may be compared with the thermodynamic theorem that
+        <!-- page 160 (PDF 184) -->
+        the thermal contact of two bodies may increase but cannot
+        diminish the sum of their entropies.
+    </p>
+    <p>
+        Let us especially consider the case in which the two original
+        ensembles were both canonically distributed in phase with the
+        respective moduli <m>\Theta_1</m> and <m>\Theta_2</m>. We have then, by <xref ref="ch11-theorem-3" text="custom">Theorem III</xref>
+        of <xref ref="ch11" text="custom">Chapter XI</xref>,
+        <!-- Original: (464) -->
+        <md xml:id="ch13-eq-464" number="yes">
+            \bar{\eta}_1' + \frac{\bar{\epsilon}_1'}{\Theta_1} \leqq \bar{\eta}_1'' + \frac{\bar{\epsilon}_1''}{\Theta_1}
+        </md>
+        <!-- Original: (465) -->
+        <md xml:id="ch13-eq-465" number="yes">
+            \bar{\eta}_2' + \frac{\bar{\epsilon}_2'}{\Theta_2} \leqq \bar{\eta}_2'' + \frac{\bar{\epsilon}_2''}{\Theta_2}
+        </md>
+        Whence with <xref ref="ch13-eq-463"/> we have
+        <!-- Original: (466) -->
+        <!-- As printed: the epsilon_1'' on the right has no bar (confirmed at 600 dpi), unlike the other three terms. A speck after the last Theta_2 is not read as punctuation. -->
+        <md xml:id="ch13-eq-466" number="yes">
+            \frac{\bar{\epsilon}_1'}{\Theta_1} + \frac{\bar{\epsilon}_2'}{\Theta_2} \leqq \frac{\epsilon_1''}{\Theta_1} + \frac{\bar{\epsilon}_2''}{\Theta_2}
+        </md>
+        or
+        <!-- Original: (467) -->
+        <md xml:id="ch13-eq-467" number="yes">
+            \frac{\bar{\epsilon}_1'' - \bar{\epsilon}_1'}{\Theta_1} + \frac{\bar{\epsilon}_2'' - \bar{\epsilon}_2'}{\Theta_2} \geqq 0.
+        </md>
+        If we write <m>\overline{W}</m> for the average work done by the combined
+        systems on the external bodies, we have by the principle of
+        the conservation of energy
+        <!-- Original: (468) -->
+        <md xml:id="ch13-eq-468" number="yes">
+            \overline{W} = \bar{\epsilon}_{12}' - \bar{\epsilon}_{12}'' = \bar{\epsilon}_1' - \bar{\epsilon}_1'' + \bar{\epsilon}_2' - \bar{\epsilon}_2''.
+        </md>
+        Now if <m>\overline{W}</m> is negligible, we have
+        <!-- Original: (469) -->
+        <md xml:id="ch13-eq-469" number="yes">
+            \bar{\epsilon}_1'' - \bar{\epsilon}_1' = -\, (\bar{\epsilon}_2'' - \bar{\epsilon}_2')
+        </md>
+        and <xref ref="ch13-eq-467"/> shows that the ensemble which has the greater
+        modulus must lose energy. This result may be compared to
+        the thermodynamic principle, that when two bodies of different
+        temperatures are brought together, that which has the
+        higher temperature will lose energy.
+    </p>
+    <p>
+        Let us next suppose that the ensemble <m>E_2</m> is originally
+        canonically distributed with the modulus <m>\Theta_2</m>, but leave the
+        distribution of the other arbitrary. We have, to determine
+        the result of a similar process,
+        <md>
+            \bar{\eta}_1'' + \bar{\eta}_2'' \leqq \bar{\eta}_1' + \bar{\eta}_2'
+        </md>
+        <md>
+            \bar{\eta}_2' + \frac{\bar{\epsilon}_2'}{\Theta_2} \leqq \bar{\eta}_2'' + \frac{\bar{\epsilon}_2''}{\Theta_2}
+        </md>
+        <!-- page 161 (PDF 185) -->
+        Hence
+        <!-- Original: (470) -->
+        <md xml:id="ch13-eq-470" number="yes">
+            \bar{\eta}_1'' + \frac{\bar{\epsilon}_2'}{\Theta_2} \leqq \bar{\eta}_1' + \frac{\bar{\epsilon}_2''}{\Theta_2}
+        </md>
+        which may be written
+        <!-- Original: (471) -->
+        <md xml:id="ch13-eq-471" number="yes">
+            \bar{\eta}_1' - \bar{\eta}_1'' \geqq \frac{\bar{\epsilon}_2' - \bar{\epsilon}_2''}{\Theta_2}
+        </md>
+        This may be compared with the thermodynamic principle that
+        when a body (which need not be in thermal equilibrium) is
+        brought into thermal contact with another of a given temperature,
+        the increase of entropy of the first cannot be less (algebraically)
+        than the loss of heat by the second divided by its
+        temperature. Where <m>\overline{W}</m> is negligible, we may write
+        <!-- Original: (472) -->
+        <md xml:id="ch13-eq-472" number="yes">
+            \bar{\eta}_1'' + \frac{\bar{\epsilon}_1''}{\Theta_2} \leqq \bar{\eta}_1' + \frac{\bar{\epsilon}_1'}{\Theta_2}
+        </md>
+    </p>
+    <p>
+        Now, by <xref ref="ch11-theorem-3" text="custom">Theorem III</xref> of <xref ref="ch11" text="custom">Chapter XI</xref>, the quantity
+        <!-- Original: (473) -->
+        <md xml:id="ch13-eq-473" number="yes">
+            \bar{\eta}_1 + \frac{\bar{\epsilon}_1}{\Theta_2}
+        </md>
+        has a minimum value when the ensemble to which <m>\bar{\eta}_1</m> and <m>\bar{\epsilon}_1</m>
+        relate is distributed canonically with the modulus <m>\Theta_2</m>. If the
+        ensemble had originally this distribution, the sign <m>\lt</m> in <xref ref="ch13-eq-472"/>
+        would be impossible. In fact, in this case, it would be easy to
+        show that the preceding formulae on which <xref ref="ch13-eq-472"/> is founded
+        would all have the sign <m>=</m>. But when the two ensembles are
+        not both originally distributed canonically with the same
+        modulus, the formulae indicate that the quantity <xref ref="ch13-eq-473"/> may
+        be diminished by bringing the ensemble to which <m>\epsilon_1</m> and <m>\eta_1</m>
+        relate into connection with another which is canonically distributed
+        with modulus <m>\Theta_2</m>, and therefore, that by repeated
+        operations of this kind the ensemble of which the original distribution
+        was entirely arbitrary might be brought approximately
+        into a state of canonical distribution with the modulus
+        <m>\Theta_2</m>. We may compare this with the thermodynamic principle
+        that a body of which the original thermal state may be entirely
+        arbitrary, may be brought approximately into a state of thermal
+        equilibrium with any given temperature by repeated connections
+        with other bodies of that temperature.
+    </p>
+
+    <!-- page 162 (PDF 186) -->
+    <p>
+        Let us now suppose that we have a certain number of
+        ensembles, <m>E_0</m>, <m>E_1</m>, <m>E_2</m>, etc., distributed canonically with the
+        respective moduli <m>\Theta_0</m>, <m>\Theta_1</m>, <m>\Theta_2</m>, etc. By variation of the external
+        coördinates of the ensemble <m>E_0</m>, let it be brought into
+        connection with <m>E_1</m>, and then let the connection be broken.
+        Let it then be brought into connection with <m>E_2</m>, and then let
+        that connection be broken. Let this process be continued
+        with respect to the remaining ensembles. We do not make
+        the assumption, as in some cases before, that the work connected
+        with the variation of the external coördinates is a negligible
+        quantity. On the contrary, we wish especially to consider
+        the case in which it is large. In the final state of the ensemble
+        <m>E_0</m>, let us suppose that the external coördinates have been
+        brought back to their original values, and that the average
+        energy<!-- The page shows "encrgy": the bar of the second e has not printed. --> (<m>\bar{\epsilon}_0</m>) is the same as at first.
+    </p>
+    <p>
+        In our usual notations, using one and two accents to distinguish
+        original and final values, we get by repeated applications
+        of the principle expressed in <xref ref="ch13-eq-463"/>
+        <!-- Original: (474) -->
+        <md xml:id="ch13-eq-474" number="yes">
+            \bar{\eta}_0' + \bar{\eta}_1' + \bar{\eta}_2' + \text{etc.} \geqq \bar{\eta}_0'' + \bar{\eta}_1'' + \bar{\eta}_2'' + \text{etc.}
+        </md>
+        But by <xref ref="ch11-theorem-3" text="custom">Theorem III</xref> of <xref ref="ch11" text="custom">Chapter XI</xref>,
+        <!-- Original: (475) -->
+        <md xml:id="ch13-eq-475" number="yes">
+            \bar{\eta}_0'' + \frac{\bar{\epsilon}_0''}{\Theta_0} \geqq \bar{\eta}_0' + \frac{\bar{\epsilon}_0'}{\Theta_0},
+        </md>
+        <!-- Original: (476) -->
+        <md xml:id="ch13-eq-476" number="yes">
+            \bar{\eta}_1'' + \frac{\bar{\epsilon}_1''}{\Theta_1} \geqq \bar{\eta}_1' + \frac{\bar{\epsilon}_1'}{\Theta_1},
+        </md>
+        <!-- Original: (477), with "etc." centred on the line below it -->
+        <md>
+            <mrow xml:id="ch13-eq-477" number="yes">\bar{\eta}_2'' + \frac{\bar{\epsilon}_2''}{\Theta_2} \geqq \bar{\eta}_2' + \frac{\bar{\epsilon}_2'}{\Theta_2},</mrow>
+            <mrow number="no">\text{etc.}</mrow>
+        </md>
+        Hence
+        <!-- Original: (478) -->
+        <md xml:id="ch13-eq-478" number="yes">
+            \frac{\bar{\epsilon}_0''}{\Theta_0} + \frac{\bar{\epsilon}_1''}{\Theta_1} + \frac{\bar{\epsilon}_2''}{\Theta_2} + \text{etc.} \geqq \frac{\bar{\epsilon}_0'}{\Theta_0} + \frac{\bar{\epsilon}_1'}{\Theta_1} + \frac{\bar{\epsilon}_2'}{\Theta_2} + \text{etc.}
+        </md>
+        or, since
+        <md>
+            \bar{\epsilon}_0' = \bar{\epsilon}_0'',
+        </md>
+        <!-- Original: (479) -->
+        <md xml:id="ch13-eq-479" number="yes">
+            0 \geqq \frac{\bar{\epsilon}_1' - \bar{\epsilon}_1''}{\Theta_1} + \frac{\bar{\epsilon}_2' - \bar{\epsilon}_2''}{\Theta_2} + \text{etc.}
+        </md>
+        If we write <m>\overline{W}</m> for the average work done on the bodies represented
+        by the external coördinates, we have
+        <!-- page 163 (PDF 187) -->
+        <!-- Original: (480) -->
+        <md xml:id="ch13-eq-480" number="yes">
+            \bar{\epsilon}_1' - \bar{\epsilon}_1'' + \bar{\epsilon}_2' - \bar{\epsilon}_2'' + \text{etc.} = \overline{W}.
+        </md>
+        If <m>E_0</m>, <m>E_1</m>, and <m>E_2</m> are the only ensembles, we have
+        <!-- Original: (481). The bar over W is faint on the page. -->
+        <md xml:id="ch13-eq-481" number="yes">
+            \overline{W} \leqq \frac{\Theta_1 - \Theta_2}{\Theta_1}\, (\bar{\epsilon}_1' - \bar{\epsilon}_1'').
+        </md>
+    </p>
+    <p>
+        It will be observed that the relations expressed in the last
+        three formulae between <m>\overline{W}</m>, <m>\bar{\epsilon}_1 - \bar{\epsilon}_1''</m><!-- As printed: the first term has no accent (confirmed at 600 dpi). -->, <m>\bar{\epsilon}_2' - \bar{\epsilon}_2''</m>, etc., and <m>\Theta_1</m>,
+        <m>\Theta_2</m>, etc. are precisely those which hold in a Carnot's cycle for
+        the work obtained, the energy lost by the several bodies which
+        serve as heaters or coolers, and their initial temperatures.
+    </p>
+    <p>
+        It will not escape the reader's notice, that while from one
+        point of view the operations which are here described are quite
+        beyond our powers of actual performance, on account of the
+        impossibility of handling the immense number of systems
+        which are involved, yet from another point of view the operations
+        described are the most simple and accurate means of
+        representing what actually takes place in our simplest experiments
+        in thermodynamics. The states of the bodies which
+        we handle are certainly not known to us exactly. What we
+        know about a body can generally be described most accurately
+        and most simply by saying that it is one taken at random
+        from a great number (ensemble) of bodies which are completely
+        described. If we bring it into connection with another
+        body concerning which we have a similar limited knowledge,
+        the state of the two bodies is properly described as that of a
+        pair of bodies taken from a great number (ensemble) of pairs
+        which are formed by combining each body of the first ensemble
+        with each of the second.
+    </p>
+    <p>
+        Again, when we bring one body into thermal contact with
+        another, for example, in a Carnot's cycle, when we bring a
+        mass of fluid into thermal contact with some other body from
+        which we wish it to receive heat, we may do it by moving the
+        vessel containing the fluid. This motion is mathematically
+        expressed by the variation of the coördinates which determine
+        the position of the vessel. We allow ourselves for the purposes
+        of a theoretical discussion to suppose that the walls of
+        this vessel are incapable of absorbing heat from the fluid.
+        <!-- page 164 (PDF 188) -->
+        Yet while we exclude the kind of action which we call thermal
+        between the fluid and the containing vessel, we allow the
+        kind which we call work in the narrower sense, which takes
+        place when the volume of the fluid is changed by the motion
+        of a piston. This agrees with what we have supposed in
+        regard to the external coördinates, which we may vary in
+        any arbitrary manner, and are in this entirely unlike the coördinates
+        of the second ensemble with which we bring the
+        first into connection.
+    </p>
+    <p>
+        When heat passes in any thermodynamic experiment between
+        the fluid principally considered and some other body, it is
+        actually absorbed and given out by the walls of the vessel,
+        which will retain a varying quantity. This is, however, a
+        disturbing circumstance, which we suppose in some way made
+        negligible, and actually neglect in a theoretical discussion.
+        In our case, we suppose the walls incapable of absorbing energy,
+        except through the motion of the external coördinates,
+        but that they allow the systems which they contain to act
+        directly on one another. Properties of this kind are mathematically
+        expressed by supposing that in the vicinity of a
+        certain surface, the position of which is determined by certain
+        (external) coördinates, particles belonging to the system in
+        question experience a repulsion from the surface increasing so
+        rapidly with nearness to the surface that an infinite expenditure
+        of energy would be required to carry them through it.
+        It is evident that two systems might be separated by a surface
+        or surfaces exerting the proper forces, and yet approach each
+        other closely enough to exert mechanical action on each other.
     </p>
 </chapter>

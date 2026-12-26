@@ -1,0 +1,10 @@
+entry: ch2
+decisions:
+  - pdf_page: 45
+    where: "printed p. 21, display (51), final punctuation"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints a full stop after dq_n' in (51), and the file already ends (51) with a full stop, not a comma."
+summary: "The one finding (the punctuation at the end of display (51)) is rejected: the transcription already has the full stop the page prints. No changes were made to source/entries/ch2.ptx."

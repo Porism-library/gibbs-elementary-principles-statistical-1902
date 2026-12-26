@@ -2,7 +2,500 @@
 <!-- Original: XI. Maximum and minimum properties of various distributions in phase -->
 <chapter xml:id="ch11" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Maximum and minimum properties of various distributions in phase</title>
+
+    <!-- page 129 (PDF 153) -->
     <p>
-        Not yet transcribed (printed pages 129-138).
+        In the following theorems we suppose, as always, that the
+        systems forming an ensemble are identical in nature and in
+        the values of the external coördinates, which are here regarded
+        as constants.
+    </p>
+
+    <!-- Original: Theorem I. (run-in, italic heading) -->
+    <theorem xml:id="ch11-theorem-1">
+        <statement>
+            <p>
+                If an ensemble of systems is so distributed in
+                phase that the index of probability is a function of the energy,
+                the average value of the index is less than for any other distribution
+                in which the distribution in energy is unaltered.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Let us write <m>\eta</m> for the index which is a function of the
+        energy, and <m>\eta + \Delta\eta</m> for any other which gives the same distribution
+        in energy. It is to be proved that
+        <!-- Original: (419) -->
+        <md xml:id="ch11-eq-419" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int (\eta + \Delta\eta)\, e^{\eta + \Delta\eta}\, dp_1 \ldots dq_n \gt \int\limits_{\text{phases}}^{\text{all}}\cdots\int \eta\, e^{\eta}\, dp_1 \ldots dq_n,
+        </md>
+        where <m>\eta</m> is a function of the energy, and <m>\Delta\eta</m> a function of the
+        phase, which are subject to the conditions that
+        <!-- Original: (420) -->
+        <md xml:id="ch11-eq-420" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int e^{\eta + \Delta\eta}\, dp_1 \ldots dq_n = \int\limits_{\text{phases}}^{\text{all}}\cdots\int e^{\eta}\, dp_1 \ldots dq_n = 1,
+        </md>
+        and that for any value of the energy (<m>\epsilon'</m>)
+        <!-- Original: (421) -->
+        <md xml:id="ch11-eq-421" number="yes">
+            \int\limits_{\epsilon=\epsilon'}^{\epsilon=\epsilon'+d\epsilon'}\cdots\int e^{\eta + \Delta\eta}\, dp_1 \ldots dq_n = \int\limits_{\epsilon=\epsilon'}^{\epsilon=\epsilon'+d\epsilon'}\cdots\int e^{\eta}\, dp_1 \ldots dq_n.
+        </md>
+        Equation <xref ref="ch11-eq-420"/> expresses the general relations which <m>\eta</m> and
+        <m>\eta + \Delta\eta</m> must satisfy in order to be indices of any distributions,
+        and <xref ref="ch11-eq-421"/> expresses the condition that they give the same
+        distribution in energy.
+    </p>
+    <!-- page 130 (PDF 154) -->
+    <p>
+        Since <m>\eta</m> is a function of the energy, and may therefore be regarded
+        as a constant within the limits of integration of <xref ref="ch11-eq-421"/>,
+        we may multiply by <m>\eta</m> under the integral sign in both members,
+        which gives
+        <md>
+            \int\limits_{\epsilon=\epsilon'}^{\epsilon=\epsilon'+d\epsilon'}\cdots\int \eta\, e^{\eta + \Delta\eta}\, dp_1 \ldots dq_n = \int\limits_{\epsilon=\epsilon'}^{\epsilon=\epsilon'+d\epsilon'}\cdots\int \eta\, e^{\eta}\, dp_1 \ldots dq_n.
+        </md>
+        Since this is true within the limits indicated, and for every
+        value of <m>\epsilon'</m>, it will be true if the integrals are taken for all
+        phases. We may therefore cancel the corresponding parts of
+        <xref ref="ch11-eq-419"/>, which gives
+        <!-- Original: (422) -->
+        <md xml:id="ch11-eq-422" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int \Delta\eta\, e^{\eta + \Delta\eta}\, dp_1 \ldots dq_n \gt 0.
+        </md>
+        But by <xref ref="ch11-eq-420"/> this is equivalent to
+        <!-- Original: (423) -->
+        <md xml:id="ch11-eq-423" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int (\Delta\eta\, e^{\Delta\eta} + 1 - e^{\Delta\eta})\, e^{\eta}\, dp_1 \ldots dq_n \gt 0.
+        </md>
+    </p>
+    <p>
+        Now <m>\Delta\eta\, e^{\Delta\eta} + 1 - e^{\Delta\eta}</m> is a decreasing function of <m>\Delta\eta</m> for negative
+        values of <m>\Delta\eta</m>, and an increasing function of <m>\Delta\eta</m> for positive
+        values of <m>\Delta\eta</m>. It vanishes for <m>\Delta\eta = 0</m>. The expression is
+        therefore incapable of a negative value, and can have the value
+        0 only for <m>\Delta\eta = 0</m>. The inequality <xref ref="ch11-eq-423"/> will hold therefore
+        unless <m>\Delta\eta = 0</m> for all phases. The theorem is therefore
+        proved.
+    </p>
+
+    <!-- Original: Theorem II. (run-in, italic heading) -->
+    <theorem xml:id="ch11-theorem-2">
+        <statement>
+            <p>
+                If an ensemble of systems is canonically distributed
+                in phase, the average index of probability is less than
+                in any other distribution of the ensemble having the same
+                average energy.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        For the canonical distribution let the index be <m>(\psi - \epsilon)/\Theta</m>,
+        and for another having the same average energy let the index
+        be <m>(\psi - \epsilon)/\Theta + \Delta\eta</m>, where <m>\Delta\eta</m> is an arbitrary function of the
+        phase subject only to the limitation involved in the notion of
+        the index, that
+        <!-- page 131 (PDF 155) -->
+        <!-- Original: (424) -->
+        <md xml:id="ch11-eq-424" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int e^{\frac{\psi-\epsilon}{\Theta} + \Delta\eta}\, dp_1 \ldots dq_n = \int\limits_{\text{phases}}^{\text{all}}\cdots\int e^{\frac{\psi-\epsilon}{\Theta}}\, dp_1 \ldots dq_n = 1,
+        </md>
+        and to that relating to the constant average energy, that
+        <!-- Original: (425) -->
+        <md xml:id="ch11-eq-425" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int \epsilon\, e^{\frac{\psi-\epsilon}{\Theta} + \Delta\eta}\, dp_1 \ldots dq_n = \int\limits_{\text{phases}}^{\text{all}}\cdots\int \epsilon\, e^{\frac{\psi-\epsilon}{\Theta}}\, dp_1 \ldots dq_n.
+        </md>
+    </p>
+    <p>
+        It is to be proved that
+        <!-- Original: (426) -->
+        <md>
+            <mrow number="no">\int\limits_{\text{phases}}^{\text{all}}\cdots\int \left(\frac{\psi}{\Theta} - \frac{\epsilon}{\Theta} + \Delta\eta\right) e^{\frac{\psi-\epsilon}{\Theta} + \Delta\eta}\, dp_1 \ldots dq_n \gt</mrow>
+            <mrow xml:id="ch11-eq-426" number="yes">\qquad\qquad \int\limits_{\text{phases}}^{\text{all}}\cdots\int \left(\frac{\psi}{\Theta} - \frac{\epsilon}{\Theta}\right) e^{\frac{\psi-\epsilon}{\Theta}}\, dp_1 \ldots dq_n.</mrow>
+        </md>
+        Now in virtue of the first condition <xref ref="ch11-eq-424"/> we may cancel the
+        constant term <m>\psi/\Theta</m> in the parentheses in <xref ref="ch11-eq-426"/>, and in virtue
+        of the second condition <xref ref="ch11-eq-425"/> we may cancel the term <m>\epsilon/\Theta</m>.
+        The proposition to be proved is thus reduced to
+        <md>
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int \Delta\eta\, e^{\frac{\psi-\epsilon}{\Theta} + \Delta\eta}\, dp_1 \ldots dq_n \gt 0,
+        </md>
+        which may be written, in virtue of the condition <xref ref="ch11-eq-424"/>,
+        <!-- Original: (427) -->
+        <md xml:id="ch11-eq-427" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int (\Delta\eta\, e^{\Delta\eta} + 1 - e^{\Delta\eta})\, e^{\frac{\psi-\epsilon}{\Theta}}\, dp_1 \ldots dq_n \gt 0.
+        </md>
+        In this form its truth is evident for the same reasons which
+        applied to <xref ref="ch11-eq-423"/>.
+    </p>
+
+    <!-- Original: Theorem III. (run-in, italic heading) -->
+    <theorem xml:id="ch11-theorem-3">
+        <statement>
+            <p>
+                If <m>\Theta</m> is any positive constant, the average
+                value in an ensemble of the expression <m>\eta + \epsilon/\Theta</m> (<m>\eta</m> denoting
+                as usual the index of probability and <m>\epsilon</m> the energy) is less when
+                the ensemble is distributed canonically with modulus <m>\Theta</m>, than
+                for any other distribution whatever.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        In accordance with our usual notation let us write
+        <m>(\psi - \epsilon)/\Theta</m> for the index of the canonical distribution. In any
+        other distribution let the index be <m>(\psi - \epsilon)/\Theta + \Delta\eta</m>.
+    </p>
+    <!-- page 132 (PDF 156) -->
+    <p>
+        In the canonical ensemble <m>\eta + \epsilon/\Theta</m> has the constant value
+        <m>\psi/\Theta</m>; in the other ensemble it has the value <m>\psi/\Theta + \Delta\eta</m>.
+        The proposition to be proved may therefore be written
+        <!-- Original: (428) -->
+        <md xml:id="ch11-eq-428" number="yes">
+            \frac{\psi}{\Theta} \lt \int\limits_{\text{phases}}^{\text{all}}\cdots\int \left(\frac{\psi}{\Theta} + \Delta\eta\right) e^{\frac{\psi-\epsilon}{\Theta} + \Delta\eta}\, dp_1 \ldots dq_n,
+        </md>
+        where
+        <!-- Original: (429) -->
+        <md xml:id="ch11-eq-429" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int e^{\frac{\psi-\epsilon}{\Theta} + \Delta\eta}\, dp_1 \ldots dq_n = \int\limits_{\text{phases}}^{\text{all}}\cdots\int e^{\frac{\psi-\epsilon}{\Theta}}\, dp_1 \ldots dq_n = 1.
+        </md>
+        In virtue of this condition, since <m>\psi/\Theta</m> is constant, the proposition
+        to be proved reduces to
+        <!-- Original: (430) -->
+        <!-- As printed: the differentials are dq_1 ... dp_n here, not dp_1 ... dq_n (checked at 500 dpi). -->
+        <md xml:id="ch11-eq-430" number="yes">
+            0 \lt \int\limits_{\text{phases}}^{\text{all}}\cdots\int \Delta\eta\, e^{\frac{\psi-\epsilon}{\Theta} + \Delta\eta}\, dq_1 \ldots dp_n,
+        </md>
+        where the demonstration may be concluded as in the last
+        theorem.
+    </p>
+    <p>
+        If we should substitute for the energy in the preceding
+        theorems any other function of the phase, the theorems,
+        <em>mutatis mutandis</em>, would still hold. On account of the unique
+        importance of the energy as a function of the phase, the theorems
+        as given are especially worthy of notice. When the case
+        is such that other functions of the phase have important
+        properties relating to statistical equilibrium, as described
+        in <xref ref="ch4" text="custom">Chapter IV</xref>,<!-- Original: footnote * -->
+        <fn xml:id="ch11-fn-pages">See pages 37<ndash/>41.<!-- XREF: ch4, pages 37-41 (PDF 61-65), the discussion in Chapter IV of functions of the phase other than the energy and statistical equilibrium --></fn>
+        the three following theorems, which are
+        generalizations of the preceding, may be useful. It will be
+        sufficient to give them without demonstration, as the principles
+        involved are in no respect different.
+    </p>
+
+    <!-- Original: Theorem IV. (run-in, italic heading) -->
+    <theorem xml:id="ch11-theorem-4">
+        <statement>
+            <p>
+                If an ensemble of systems is so distributed in
+                phase that the index of probability is any function of <m>F_1</m>, <m>F_2</m>,
+                etc., (these letters denoting functions of the phase,) the average
+                value of the index is less than for any other distribution in
+                phase in which the distribution with respect to the functions
+                <m>F_1</m>, <m>F_2</m>, etc. is unchanged.
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- page 133 (PDF 157) -->
+    <!-- Original: Theorem V. (run-in, italic heading) -->
+    <theorem xml:id="ch11-theorem-5">
+        <statement>
+            <p>
+                If an ensemble of systems is so distributed
+                in phase that the index of probability is a linear function of
+                <m>F_1</m>, <m>F_2</m>, etc., (these letters denoting functions of the phase,) the
+                average value of the index is less than for any other distribution
+                in which the functions <m>F_1</m>, <m>F_2</m>, etc. have the same average
+                values.
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- Original: Theorem VI. (run-in, italic heading) -->
+    <theorem xml:id="ch11-theorem-6">
+        <statement>
+            <p>
+                The average value in an ensemble of systems
+                of <m>\eta + F</m> (where <m>\eta</m> denotes as usual the index of probability and
+                <m>F</m> any function of the phase) is less when the ensemble is so
+                distributed that <m>\eta + F</m> is constant than for any other distribution
+                whatever.
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- Original: Theorem VII. (run-in, italic heading) -->
+    <theorem xml:id="ch11-theorem-7">
+        <statement>
+            <p>
+                If a system which in its different phases
+                constitutes an ensemble consists of two parts, and we consider
+                the average index of probability for the whole system, and
+                also the average indices for each of the parts taken separately,
+                the sum of the average indices for the parts will be either less
+                than the average index for the whole system, or equal to it,
+                but cannot be greater. The limiting case of equality occurs
+                when the distribution in phase of each part is independent of
+                that of the other, and only in this case.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Let the coördinates and momenta of the whole system be
+        <m>q_1 \cdots q_n,\ p_1, \cdots p_n</m>, of which <m>q_1 \cdots q_m\ p_1, \cdots p_m</m> relate to one
+        part of the system, and <m>q_{m+1}, \cdots q_n,\ p_{m+1}, \cdots p_n</m> to the other.
+        If the index of probability for the whole system is denoted by
+        <m>\eta</m>, the probability that the phase of an unspecified system lies
+        within any given limits is expressed by the integral
+        <!-- Original: (431) -->
+        <md xml:id="ch11-eq-431" number="yes">
+            \int\cdots\int e^{\eta}\, dp_1 \ldots dq_n
+        </md>
+        taken for those limits. If we set
+        <!-- Original: (432) -->
+        <md xml:id="ch11-eq-432" number="yes">
+            \int\cdots\int e^{\eta}\, dp_{m+1} \ldots dp_n\, dq_{m+1} \ldots dq_n = e^{\eta_1},
+        </md>
+        where the integrations cover all phases of the second system,
+        and
+        <!-- Original: (433) -->
+        <md xml:id="ch11-eq-433" number="yes">
+            \int\cdots\int e^{\eta}\, dp_1 \ldots dp_m\, dq_1 \ldots dq_m = e^{\eta_2},
+        </md>
+        <!-- page 134 (PDF 158) -->
+        where the integrations cover all phases of the first system,
+        the integral <xref ref="ch11-eq-431"/> will reduce to the form
+        <!-- Original: (434) -->
+        <md xml:id="ch11-eq-434" number="yes">
+            \int\cdots\int e^{\eta_1}\, dp_1 \ldots dp_m\, dq_1 \ldots dq_m,
+        </md>
+        when the limits can be expressed in terms of the coördinates
+        and momenta of the first part of the system. The same integral
+        will reduce to
+        <!-- Original: (435) -->
+        <md xml:id="ch11-eq-435" number="yes">
+            \int\cdots\int e^{\eta_2}\, dp_{m+1} \ldots dp_n\, dq_{m+1} \ldots dq_n,
+        </md>
+        when the limits can be expressed in terms of the coördinates
+        and momenta of the second part of the system. It is evident
+        that <m>\eta_1</m> and <m>\eta_2</m> are the indices of probability for the two parts
+        of the system taken separately.
+    </p>
+    <p>
+        The main proposition to be proved may be written
+        <!-- Original: (436) -->
+        <md>
+            <mrow number="no">\int\cdots\int \eta_1\, e^{\eta_1}\, dp_1 \ldots dq_m + \int\cdots\int \eta_2\, e^{\eta_2}\, dp_{m+1} \ldots dq_n \leqq</mrow>
+            <mrow xml:id="ch11-eq-436" number="yes">\qquad\qquad \int\cdots\int \eta\, e^{\eta}\, dp_1 \ldots dq_n,</mrow>
+        </md>
+        where the first integral is to be taken over all phases of the first
+        part of the system, the second integral over all phases of the
+        second part of the system, and the last integral over all phases
+        of the whole system. Now we have
+        <md>
+            <!-- Original: (437) -->
+            <mrow xml:id="ch11-eq-437" number="yes">\int\cdots\int e^{\eta}\, dp_1 \ldots dq_n = 1,</mrow>
+            <!-- Original: (438) -->
+            <mrow xml:id="ch11-eq-438" number="yes">\int\cdots\int e^{\eta_1}\, dp_1 \ldots dq_m = 1,</mrow>
+        </md>
+        and
+        <!-- Original: (439) -->
+        <md xml:id="ch11-eq-439" number="yes">
+            \int\cdots\int e^{\eta_2}\, dp_{m+1} \ldots dq_n = 1,
+        </md>
+        where the limits cover in each case all the phases to which the
+        variables relate. The two last equations, which are in themselves
+        evident, may be derived by partial integration from the
+        first.
+    </p>
+    <!-- page 135 (PDF 159) -->
+    <p>
+        It appears from the definitions of <m>\eta_1</m> and <m>\eta_2</m> that <xref ref="ch11-eq-436"/> may
+        also be written
+        <!-- Original: (440) -->
+        <md>
+            <mrow number="no">\int\cdots\int \eta_1\, e^{\eta}\, dp_1 \ldots dq_n + \int\cdots\int \eta_2\, e^{\eta}\, dp_1 \ldots dq_n \leqq</mrow>
+            <mrow xml:id="ch11-eq-440" number="yes">\qquad\qquad \int\cdots\int \eta\, e^{\eta}\, dp_1 \ldots dq_n,</mrow>
+        </md>
+        or
+        <md>
+            \int\cdots\int (\eta - \eta_1 - \eta_2)\, e^{\eta}\, dp_1 \ldots dq_n \geqq 0,
+        </md>
+        where the integrations cover all phases. Adding the equation
+        <!-- Original: (441) -->
+        <md xml:id="ch11-eq-441" number="yes">
+            \int\cdots\int e^{\eta_1 + \eta_2}\, dp_1 \ldots dq_n = 1,
+        </md>
+        which we get by multiplying <xref ref="ch11-eq-438"/> and <xref ref="ch11-eq-439"/>, and subtracting
+        <xref ref="ch11-eq-437"/>, we have for the proposition to be proved
+        <!-- Original: (442) -->
+        <md xml:id="ch11-eq-442" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int [(\eta - \eta_1 - \eta_2)\, e^{\eta} + e^{\eta_1 + \eta_2} - e^{\eta}]\, dp_1 \ldots dq_n \geqq 0.
+        </md>
+        Let
+        <!-- Original: (443) -->
+        <md xml:id="ch11-eq-443" number="yes">
+            u = \eta - \eta_1 - \eta_2.
+        </md>
+        The main proposition to be proved may be written
+        <!-- Original: (444) -->
+        <md xml:id="ch11-eq-444" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int (u\, e^{u} + 1 - e^{u})\, e^{\eta_1 + \eta_2}\, dp_1 \ldots dq_n \geqq 0.
+        </md>
+        This is evidently true since the quantity in the parenthesis is
+        incapable of a negative value.<!-- Original: footnote * -->
+        <fn>See <xref ref="ch11-theorem-1" text="custom">Theorem I</xref>, where this is proved of a similar expression.</fn>
+        Moreover the sign <m>=</m> can
+        hold only when the quantity in the parenthesis vanishes for
+        all phases, <em>i. e.</em>, when <m>u = 0</m> for all phases. This makes
+        <m>\eta = \eta_1 + \eta_2</m> for all phases, which is the analytical condition
+        which expresses that the distributions in phase of the two
+        parts of the system are independent.
+    </p>
+
+    <!-- Original: Theorem VIII. (run-in, italic heading) -->
+    <theorem xml:id="ch11-theorem-8">
+        <statement>
+            <p>
+                If two or more ensembles of systems which
+                are identical in nature, but may be distributed differently in
+                phase, are united to form a single ensemble, so that the probability-coefficient
+                of the resulting ensemble is a linear function
+                <!-- page 136 (PDF 160) -->
+                of the probability-coefficients of the original ensembles, the
+                average index of probability of the resulting ensemble cannot
+                be greater than the same linear function of the average indices
+                of the original ensembles. It can be equal to it only when
+                the original ensembles are similarly distributed in phase.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Let <m>P_1</m>, <m>P_2</m>, etc. be the probability-coefficients of the original
+        ensembles, and <m>P</m> that of the ensemble formed by combining
+        them; and let <m>N_1</m>, <m>N_2</m>, etc. be the numbers of systems in the
+        original ensembles. It is evident that we shall have
+        <!-- Original: (445) -->
+        <md xml:id="ch11-eq-445" number="yes">
+            P = c_1 P_1 + c_2 P_2 + \text{etc.} = \Sigma (c_1 P_1),
+        </md>
+        where
+        <!-- Original: (446) -->
+        <md xml:id="ch11-eq-446" number="yes">
+            c_1 = \frac{N_1}{\Sigma N_1}, \quad c_2 = \frac{N_2}{\Sigma N_1}, \quad \text{etc.}
+        </md>
+    </p>
+    <p>
+        The main proposition to be proved is that
+        <!-- Original: (447) -->
+        <md xml:id="ch11-eq-447" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int P \log P\, dp_1 \ldots dq_n \leqq \Sigma \left[ c_1 \int\limits_{\text{phases}}^{\text{all}}\cdots\int P_1 \log P_1\, dp_1 \ldots dq_n \right]
+        </md>
+        or
+        <!-- Original: (448) -->
+        <md xml:id="ch11-eq-448" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int [\Sigma (c_1 P_1 \log P_1) - P \log P]\, dp_1 \ldots dq_n \geqq 0.
+        </md>
+    </p>
+    <p>
+        If we set
+        <md>
+            Q_1 = P_1 \log P_1 - P_1 \log P - P_1 + P
+        </md>
+        <m>Q_1</m> will be positive, except when it vanishes for <m>P_1 = P</m>. To
+        prove this, we may regard <m>P_1</m> and <m>P</m> as any positive quantities.
+        Then
+        <md>
+            <mrow>\left(\frac{dQ_1}{dP_1}\right)_P = \log P_1 - \log P,</mrow>
+            <mrow>\left(\frac{d^2Q_1}{dP_1^2}\right)_P = \frac{1}{P_1}.</mrow>
+        </md>
+        Since <m>Q_1</m> and <m>dQ_1/dP_1</m> vanish for <m>P_1 = P</m>, and the second
+        differential coefficient is always positive, <m>Q_1</m> must be positive
+        except when <m>P_1 = P</m>. Therefore, if <m>Q_2</m>, etc. have similar
+        definitions,
+        <!-- Original: (449) -->
+        <md xml:id="ch11-eq-449" number="yes">
+            \Sigma (c_1 Q_1) \geqq 0.
+        </md>
+        <!-- page 137 (PDF 161) -->
+        But since
+        <md>
+            \Sigma (c_1 P_1) = P
+        </md>
+        and
+        <md>
+            \Sigma c_1 = 1,
+        </md>
+        <!-- Original: (450) -->
+        <md xml:id="ch11-eq-450" number="yes">
+            \Sigma (c_1 Q_1) = \Sigma (c_1 P_1 \log P_1) - P \log P.
+        </md>
+        This proves <xref ref="ch11-eq-448"/>, and shows that the sign <m>=</m> will hold only
+        when
+        <md>
+            P_1 = P, \quad P_2 = P, \quad \text{etc.}
+        </md>
+        for all phases, <em>i. e.</em>, only when the distribution in phase of the
+        original ensembles are all identical.
+    </p>
+
+    <!-- Original: Theorem IX. (run-in, italic heading) -->
+    <theorem xml:id="ch11-theorem-9">
+        <statement>
+            <p>
+                A uniform distribution of a given number of
+                systems within given limits of phase gives a less average index
+                of probability of phase than any other distribution.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Let <m>\eta</m> be the constant index of the uniform distribution, and
+        <m>\eta + \Delta\eta</m> the index of some other distribution. Since the number
+        of systems within the given limits is the same in the two
+        distributions we have
+        <!-- Original: (451) -->
+        <md xml:id="ch11-eq-451" number="yes">
+            \int\cdots\int e^{\eta + \Delta\eta}\, dp_1 \ldots dq_n = \int\cdots\int e^{\eta}\, dp_1 \ldots dq_n,
+        </md>
+        where the integrations, like those which follow, are to be
+        taken within the given limits. The proposition to be proved
+        may be written
+        <!-- Original: (452) -->
+        <md xml:id="ch11-eq-452" number="yes">
+            \int\cdots\int (\eta + \Delta\eta)\, e^{\eta + \Delta\eta}\, dp_1 \ldots dq_n \gt \int\cdots\int \eta\, e^{\eta}\, dp_1 \ldots dq_n,
+        </md>
+        or, since <m>\eta</m> is constant,
+        <!-- Original: (453) -->
+        <md xml:id="ch11-eq-453" number="yes">
+            \int\cdots\int (\eta + \Delta\eta)\, e^{\Delta\eta}\, dp_1 \ldots dq_n \gt \int\cdots\int \eta\, dp_1 \ldots dq_n.
+        </md>
+        In <xref ref="ch11-eq-451"/> also we may cancel the constant factor <m>e^{\eta}</m>, and multiply
+        by the constant factor <m>(\eta + 1)</m>. This gives
+        <md>
+            \int\cdots\int (\eta + 1)\, e^{\Delta\eta}\, dp_1 \ldots dq_n = \int\cdots\int (\eta + 1)\, dp_1 \ldots dq_n.
+        </md>
+        The subtraction of this equation will not alter the inequality
+        to be proved, which may therefore be written
+        <!-- As printed: the integrand on the right is a bare minus sign, and the display has no closing punctuation. -->
+        <md>
+            \int\cdots\int (\Delta\eta - 1)\, e^{\Delta\eta}\, dp_1 \ldots dq_n \gt \int\cdots\int -\, dp_1 \ldots dq_n
+        </md>
+        <!-- page 138 (PDF 162) -->
+        or
+        <!-- Original: (454) -->
+        <md xml:id="ch11-eq-454" number="yes">
+            \int\cdots\int (\Delta\eta\, e^{\Delta\eta} - e^{\Delta\eta} + 1)\, dp_1 \ldots dq_n \gt 0.
+        </md>
+        Since the parenthesis in this expression represents a positive
+        value, except when it vanishes for <m>\Delta\eta = 0</m>, the integral will
+        be positive unless <m>\Delta\eta</m> vanishes everywhere within the limits,
+        which would make the difference of the two distributions
+        vanish. The theorem is therefore proved.
     </p>
 </chapter>

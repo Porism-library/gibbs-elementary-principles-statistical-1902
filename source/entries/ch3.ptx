@@ -2,7 +2,237 @@
 <!-- Original: III. Application of the principle of conservation of extension-in-phase to the integration of the differential equations of motion -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Application of the principle of conservation of extension-in-phase to the integration of the differential equations of motion</title>
+    <!-- page 26 (PDF 50) -->
+    <!-- The footnote * is printed on the chapter title ("MOTION.*"); PreTeXt allows no footnote in a title, so it hangs on the first words of the chapter. -->
     <p>
-        Not yet transcribed (printed pages 26-31).
+        We have seen<!-- Original: footnote * on the chapter title --><fn xml:id="ch3-fn-1">See Boltzmann: <lq/>Zusammenhang zwischen den Sätzen über das
+        Verhalten mehratomiger Gasmolecüle mit Jacobi's Princip des letzten
+        Multiplicators. <pubtitle>Sitzb. der Wiener Akad.</pubtitle>, Bd. LXIII, Abth. II., S. 679, (1871).<!-- As printed: the opening double quote is never closed. --></fn>
+        that the principle of conservation of extension-in-phase may be expressed as a differential
+        relation between the coördinates and momenta and the arbitrary constants of the integral
+        equations of motion. Now the integration of the differential equations of motion consists
+        in the determination of these constants as functions of the coördinates and momenta with
+        the time, and the relation afforded by the principle of conservation of extension-in-phase
+        may assist us in this determination.
+    </p>
+    <p>
+        It will be convenient to have a notation which shall not distinguish between the
+        coördinates and momenta. If we write <m>r_1 \ldots r_{2n}</m> for the coördinates and
+        momenta, and <m>a \ldots h</m> as before for the arbitrary constants, the principle of
+        which we wish to avail ourselves, and which is expressed by equation
+        <xref ref="ch1-eq-37"/><!-- Original: (37), in Chapter I -->, may be written
+        <!-- Original: (71) -->
+        <md xml:id="ch3-eq-71" number="yes">
+            \frac{d(r_1, \ldots r_{2n})}{d(a, \ldots h)} = \text{func.}\ (a, \ldots h).
+        </md>
+    </p>
+    <p>
+        Let us first consider the case in which the forces are determined by the coördinates
+        alone. Whether the forces are <sq>conservative</sq> or not is immaterial. Since the
+        differential equations of motion do not contain the time (<m>t</m>) in the finite form, if
+        we eliminate <m>dt</m> from these equations, we obtain <m>2\,n - 1</m> equations in
+        <m>r_1, \ldots r_{2n}</m> and their differentials, the integration of which will introduce
+        <m>2\,n - 1</m> arbitrary constants which we shall call <m>b \ldots h</m>. If we can
+        effect these integrations, the
+        <!-- page 27 (PDF 51) -->
+        remaining constant (<m>a</m>) will then be introduced in the final integration, (viz.,
+        that of an equation containing <m>dt</m>,) and will be added to or subtracted from
+        <m>t</m> in the integral equation. Let us have it subtracted from <m>t</m>. It is evident
+        then that
+        <!-- Original: (72) -->
+        <md xml:id="ch3-eq-72" number="yes">
+            \frac{dr_1}{da} = -\dot{r}_1, \quad \frac{dr_2}{da} = -\dot{r}_2, \quad \text{etc.}
+        </md>
+    </p>
+    <p>
+        Moreover, since <m>b, \ldots h</m> and <m>t - a</m> are independent functions of
+        <m>r_1, \ldots r_{2n}</m>, the latter variables are functions of the former. The Jacobian in
+        <xref ref="ch3-eq-71"/> is therefore function of <m>b, \ldots h</m>, and <m>t - a</m>, and
+        since it does not vary with <m>t</m> it cannot vary with <m>a</m>. We have therefore in the
+        case considered, viz., where the forces are functions of the coördinates alone,
+        <!-- Original: (73) -->
+        <md xml:id="ch3-eq-73" number="yes">
+            \frac{d(r_1, \ldots r_{2n})}{d(a, \ldots h)} = \text{func.}\ (b, \ldots h).
+        </md>
+    </p>
+    <p>
+        Now let us suppose that of the first <m>2\,n - 1</m> integrations we have accomplished all
+        but one, determining <m>2\,n - 2</m> arbitrary constants (say <m>c, \ldots h</m>) as
+        functions of <m>r_1, \ldots r_{2n}</m>, leaving <m>b</m> as well as <m>a</m> to be
+        determined. Our <m>2\,n - 2</m> finite equations enable us to regard all the variables
+        <m>r_1, \ldots r_{2n}</m>, and all functions of these variables as functions of two of them,
+        (say <m>r_1</m> and <m>r_2</m>,) with the arbitrary constants <m>c, \ldots h</m>. To
+        determine <m>b</m>, we have the following equations for constant values of
+        <m>c, \ldots h</m>.
+        <md>
+            <mrow>dr_1 = \frac{dr_1}{da}\, da + \frac{dr_1}{db}\, db,</mrow>
+            <mrow>dr_2 = \frac{dr_2}{da}\, da + \frac{dr_2}{db}\, db,</mrow>
+        </md>
+        <!-- The word "whence" is printed at the left margin of the line of (74). -->
+        whence
+        <!-- Original: (74) -->
+        <md xml:id="ch3-eq-74" number="yes">
+            \frac{d(r_1, r_2)}{d(a, b)}\, db = -\frac{dr_2}{da}\, dr_1 + \frac{dr_1}{da}\, dr_2.
+        </md>
+    </p>
+    <p>
+        Now, by the ordinary formula for the change of variables,
+        <md>
+            <mrow>\int \ldots \int \frac{d(r_1, r_2)}{d(a, b)}\, da\, db\, dr_3 \ldots dr_{2n} \amp = \int \ldots \int dr_1 \ldots dr_{2n}</mrow>
+            <mrow>\amp = \int \ldots \int \frac{d(r_1, \ldots r_{2n})}{d(a, \ldots h)}\, da \ldots dh</mrow>
+            <mrow>\amp = \int \ldots \int \frac{d(r_1, \ldots r_{2n})}{d(a, \ldots h)}\, \frac{d(c, \ldots h)}{d(r_3, \ldots r_{2n})}\, da\, db\, dr_3 \ldots dr_{2n},</mrow>
+        </md>
+        <!-- page 28 (PDF 52) -->
+        where the limits of the multiple integrals are formed by the same phases. Hence
+        <!-- Original: (75) -->
+        <md xml:id="ch3-eq-75" number="yes">
+            \frac{d(r_1, r_2)}{d(a, b)} = \frac{d(r_1, \ldots r_{2n})}{d(a, \ldots h)}\, \frac{d(c, \ldots h)}{d(r_3, \ldots r_{2n})},
+        </md>
+    </p>
+    <p>
+        With the aid of this equation, which is an identity, and <xref ref="ch3-eq-72"/>, we may
+        write equation <xref ref="ch3-eq-74"/> in the form
+        <!-- Original: (76) -->
+        <md xml:id="ch3-eq-76" number="yes">
+            \frac{d(r_1, \ldots r_{2n})}{d(a, \ldots h)}\, \frac{d(c, \ldots h)}{d(r_3, \ldots r_{2n})}\, db = \dot{r}_2\, dr_1 - \dot{r}_1\, dr_2.
+        </md>
+    </p>
+    <p>
+        The separation of the variables is now easy. The differential equations of motion give
+        <m>\dot{r}_1</m> and <m>\dot{r}_2</m> in terms of <m>r_1, \ldots r_{2n}</m>. The integral
+        equations already obtained give <m>c, \ldots h</m> and therefore the Jacobian
+        <m>d(c, \ldots h)/d(r_3, \ldots r_{2n})</m>, in terms of the same variables. But in virtue of
+        these same integral equations, we may regard functions of <m>r_1, \ldots r_{2n}</m> as
+        functions of <m>r_1</m> and <m>r_2</m> with the constants <m>c, \ldots h</m>. If therefore
+        we write the equation in the form
+        <!-- Original: (77) -->
+        <md xml:id="ch3-eq-77" number="yes">
+            \frac{d(r_1, \ldots r_{2n})}{d(a, \ldots h)}\, db = \frac{\dot{r}_2}{\dfrac{d(c, \ldots h)}{d(r_3, \ldots r_{2n})}}\, dr_1 - \frac{\dot{r}_1}{\dfrac{d(c, \ldots h)}{d(r_3, \ldots r_{2n})}}\, dr_2,
+        </md>
+        the coefficients of <m>dr_1</m> and <m>dr_2</m> may be regarded as known functions of
+        <m>r_1</m> and <m>r_2</m> with the constants <m>c, \ldots h</m>. The coefficient of
+        <m>db</m> is by <xref ref="ch3-eq-73"/> a function of <m>b, \ldots h</m>. It is not indeed a
+        known function of these quantities, but since <m>c, \ldots h</m> are regarded as constant in
+        the equation, we know that the first member must represent the differential of some
+        function of <m>b, \ldots h</m>, for which we may write <m>b'</m>. We have thus
+        <!-- Original: (78) -->
+        <!-- As printed: the second denominator has d(c_1, ... h), where (77) has d(c, ... h). -->
+        <md xml:id="ch3-eq-78" number="yes">
+            db' = \frac{\dot{r}_2}{\dfrac{d(c, \ldots h)}{d(r_3, \ldots r_{2n})}}\, dr_1 - \frac{\dot{r}_1}{\dfrac{d(c_1, \ldots h)}{d(r_3, \ldots r_{2n})}}\, dr_2,
+        </md>
+        which may be integrated by quadratures and gives <m>b'</m> as functions of
+        <m>r_1, r_2, \ldots c, \ldots h</m>, and thus as function of <m>r_1, \ldots r_{2n}</m>.
+    </p>
+    <p>
+        This integration gives us the last of the arbitrary constants which are functions of the
+        coördinates and momenta without the time. The final integration, which introduces the
+        <!-- page 29 (PDF 53) -->
+        remaining constant (<m>a</m>), is also a quadrature, since the equation to be integrated may
+        be expressed in the form
+        <md>
+            dt = F\,(r_1)\, dr_1.
+        </md>
+    </p>
+    <p>
+        Now, apart from any such considerations as have been adduced, if we limit ourselves to the
+        changes which take place in time, we have identically
+        <md>
+            \dot{r}_2\, dr_1 - \dot{r}_1\, dr_2 = 0,
+        </md>
+        and <m>\dot{r}_1</m> and <m>\dot{r}_2</m> are given in terms of <m>r_1, \ldots r_{2n}</m> by
+        the differential equations of motion. When we have obtained <m>2\,n - 2</m> integral
+        equations, we may regard <m>\dot{r}_2</m> and <m>\dot{r}_1</m> as known functions of
+        <m>r_1</m> and <m>r_2</m>. The only remaining difficulty is in integrating this equation. If
+        the case is so simple as to present no difficulty, or if we have the skill or the good
+        fortune to perceive that the multiplier
+        <!-- Original: (79) -->
+        <md xml:id="ch3-eq-79" number="yes">
+            \frac{1}{\dfrac{d(c, \ldots h)}{d(r_3, \ldots r_{2n})}},
+        </md>
+        or any other, will make the first member of the equation an exact differential, we have no
+        need of the rather lengthy considerations which have been adduced. The utility of the
+        principle of conservation of extension-in-phase is that it supplies a
+        <sq>multiplier</sq> which renders the equation integrable, and which it might be difficult
+        or impossible to find otherwise.
+    </p>
+    <p>
+        It will be observed that the function represented by <m>b'</m> is a particular case of that
+        represented by <m>b</m>. The system of arbitrary constants <m>a, b', c \ldots h</m> has
+        certain properties notable for simplicity. If we write <m>b'</m> for <m>b</m> in
+        <xref ref="ch3-eq-77"/>, and compare the result with <xref ref="ch3-eq-78"/>, we get
+        <!-- Original: (80) -->
+        <md xml:id="ch3-eq-80" number="yes">
+            \frac{d(r_1 \ldots r_{2n})}{d(a, b', c, \ldots h)} = 1.
+        </md>
+        Therefore the multiple integral
+        <!-- Original: (81) -->
+        <md xml:id="ch3-eq-81" number="yes">
+            \int \ldots \int da\, db'\, dc \ldots dh
+        </md>
+        <!-- page 30 (PDF 54) -->
+        taken within limits formed by phases regarded as contemporaneous represents the
+        extension-in-phase within those limits.
+    </p>
+    <p>
+        The case is somewhat different when the forces are not determined by the coördinates
+        alone, but are functions of the coördinates with the time. All the arbitrary constants of
+        the integral equations must then be regarded in the general case as functions of
+        <m>r_1, \ldots r_{2n}</m>, and <m>t</m>. We cannot use the principle of conservation of
+        extension-in-phase until we have made <m>2\,n - 1</m> integrations. Let us suppose that the
+        constants <m>b, \ldots h</m> have been determined by integration in terms of
+        <m>r_1, \ldots r_{2n}</m>, and <m>t</m>, leaving a single constant (<m>a</m>) to be thus
+        determined. Our <m>2\,n - 1</m> finite equations enable us to regard all the variables
+        <m>r_1, \ldots r_{2n}</m> as functions of a single one, say <m>r_1</m>.
+    </p>
+    <p>
+        For constant values of <m>b, \ldots h</m>, we have
+        <!-- Original: (82) -->
+        <md xml:id="ch3-eq-82" number="yes">
+            dr_1 = \frac{dr_1}{da}\, da + \dot{r}_1\, dt.
+        </md>
+        Now
+        <md>
+            <mrow>\int \ldots \int \frac{dr_1}{da}\, da\, dr_2 \ldots dr_{2n} \amp = \int \ldots \int dr_1 \ldots dr_{2n}</mrow>
+            <mrow>\amp = \int \ldots \int \frac{d(r_1, \ldots r_{2n})}{d(a, \ldots h)}\, da \ldots dh</mrow>
+            <mrow>\amp = \int \ldots \int \frac{d(r_1, \ldots r_{2n})}{d(a, \ldots h)}\, \frac{d(b, \ldots h)}{d(r_2, \ldots r_{2n})}\, da\, dr_2 \ldots dr_{2n},</mrow>
+        </md>
+        where the limits of the integrals are formed by the same phases. We have therefore
+        <!-- Original: (83) -->
+        <md xml:id="ch3-eq-83" number="yes">
+            \frac{dr_1}{da} = \frac{d(r_1, \ldots r_{2n})}{d(a, \ldots h)}\, \frac{d(b, \ldots h)}{d(r_2, \ldots r_{2n})},
+        </md>
+        by which equation <xref ref="ch3-eq-82"/> may be reduced to the form
+        <!-- Original: (84) -->
+        <md xml:id="ch3-eq-84" number="yes">
+            \frac{d(r_1, \ldots r_{2n})}{d(a, \ldots h)}\, da = \frac{1}{\dfrac{d(b, \ldots h)}{d(r_2, \ldots r_{2n})}}\, dr_1 - \frac{\dot{r}_1}{\dfrac{d(b, \ldots h)}{d(r_2, \ldots r_{2n})}}\, dt.
+        </md>
+    </p>
+    <p>
+        Now we know by <xref ref="ch3-eq-71"/> that the coefficient of <m>da</m> is a function of
+        <m>a, \ldots h</m>. Therefore, as <m>b, \ldots h</m> are regarded as constant in the
+        equation, the first number<!-- As printed: "number" (for "member", as on PDF 52 and 53). -->
+        represents the differential
+        <!-- page 31 (PDF 55) -->
+        of a function of <m>a, \ldots h</m>, which we may denote by <m>a'</m>. We have then
+        <!-- Original: (85) -->
+        <!-- As printed: the numerator of the second term is \dot{r}_1 with a prime. -->
+        <md xml:id="ch3-eq-85" number="yes">
+            da' = \frac{1}{\dfrac{d(b, \ldots h)}{d(r_2, \ldots r_{2n})}}\, dr_1 - \frac{\dot{r}_1'}{\dfrac{d(b, \ldots h)}{d(r_2, \ldots r_{2n})}}\, dt,
+        </md>
+        which may be integrated by quadratures. In this case we may say that the principle of
+        conservation of extension-in-phase has supplied the <sq>multiplier</sq>
+        <!-- Original: (86) -->
+        <md xml:id="ch3-eq-86" number="yes">
+            \frac{1}{\dfrac{d(b, \ldots h)}{d(r_2, \ldots r_{2n})}}
+        </md>
+        for the integration of the equation
+        <!-- Original: (87) -->
+        <md xml:id="ch3-eq-87" number="yes">
+            dr_1 - \dot{r}_1\, dt = 0.
+        </md>
+    </p>
+    <p>
+        The system of arbitrary constants <m>a', b, \ldots h</m> has evidently the same properties
+        which were noticed in regard to the system <m>a, b', \ldots h</m>.
     </p>
 </chapter>

@@ -2,7 +2,901 @@
 <!-- Original: XV. Systems composed of molecules -->
 <chapter xml:id="ch15" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Systems composed of molecules</title>
+
+    <!-- page 187 (PDF 211) -->
     <p>
-        Not yet transcribed (printed pages 187-207).
+        The nature of material bodies is such that especial interest
+        attaches to the dynamics of systems composed of a great
+        number of entirely similar particles, or, it may be, of a great
+        number of particles of several kinds, all of each kind being
+        entirely similar to each other. We shall therefore proceed to
+        consider systems composed of such particles, whether in great
+        numbers or otherwise, and especially to consider the statistical
+        equilibrium of ensembles of such systems. One of the variations
+        to be considered in regard to such systems is a variation
+        in the numbers of the particles of the various kinds which it
+        contains, and the question of statistical equilibrium between
+        two ensembles of such systems relates in part to the tendencies
+        of the various kinds of particles to pass from the one to the
+        other.
+    </p>
+    <p>
+        First of all, we must define precisely what is meant by
+        statistical equilibrium of such an ensemble of systems. The
+        essence of statistical equilibrium is the permanence of the
+        number of systems which fall within any given limits with
+        respect to phase. We have therefore to define how the term
+        <q>phase</q> is to be understood in such cases. If two phases differ
+        only in that certain entirely similar particles have changed
+        places with one another, are they to be regarded as identical
+        or different phases? If the particles are regarded as indistinguishable,
+        it seems in accordance with the spirit of the
+        statistical method to regard the phases as identical. In fact,
+        it might be urged that in such an ensemble of systems as we
+        are considering no identity is possible between the particles
+        of different systems except that of qualities, and if <m>\nu</m> particles
+        of one system are described as entirely similar to one another
+        and to <m>\nu</m> of another system, nothing remains on which to base
+        <!-- page 188 (PDF 212) -->
+        the indentification of any particular particle of the first system
+        with any particular particle of the second. And this would
+        be true, if the ensemble of systems had a simultaneous
+        objective existence. But it hardly applies to the creations
+        of the imagination. In the cases which we have been considering,
+        and in those which we shall consider, it is not only
+        possible to conceive of the motion of an ensemble of similar
+        systems simply as possible cases of the motion of a single
+        system, but it is actually in large measure for the sake of
+        representing more clearly the possible cases of the motion of
+        a single system that we use the conception of an ensemble
+        of systems. The perfect similarity of several particles of a
+        system will not in the least interfere with the identification
+        of a particular particle in one case with a particular particle
+        in another. The question is one to be decided in accordance
+        with the requirements of practical convenience in the discussion
+        of the problems with which we are engaged.
+    </p>
+    <p>
+        Our present purpose will often require us to use the terms
+        <em>phase</em>, <em>density-in-phase</em>, <em>statistical equilibrium</em>, and other connected
+        terms on the supposition that phases are <em>not</em> altered
+        by the exchange of places between similar particles. Some
+        of the most important questions with which we are concerned
+        have reference to phases thus defined. We shall call them
+        phases determined by generic definitions, or briefly, generic
+        phases. But we shall also be obliged to discuss phases defined
+        by the narrower definition (so that exchange of position
+        between similar particles is regarded as changing the phase),
+        which will be called phases determined by specific definitions,
+        or briefly, specific phases. For the analytical description of
+        a specific phase is more simple than that of a generic phase.
+        And it is a more simple matter to make a multiple integral
+        extend over all possible specific phases than to make one extend
+        without repetition over all possible generic phases.
+    </p>
+    <p>
+        It is evident that if <m>\nu_1, \nu_2 \ldots \nu_h</m>, are the numbers of the different
+        kinds of molecules in any system, the number of specific
+        phases embraced in one generic phase is represented by the
+        continued product <m>\underline{|\nu_1}\, \underline{|\nu_2} \ldots \underline{|\nu_h}</m>, and the coefficient of probability
+        <!-- page 189 (PDF 213) -->
+        of a generic phase is the sum of the probability-coefficients
+        of the specific phases which it represents. When these are
+        equal among themselves, the probability-coefficient of the generic
+        phase is equal to that of the specific phase multiplied by
+        <m>\underline{|\nu_1}\, \underline{|\nu_2} \ldots \underline{|\nu_h}</m>. It is also evident that statistical equilibrium
+        may subsist with respect to generic phases without statistical
+        equilibrium with respect to specific phases, but not <em>vice versa</em>.
+    </p>
+    <p>
+        Similar questions arise where one particle is capable of
+        several equivalent positions. Does the change from one of
+        these positions to another change the phase? It would be
+        most natural and logical to make it affect the specific phase,
+        but not the generic. The number of specific phases contained
+        in a generic phase would then be <m>\underline{|\nu_1}\, \kappa_1^{\nu_1} \ldots \underline{|\nu_h}\, \kappa_h^{\nu_h}</m>, where
+        <m>\kappa_1, \ldots \kappa_h</m> denote the numbers of equivalent positions belonging
+        to the several kinds of particles. The case in which a <m>\kappa</m> is
+        infinite would then require especial attention. It does not
+        appear that the resulting complications in the formulae would
+        be compensated by any real advantage. The reason of this is
+        that in problems of real interest equivalent positions of a
+        particle will always be equally probable. In this respect,
+        equivalent positions of the same particle are entirely unlike
+        the <m>\underline{|\nu}</m> different ways in which <m>\nu</m> particles may be distributed
+        in <m>\nu</m> different positions. Let it therefore be understood that
+        in spite of the physical equivalence of different positions of
+        the same particle they are to be considered as constituting a
+        difference of generic phase as well as of specific. The number
+        of specific phases contained in a generic phase is therefore
+        always given by the product <m>\underline{|\nu_1}\, \underline{|\nu_2} \ldots \underline{|\nu_h}</m>.
+    </p>
+    <p>
+        Instead of considering, as in the preceding chapters, ensembles
+        of systems differing only in phase, we shall now
+        suppose that the systems constituting an ensemble are composed
+        of particles of various kinds, and that they differ not
+        only in phase but also in the numbers of these particles which
+        they contain. The external coördinates of all the systems in
+        the ensemble are supposed, as heretofore, to have the same
+        value, and when they vary, to vary together. For distinction,
+        we may call such an ensemble a <em>grand ensemble</em>, and one in
+        <!-- page 190 (PDF 214) -->
+        which the systems differ only in phase a <em>petit ensemble</em>. A
+        grand ensemble is therefore composed of a multitude of petit
+        ensembles. The ensembles which we have hitherto discussed
+        are petit ensembles.
+    </p>
+    <p>
+        Let <m>\nu_1, \ldots \nu_h</m>, etc., denote the numbers of the different
+        kinds of particles in a system, <m>\epsilon</m> its energy, and <m>q_1, \ldots q_n</m>,
+        <m>p_1, \ldots p_n</m> its coördinates and momenta. If the particles are of
+        the nature of material points, the number of coördinates (<m>n</m>)
+        of the system will be equal to <m>3\nu_1 \ldots + 3\nu_h</m>. But if the particles
+        are less simple in their nature, if they are to be treated
+        as rigid solids, the orientation of which must be regarded, or
+        if they consist each of several atoms, so as to have more than
+        three degrees of freedom, the number of coördinates of the
+        system will be equal to the sum of <m>\nu_1</m>, <m>\nu_2</m>, etc., multiplied
+        each by the number of degrees of freedom of the kind of
+        particle to which it relates.
+    </p>
+    <p>
+        Let us consider an ensemble in which the number of
+        systems having <m>\nu_1, \ldots \nu_h</m> particles of the several kinds, and
+        having values of their coördinates and momenta lying between
+        the limits <m>q_1</m> and <m>q_1 + dq_1</m>, <m>p_1</m> and <m>p_1 + dp_1</m>, etc., is represented
+        by the expression
+        <!-- Original: (498) -->
+        <md xml:id="ch15-eq-498" number="yes">
+            \frac{N e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\epsilon}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}\, dp_1 \ldots dq_n,
+        </md>
+        where <m>N</m>, <m>\Omega</m>, <m>\Theta</m>, <m>\mu_1, \ldots \mu_h</m> are constants, <m>N</m> denoting the total
+        number of systems in the ensemble. The expression
+        <!-- Original: (499) -->
+        <md xml:id="ch15-eq-499" number="yes">
+            \frac{N e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\epsilon}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}
+        </md>
+        evidently represents the density-in-phase of the ensemble
+        within the limits described, that is, for a phase specifically
+        defined. The expression
+        <!-- Original: (500) -->
+        <md xml:id="ch15-eq-500" number="yes">
+            \frac{e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\epsilon}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}
+        </md>
+        <!-- page 191 (PDF 215) -->
+        is therefore the probability-coefficient for a phase specifically
+        defined. This has evidently the same value for all the
+        <m>\underline{|\nu_1} \ldots \underline{|\nu_h}</m> phases obtained by interchanging the phases of
+        particles of the same kind. The probability-coefficient for a
+        generic phase will be <m>\underline{|\nu_1} \ldots \underline{|\nu_h}</m> times as great, viz.,
+        <!-- Original: (501) -->
+        <md xml:id="ch15-eq-501" number="yes">
+            e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\epsilon}{\Theta}}.
+        </md>
+    </p>
+    <p>
+        We shall say that such an ensemble as has been described
+        is <em>canonically distributed</em>, and shall call the constant <m>\Theta</m> its
+        modulus. It is evidently what we have called a grand ensemble.
+        The petit ensembles of which it is composed are
+        canonically distributed, according to the definitions of <xref ref="ch4" text="custom">Chapter
+        IV</xref>, since the expression
+        <!-- Original: (502) -->
+        <md xml:id="ch15-eq-502" number="yes">
+            \frac{e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}
+        </md>
+        is constant for each petit ensemble. The grand ensemble,
+        therefore, is in statistical equilibrium with respect to specific
+        phases.
+    </p>
+    <p>
+        If an ensemble, whether grand or petit, is identical so far
+        as generic phases are concerned with one canonically distributed,
+        we shall say that its distribution is canonical with
+        respect to generic phases. Such an ensemble is evidently in
+        statistical equilibrium with respect to generic phases, although
+        it may not be so with respect to specific phases.
+    </p>
+    <p>
+        If we write <m>\mathrm{H}</m> for the index of probability of a generic phase
+        in a grand ensemble, we have for the case of canonical
+        distribution
+        <!-- Original: (503) -->
+        <md xml:id="ch15-eq-503" number="yes">
+            \mathrm{H} = \frac{\Omega + \mu_1\nu_1 \ldots + \mu_h\nu_h - \epsilon}{\Theta}.
+        </md>
+        It will be observed that the <m>\mathrm{H}</m> is a linear function of <m>\epsilon</m> and
+        <m>\nu_1, \ldots \nu_h</m>; also that whenever the index of probability of
+        generic phases in a grand ensemble is a linear function of
+        <m>\epsilon</m>, <m>\nu_1, \ldots \nu_h</m>, the ensemble is canonically distributed with
+        respect to generic phases.
+    </p>
+    <!-- page 192 (PDF 216) -->
+    <p>
+        The constant <m>\Omega</m> we may regard as determined by the
+        equation
+        <!-- Original: (504) -->
+        <md xml:id="ch15-eq-504" number="yes">
+            N = \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \int\limits_{\text{phases}}^{\text{all}}\cdots\int \frac{N e^{\frac{\Omega+\mu_1\nu_1\ldots\mu_h\nu_h-\epsilon}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}\, dp_1 \ldots dq_n,
+        </md>
+        or
+        <!-- Original: (505) -->
+        <md xml:id="ch15-eq-505" number="yes">
+            e^{-\frac{\Omega}{\Theta}} = \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \frac{e^{\frac{\mu_1\nu_1\ldots\mu_h\nu_h}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}} \int\limits_{\text{phases}}^{\text{all}}\cdots\int e^{-\frac{\epsilon}{\Theta}}\, dp_1 \ldots dq_n,
+        </md>
+        where the multiple sum indicated by <m>\Sigma_{\nu_1} \ldots \Sigma_{\nu_h}</m> includes all
+        terms obtained by giving to each of the symbols <m>\nu_1 \ldots \nu_h</m> all
+        integral values from zero upward, and the multiple integral
+        (which is to be evaluated separately for each term of the
+        multiple sum) is to be extended over all the (specific) phases
+        of the system having the specified numbers of particles of the
+        various kinds. The multiple integral in the last equation is
+        what we have represented by <m>e^{-\frac{\psi}{\Theta}}</m>. See equation (92).<!-- XREF: ch4, (92) --> We
+        may therefore write
+        <!-- Original: (506) -->
+        <md xml:id="ch15-eq-506" number="yes">
+            e^{-\frac{\Omega}{\Theta}} = \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \frac{e^{\frac{\mu_1\nu_1\ldots\mu_h\nu_h-\psi}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}.
+        </md>
+    </p>
+    <p>
+        It should be observed that the summation includes a term
+        in which all the symbols <m>\nu_1 \ldots \nu_h</m> have the value zero. We
+        must therefore recognize in a certain sense a system consisting
+        of no particles, which, although a barren subject of study in
+        itself, cannot well be excluded as a particular case of a system
+        of a variable number of particles. In this case <m>\epsilon</m> is constant,
+        and there are no integrations to be performed. We have
+        therefore<!-- Original: footnote * --><fn xml:id="ch15-fn-strained">This conclusion may appear a little strained. The original definition
+        of <m>\psi</m> may not be regarded as fairly applying to systems of no degrees of
+        freedom. We may therefore prefer to regard these equations as defining
+        <m>\psi</m> in this case.</fn>
+        <md>
+            e^{-\frac{\psi}{\Theta}} = e^{-\frac{\epsilon}{\Theta}}, \quad \textit{i.e.,} \quad \psi = \epsilon.
+        </md>
+        <!-- page 193 (PDF 217) -->
+        The value of <m>\epsilon_p</m> is of course zero in this case. But the
+        value of <m>\epsilon_q</m> contains an arbitrary constant, which is generally
+        determined by considerations of convenience, so that <m>\epsilon_q</m> and <m>\epsilon</m>
+        do not necessarily vanish with <m>\nu_1, \ldots \nu_h</m>.
+    </p>
+    <p>
+        Unless <m>-\Omega</m> has a finite value, our formulae become illusory.
+        We have already, in considering petit ensembles canonically
+        distributed, found it necessary to exclude cases in which <m>-\psi</m>
+        has not a finite value.<!-- Original: footnote * --><fn xml:id="ch15-fn-chapter-four">See <xref ref="ch4" text="custom">Chapter IV</xref>, page 35.<!-- XREF: ch4, page 35 (PDF 59), the paragraph supposing the multiple integral in equation (92) to have a finite value --></fn> The same exclusion would here
+        make <m>-\psi</m> finite for any finite values of <m>\nu_1 \ldots \nu_h</m>. This does
+        not necessarily make a multiple series of the form <xref ref="ch15-eq-506"/> finite.
+        We may observe, however, that if for all values of <m>\nu_1 \ldots \nu_h</m>
+        <!-- Original: (507) -->
+        <md xml:id="ch15-eq-507" number="yes">
+            -\psi \leqq c_0 + c_1\nu_1, \ldots + c_h\nu_h,
+        </md>
+        where <m>c_0</m>, <m>c_1, \ldots c_h</m> are constants or functions of <m>\Theta</m>,
+        <md>
+            <mrow number="no">e^{-\frac{\Omega}{\Theta}} \amp\leqq \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \frac{e^{\frac{c_0+(\mu_1+c_1)\nu_1\ldots+(\mu_h+c_h)\nu_h}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}</mrow>
+            <mrow number="no">\textit{i.\ e.,} \qquad e^{-\frac{\Omega}{\Theta}} \amp\leqq e^{\frac{c_0}{\Theta}}\, \Sigma_{\nu_1} \frac{e^{\frac{\mu_1+c_1}{\Theta}\nu_1}}{\underline{|\nu_1}} \ldots \Sigma_{\nu_h} \frac{e^{\frac{\mu_h+c_h}{\Theta}\nu_h}}{\underline{|\nu_h}}</mrow>
+            <!-- The page prints the last exponent of this line as (mu_h + nu_h)/Theta, where the other lines have (mu_h + c_h)/Theta; kept as printed. -->
+            <mrow number="no">\textit{i.\ e.,} \qquad e^{-\frac{\Omega}{\Theta}} \amp\leqq e^{\frac{c_0}{\Theta}}\, e^{e^{\frac{\mu_1+c_1}{\Theta}}} \ldots e^{e^{\frac{\mu_h+\nu_h}{\Theta}}}</mrow>
+            <!-- Original: (508) -->
+            <mrow xml:id="ch15-eq-508" number="yes">\textit{i.\ e.,} \qquad -\frac{\Omega}{\Theta} \amp\leqq \frac{c_0}{\Theta} + e^{\frac{\mu_1+c_1}{\Theta}} \ldots + e^{\frac{\mu_h+c_h}{\Theta}}.</mrow>
+        </md>
+        The value of <m>-\Omega</m> will therefore be finite, when the condition
+        <xref ref="ch15-eq-507"/> is satisfied. If therefore we assume that <m>-\Omega</m> is finite,
+        we do not appear to exclude any cases which are analogous to
+        those of nature.<!-- Original: footnote † --><fn xml:id="ch15-fn-infinite-work">If the external coördinates determine a certain volume within which the
+        system is confined, the contrary of <xref ref="ch15-eq-507"/> would imply that we could obtain
+        an infinite amount of work by crowding an infinite quantity of matter into a
+        finite volume.</fn>
+    </p>
+    <p>
+        The interest of the ensemble which has been described lies
+        in the fact that it may be in statistical equilbrium, both in
+        <!-- page 194 (PDF 218) -->
+        respect to exchange of energy and exchange of particles, with
+        other grand ensembles canonically distributed and having the
+        same values of <m>\Theta</m> and of the coefficients <m>\mu_1</m>, <m>\mu_2</m>, etc., when the
+        circumstances are such that exchange of energy and of
+        particles are possible, and when equilibrium would not subsist,
+        were it not for equal values of these constants in the two
+        ensembles.
+    </p>
+    <p>
+        With respect to the exchange of energy, the case is exactly
+        the same as that of the petit ensembles considered in <xref ref="ch4" text="custom">Chapter
+        IV</xref>, and needs no especial discussion. The question of exchange
+        of particles is to a certain extent analogous, and may
+        be treated in a somewhat similar manner. Let us suppose
+        that we have two grand ensembles canonically distributed
+        with respect to specific phases, with the same value of the
+        modulus and of the coefficients <m>\mu_1 \ldots \mu_h</m>, and let us consider
+        the ensemble of all the systems obtained by combining each
+        system of the first ensemble with each of the second.
+    </p>
+    <p>
+        The probability-coefficient of a generic phase in the first
+        ensemble may be expressed by
+        <!-- Original: (509) -->
+        <md xml:id="ch15-eq-509" number="yes">
+            e^{\frac{\Omega'+\mu_1\nu_1'\ldots+\mu_h\nu_h'-\epsilon'}{\Theta}}
+        </md>
+        The probability-coefficient of a specific phase will then be
+        expressed by
+        <!-- Original: (510) -->
+        <md xml:id="ch15-eq-510" number="yes">
+            \frac{e^{\frac{\Omega'+\mu_1\nu_1'\ldots+\mu_h\nu_h'-\epsilon'}{\Theta}}}{\underline{|\nu_1'} \ldots \underline{|\nu_h'}},
+        </md>
+        since each generic phase comprises <m>\underline{|\nu_1} \ldots \underline{|\nu_h}</m> specific phases.
+        In the second ensemble the probability-coefficients of the
+        generic and specific phases will be
+        <!-- Original: (511) -->
+        <md xml:id="ch15-eq-511" number="yes">
+            e^{\frac{\Omega''+\mu_1\nu_1''\ldots+\mu_h\nu_h''-\epsilon''}{\Theta}},
+        </md>
+        and
+        <!-- Original: (512) -->
+        <md xml:id="ch15-eq-512" number="yes">
+            \frac{e^{\frac{\Omega''+\mu_1\nu_1''\ldots+\mu_h\nu_h''-\epsilon''}{\Theta}}}{\underline{|\nu_1''} \ldots \underline{|\nu_h''}}.
+        </md>
+    </p>
+    <!-- page 195 (PDF 219) -->
+    <p>
+        The probability-coefficient of a generic phase in the third
+        ensemble, which consists of systems obtained by regarding
+        each system of the first ensemble combined with each of the
+        second as forming a system, will be the product of the probability-coefficients
+        of the generic phases of the systems combined,
+        and will therefore be represented by the formula
+        <!-- Original: (513) -->
+        <md xml:id="ch15-eq-513" number="yes">
+            e^{\frac{\Omega'''+\mu_1\nu_1'''\ldots+\mu_h\nu_h'''-\epsilon'''}{\Theta}}
+        </md>
+        where <m>\Omega''' = \Omega' + \Omega''</m>, <m>\epsilon''' = \epsilon' + \epsilon''</m>, <m>\nu_1''' = \nu_1' + \nu_1''</m>, etc. It
+        will be observed that <m>\nu_1'''</m>, etc., represent the numbers of
+        particles of the various kinds in the third ensemble, and <m>\epsilon'''</m>
+        its energy; also that <m>\Omega'''</m> is a constant. The third ensemble
+        is therefore canonically distributed with respect to generic
+        phases.
+    </p>
+    <p>
+        If all the systems in the same generic phase in the third
+        ensemble were equably distributed among the <m>\underline{|\nu_1'''} \ldots \underline{|\nu_h'''}</m> specific
+        phases which are comprised in the generic phase, the probability-coefficient
+        of a specific phase would be
+        <!-- Original: (514) -->
+        <md xml:id="ch15-eq-514" number="yes">
+            \frac{e^{\frac{\Omega'''+\mu_1\nu_1'''\ldots+\mu_h\nu_h'''-\epsilon'''}{\Theta}}}{\underline{|\nu_1'''} \ldots \underline{|\nu_h'''}}.
+        </md>
+        In fact, however, the probability-coefficient of any specific
+        phase which occurs in the third ensemble is
+        <!-- Original: (515) -->
+        <md xml:id="ch15-eq-515" number="yes">
+            \frac{e^{\frac{\Omega'''+\mu_1\nu_1'''\ldots+\mu_h\nu_h'''-\epsilon'''}{\Theta}}}{\underline{|\nu_1'} \ldots \underline{|\nu_h'}\, \underline{|\nu_1''} \ldots \underline{|\nu_h''}},
+        </md>
+        which we get by multiplying the probability-coefficients of
+        specific phases in the first and second ensembles. The difference
+        between the formulae <xref ref="ch15-eq-514"/> and <xref ref="ch15-eq-515"/> is due to the fact
+        that the generic phases to which <xref ref="ch15-eq-513"/> relates include not
+        only the specific phases occurring in the third ensemble and
+        having the probability-coefficient <xref ref="ch15-eq-515"/>, but also all the
+        specific phases obtained from these by interchange of similar
+        particles between two combined systems. Of these the probability-coefficient
+        <!-- page 196 (PDF 220) -->
+        is evidently zero, as they do not occur in the
+        ensemble.
+    </p>
+    <p>
+        Now this third ensemble is in statistical equilibrium, with
+        respect both to specific and generic phases, since the ensembles
+        from which it is formed are so. This statistical equilibrium
+        is not dependent on the equality of the modulus and the co-efficients
+        <m>\mu_1, \ldots \mu_h</m> in the first and second ensembles. It depends
+        only on the fact that the two original ensembles were separately
+        in statistical equilibrium, and that there is no interaction
+        between them, the combining of the two ensembles to form a
+        third being purely nominal, and involving no physical connection.
+        This independence of the systems, determined physically
+        by forces which prevent particles from passing from one system
+        to the other, or coming within range of each other's action,
+        is represented mathematically by infinite values of the energy
+        for particles in a space dividing the systems. Such a space
+        may be called a diaphragm.
+    </p>
+    <p>
+        If we now suppose that, when we combine the systems of
+        the two original ensembles, the forces are so modified that the
+        energy is no<!-- The page shows "nc": a broken o. --> longer infinite for particles in all the space forming
+        the diaphragm, but is diminished in a part of this space,
+        so that it is possible for particles to pass from one system
+        to the other, this will involve a change in the function <m>\epsilon'''</m>
+        which represents the energy of the combined systems, and the
+        equation <m>\epsilon''' = \epsilon' + \epsilon''</m> will no longer hold. Now if the coefficient<!-- Broken at the line end, "co-" / "efficient"; the entry prints "coefficient" elsewhere ("coefficient of probability", PDF 212), so the hyphen is dropped. -->
+        of probability in the third ensemble were represented
+        by <xref ref="ch15-eq-513"/> with this new function <m>\epsilon'''</m>, we should have statistical
+        equilibrium, with respect to generic phases, although not to
+        specific. But this need involve only a trifling change in the
+        distribution of the third ensemble,<!-- Original: footnote * --><fn xml:id="ch15-fn-infinite-energy">It will be observed that, so far as the distribution is concerned, very
+        large and infinite values of <m>\epsilon</m> (for certain phases) amount to nearly the same
+        thing,<mdash/>one representing the total and the other the nearly total exclusion
+        of the phases in question. An infinite change, therefore, in the value of <m>\epsilon</m>
+        (for certain phases) may represent a vanishing change in the distribution.</fn> a change represented by
+        the addition of comparatively few systems in which the transference
+        of particles is taking place to the immense number
+        <!-- page 197 (PDF 221) -->
+        obtained by combining the two original ensembles. The
+        difference between the ensemble which would be in statistical
+        equilibrium, and that obtained by combining the two original
+        ensembles may be diminished without limit, while it is still
+        possible for particles to pass from one system to another. In
+        this sense we may say that the ensemble formed by combining
+        the two given ensembles may still be regarded as in a state of
+        (approximate) statistical equilibrium with respect to generic
+        phases, when it has been made possible for particles to pass
+        between the systems combined, and when statistical equilibrium
+        for specific phases has therefore entirely ceased to exist, and
+        when the equilibrium for generic phases would also have
+        entirely ceased to exist, if the given ensembles had not been
+        canonically distributed, with respect to generic<!-- The page shows "gencric": a broken e. --> phases, with
+        the same values of <m>\Theta</m> and <m>\mu_1, \ldots \mu_h</m>.
+    </p>
+    <p>
+        It is evident also that considerations of this kind will apply
+        separately to the several kinds of particles. We may diminish
+        the energy in the space forming the diaphragm for one kind of
+        particle and not for another. This is the mathematical expression
+        for a <q>semipermeable</q> diaphragm. The condition
+        necessary for statistical equilibrium where the diaphragm is
+        permeable only to particles to which the suffix <m>(\ )_1</m> relates
+        will be fulfilled when <m>\mu_1</m> and <m>\Theta</m> have the same values in the
+        two ensembles, although the other coefficients <m>\mu_2</m>, etc., may be
+        different.
+    </p>
+    <p>
+        This important property of grand ensembles with canonical
+        distribution will supply the motive for a more particular examination
+        of the nature of such ensembles, and especially of
+        the comparative numbers of systems in the several petit ensembles
+        which make up a grand ensemble, and of the average
+        values in the grand ensemble of some of the most important
+        quantities, and of the average squares of the deviations from
+        these average values.
+    </p>
+    <p>
+        The probability that a system taken at random from a
+        grand ensemble canonically distributed will have exactly
+        <m>\nu_1, \ldots \nu_h</m> particles of the various kinds is expressed by the
+        multiple integral
+        <!-- page 198 (PDF 222) -->
+        <!-- Original: (516) -->
+        <md xml:id="ch15-eq-516" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}}\cdots\int \frac{e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\epsilon}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}\, dp_1 \ldots dq_n,
+        </md>
+        or
+        <!-- Original: (517) -->
+        <md xml:id="ch15-eq-517" number="yes">
+            \frac{e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\psi}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}.
+        </md>
+        This may be called the probability of the petit ensemble
+        (<m>\nu_1, \ldots \nu_h</m>). The sum of all such probabilities is evidently
+        unity. That is,
+        <!-- Original: (518) -->
+        <md xml:id="ch15-eq-518" number="yes">
+            \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \frac{e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\psi}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}} = 1,
+        </md>
+        which agrees with <xref ref="ch15-eq-506"/>.
+    </p>
+    <p>
+        The average value in the grand ensemble of any quantity
+        <m>u</m>, is given by the formula
+        <!-- Original: (519) -->
+        <md xml:id="ch15-eq-519" number="yes">
+            \overline{u} = \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \int\limits_{\text{phases}}^{\text{all}}\cdots\int \frac{u\, e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\epsilon}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}\, dp_1 \ldots dq_n.
+        </md>
+        If <m>u</m> is a function of <m>\nu_1, \ldots \nu_h</m> alone, <em>i. e.</em>, if it has the same
+        value in all systems of any same petit ensemble, the formula
+        reduces to
+        <!-- Original: (520) -->
+        <md xml:id="ch15-eq-520" number="yes">
+            \overline{u} = \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \frac{u\, e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\psi}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}.
+        </md>
+        Again, if we write <m>\overline{u}\big|_{\text{grand}}</m> and <m>\overline{u}\big|_{\text{petit}}</m> to distinguish averages in
+        the grand and petit ensembles, we shall have
+        <!-- Original: (521) -->
+        <md xml:id="ch15-eq-521" number="yes">
+            \overline{u}\big|_{\text{grand}} = \Sigma_{\nu_1} \ldots \Sigma_{\nu_h}\, \overline{u}\big|_{\text{petit}}\, \frac{e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\psi}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}.
+        </md>
+    </p>
+    <p>
+        In this chapter, in which we are treating of grand ensembles,
+        <m>\overline{u}</m> will always denote the average for a grand ensemble.
+        In the preceding chapters, <m>\overline{u}</m> has always denoted
+        the average for a petit ensemble.
+    </p>
+    <!-- page 199 (PDF 223) -->
+    <p>
+        Equation <xref ref="ch15-eq-505"/>, which we repeat in a slightly different
+        form, viz.,
+        <!-- Original: (522) -->
+        <md xml:id="ch15-eq-522" number="yes">
+            e^{-\frac{\Omega}{\Theta}} = \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \int\limits_{\text{phases}}^{\text{all}}\cdots\int \frac{e^{\frac{\mu_1\nu_1\ldots+\mu_h\nu_h-\epsilon}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}\, dp_1 \ldots dq_n,
+        </md>
+        shows that <m>\Omega</m> is a function of <m>\Theta</m> and <m>\mu_1, \ldots \mu_h</m>; also of the
+        external coördinates <m>a_1</m>, <m>a_2</m>, etc., which are involved implicitly
+        in <m>\epsilon</m>. If we differentiate the equation regarding all these
+        quantities as variable, we have
+        <md>
+            <mrow number="no">e^{-\frac{\Omega}{\Theta}}\left(-\frac{d\Omega}{\Theta} + \frac{\Omega}{\Theta^2}\, d\Theta\right) =</mrow>
+            <mrow number="no">\qquad -\frac{d\Theta}{\Theta^2}\, \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \int\limits_{\text{phases}}^{\text{all}}\cdots\int \frac{(\mu_1\nu_1 \ldots + \mu_h\nu_h - \epsilon)\, e^{\frac{\mu_1\nu_1\ldots+\mu_h\nu_h-\epsilon}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}\, dp_1 \ldots dq_n</mrow>
+            <mrow number="no">\qquad + \frac{d\mu_1}{\Theta}\, \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \int\limits_{\text{phases}}^{\text{all}}\cdots\int \frac{\nu_1\, e^{\frac{\mu_1\nu_1\ldots+\mu_h\nu_h-\epsilon}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}\, dp_1 \ldots dq_n</mrow>
+            <mrow number="no">\qquad + \text{etc.}</mrow>
+            <mrow number="no">\qquad - \frac{da_1}{\Theta}\, \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \int\limits_{\text{phases}}^{\text{all}}\cdots\int \frac{d\epsilon}{da_1}\, \frac{e^{\frac{\mu_1\nu_1\ldots+\mu_h\nu_h-\epsilon}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}\, dp_1 \ldots dq_n,</mrow>
+            <!-- Original: (523) -->
+            <mrow xml:id="ch15-eq-523" number="yes">\qquad - \text{etc.}</mrow>
+        </md>
+        If we multiply this equation by <m>e^{\frac{\Omega}{\Theta}}</m>, and set as usual <m>A_1</m>, <m>A_2</m>,
+        etc., for <m>-d\epsilon/da_1</m>, <m>-d\epsilon/da_2</m>, etc., we get in virtue of the law
+        expressed by equation <xref ref="ch15-eq-519"/>,
+        <md>
+            <mrow number="no">-\frac{d\Omega}{\Theta} + \frac{\Omega}{\Theta^2}\, d\Theta \amp= -\frac{d\Theta}{\Theta^2}\, (\mu_1\bar{\nu}_1 \ldots + \mu_h\bar{\nu}_h - \bar{\epsilon})</mrow>
+            <mrow number="no">\amp\qquad + \frac{d\mu_1}{\Theta}\, \bar{\nu}_1 + \frac{d\mu_2}{\Theta}\, \bar{\nu}_2 + \text{etc.}</mrow>
+            <!-- Original: (524) -->
+            <mrow xml:id="ch15-eq-524" number="yes">\amp\qquad + \frac{da_1}{\Theta}\, \bar{A}_1 + \frac{da_2}{\Theta}\, \bar{A}_2 + \text{etc.};</mrow>
+        </md>
+        <!-- page 200 (PDF 224) -->
+        that is,
+        <!-- Original: (525) -->
+        <md xml:id="ch15-eq-525" number="yes">
+            d\Omega = \frac{\Omega + \mu_1\bar{\nu}_1 \ldots \mu_h\bar{\nu}_h - \bar{\epsilon}}{\Theta}\, d\Theta - \Sigma\bar{\nu}_1\, d\mu_1 - \Sigma\bar{A}_1\, da_1.
+        </md>
+        Since equation <xref ref="ch15-eq-503"/> gives
+        <!-- Original: (526) -->
+        <md xml:id="ch15-eq-526" number="yes">
+            \frac{\Omega + \mu_1\bar{\nu}_1 \ldots + \mu_h\bar{\nu}_h - \bar{\epsilon}}{\Theta} = \bar{\mathrm{H}},
+        </md>
+        the preceding equation may be written
+        <!-- Original: (527) -->
+        <md xml:id="ch15-eq-527" number="yes">
+            d\Omega = \bar{\mathrm{H}}\, d\Theta - \Sigma\bar{\nu}_1\, d\mu_1 - \Sigma\bar{A}_1\, da_1.
+        </md>
+        Again, equation <xref ref="ch15-eq-526"/> gives
+        <!-- Original: (528) -->
+        <md xml:id="ch15-eq-528" number="yes">
+            d\Omega + \Sigma\mu_1\, d\bar{\nu}_1 + \Sigma\bar{\nu}_1\, d\mu_1 - d\bar{\epsilon} = \Theta\, d\bar{\mathrm{H}} + \bar{\mathrm{H}}\, d\Theta.
+        </md>
+        Eliminating <m>d\Omega</m> from these equations, we get
+        <!-- Original: (529) -->
+        <md xml:id="ch15-eq-529" number="yes">
+            d\bar{\epsilon} = -\Theta\, d\bar{\mathrm{H}} + \Sigma\mu_1\, d\bar{\nu}_1 - \Sigma\bar{A}_1\, da_1.
+        </md>
+        If we set
+        <md>
+            <!-- Original: (530) -->
+            <mrow xml:id="ch15-eq-530" number="yes">\Psi \amp= \bar{\epsilon} + \Theta\bar{\mathrm{H}},</mrow>
+            <!-- Original: (531); the page prints d epsilon here without the bar of (528) and (529). -->
+            <mrow xml:id="ch15-eq-531" number="yes">d\Psi \amp= d\epsilon + \Theta\, d\bar{\mathrm{H}} + \bar{\mathrm{H}}\, d\Theta,</mrow>
+        </md>
+        we have
+        <!-- Original: (532) -->
+        <md xml:id="ch15-eq-532" number="yes">
+            d\Psi = \bar{\mathrm{H}}\, d\Theta + \Sigma\mu_1\, d\bar{\nu}_1 - \Sigma\bar{A}_1\, da_1.
+        </md>
+    </p>
+    <p>
+        The corresponding thermodynamic equations are
+        <md>
+            <!-- Original: (533) -->
+            <mrow xml:id="ch15-eq-533" number="yes">d\epsilon \amp= T\, d\eta + \Sigma\mu_1\, dm_1 - \Sigma A_1\, da_1,</mrow>
+            <!-- Original: (534) -->
+            <mrow xml:id="ch15-eq-534" number="yes">\psi \amp= \epsilon - T\eta,</mrow>
+            <!-- Original: (535) -->
+            <mrow xml:id="ch15-eq-535" number="yes">d\psi \amp= -\eta\, dT + \Sigma\mu_1\, dm_1 - \Sigma A_1\, da_1.</mrow>
+        </md>
+        These are derived from the thermodynamic equations (114)<!-- XREF: ch4, (114) -->
+        and (117)<!-- XREF: ch4, (117) --> by the addition of the terms necessary to take account
+        of variation in the quantities (<m>m_1</m>, <m>m_2</m>, etc.) of the
+        several substances of which a body is composed. The correspondence
+        of the equations is most perfect when the component
+        substances are measured in such units that <m>m_1</m>, <m>m_2</m>,
+        etc., are proportional to the numbers of the different kinds
+        of molecules or atoms. The quantities <m>\mu_1</m>, <m>\mu_2</m>, etc., in these
+        thermodynamic equations may be defined as differential coefficients
+        by either of the equations in which they occur.<!-- Original: footnote * --><fn xml:id="ch15-fn-transactions">Compare <pubtitle>Transactions Connecticut Academy</pubtitle>, Vol. III, pages 116 ff.<!-- XREF: outside this book: Gibbs, On the equilibrium of heterogeneous substances, Transactions of the Connecticut Academy, Vol. III --></fn>
+    </p>
+    <!-- page 201 (PDF 225) -->
+    <p>
+        If we compare the statistical equations <xref ref="ch15-eq-529"/> and <xref ref="ch15-eq-532"/>
+        with (114)<!-- XREF: ch4, (114) --> and (112)<!-- XREF: ch4, (112) -->, which are given in <xref ref="ch4" text="custom">Chapter IV</xref>, and
+        discussed in <xref ref="ch14" text="custom">Chapter XIV</xref>, as analogues of thermodynamic
+        equations, we find considerable difference. Beside the
+        terms corresponding to the additional terms in the thermodynamic
+        equations of this chapter, and beside the fact that
+        the averages are taken in a grand ensemble in one case
+        and in a petit in the other, the analogues of entropy, <m>\mathrm{H}</m>
+        and <m>\eta</m>, are quite different in definition and value. We shall
+        return to this point after we have determined the order
+        of magnitude of the usual anomalies of <m>\nu_1, \ldots \nu_h</m>.
+    </p>
+    <p>
+        If we differentiate equation <xref ref="ch15-eq-518"/> with respect to <m>\mu_1</m>, and
+        multiply by <m>\Theta</m>, we get
+        <!-- Original: (536) -->
+        <md xml:id="ch15-eq-536" number="yes">
+            \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \left(\frac{d\Omega}{d\mu_1} + \nu_1\right) \frac{e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\psi}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}} = 0,
+        </md>
+        whence <m>d\Omega/d\mu_1 = -\bar{\nu}_1</m>, which agrees with <xref ref="ch15-eq-527"/>. Differentiating
+        again with respect to <m>\mu_1</m>, and to <m>\mu_2</m>, and setting
+        <md>
+            \frac{d\Omega}{d\mu_1} = -\bar{\nu}_1, \qquad \frac{d\Omega}{d\mu_2} = -\bar{\nu}_2,
+        </md>
+        we get
+        <md>
+            <!-- Original: (537) -->
+            <mrow xml:id="ch15-eq-537" number="yes">\Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \left(\frac{d^2\Omega}{d\mu_1^2} + \frac{(\nu_1 - \bar{\nu}_1)^2}{\Theta}\right) \frac{e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\psi}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}} = 0,</mrow>
+            <!-- Original: (538) -->
+            <mrow xml:id="ch15-eq-538" number="yes">\Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \left(\frac{d^2\Omega}{d\mu_1\, d\mu_2} + \frac{(\nu_1 - \bar{\nu}_1)(\nu_2 - \bar{\nu}_2)}{\Theta}\right) \frac{e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\psi}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}} = 0.</mrow>
+        </md>
+        The first members of these equations represent the average
+        values of the quantities in the principal parentheses. We
+        have therefore
+        <md>
+            <!-- Original: (539) -->
+            <mrow xml:id="ch15-eq-539" number="yes">\overline{(\nu_1 - \bar{\nu}_1)^2} = \overline{\nu_1^2} - \bar{\nu}_1^2 = -\Theta\, \frac{d^2\Omega}{d\mu_1^2} = \Theta\, \frac{d\bar{\nu}_1}{d\mu_1},</mrow>
+            <!-- Original: (540) -->
+            <mrow xml:id="ch15-eq-540" number="yes">\overline{(\nu_1 - \bar{\nu}_1)(\nu_2 - \bar{\nu}_2)} = \overline{\nu_1\nu_2} - \bar{\nu}_1\bar{\nu}_2 = -\Theta\, \frac{d^2\Omega}{d\mu_1\, d\mu_2} = \Theta\, \frac{d\bar{\nu}_1}{d\mu_2} = \Theta\, \frac{d\bar{\nu}_2}{d\mu_1}.</mrow>
+        </md>
+    </p>
+    <!-- page 202 (PDF 226) -->
+    <p>
+        From equation <xref ref="ch15-eq-539"/> we may get an idea of the order of
+        magnitude of the divergences of <m>\nu_1</m> from its average value
+        in the ensemble, when that average value is great. The
+        equation may be written
+        <!-- Original: (541); the page prints no bar over the numerator here, though (539) and (542) have one. -->
+        <md xml:id="ch15-eq-541" number="yes">
+            \frac{(\nu_1 - \bar{\nu}_1)^2}{\bar{\nu}_1^2} = \frac{\Theta}{\bar{\nu}_1^2}\, \frac{d\bar{\nu}_1}{d\mu_1},
+        </md>
+        The second member of this equation will in general be small
+        when <m>\bar{\nu}_1</m> is great. Large values are not necessarily excluded,
+        but they must be confined within very small limits with respect
+        to <m>\mu</m>. For if
+        <!-- Original: (542) -->
+        <md xml:id="ch15-eq-542" number="yes">
+            \frac{\overline{(\nu_1 - \bar{\nu}_1)^2}}{\bar{\nu}_1^2} \gt \frac{1}{\bar{\nu}_1^{\frac{1}{2}}},
+        </md>
+        for all values of <m>\mu_1</m> between the limits <m>\mu_1'</m> and <m>\mu_1''</m>, we shall
+        have between the same limits
+        <!-- Original: (543) -->
+        <md xml:id="ch15-eq-543" number="yes">
+            \frac{\Theta}{\bar{\nu}_1^{\frac{3}{2}}}\, d\bar{\nu}_1 \gt d\mu_1,
+        </md>
+        and therefore
+        <!-- Original: (544) -->
+        <md xml:id="ch15-eq-544" number="yes">
+            \tfrac{1}{2}\Theta \left(\frac{1}{\bar{\nu}_1'^{\frac{1}{2}}} - \frac{1}{\bar{\nu}_1''^{\frac{1}{2}}}\right) \gt \mu_1'' - \mu_1'.
+        </md>
+        The difference <m>\mu_1'' - \mu_1'</m> is therefore numerically a very small
+        quantity. To form an idea of the importance of such a
+        difference, we should observe that in formula <xref ref="ch15-eq-498"/> <m>\mu_1</m> is
+        multiplied by <m>\nu_1</m> and the product subtracted from the energy.
+        A very small difference in the value of <m>\mu_1</m> may therefore be important.
+        But since <m>\nu\Theta</m> is always less than the kinetic energy
+        of the system, our formula shows that <m>\mu_1'' - \mu_1'</m>, even when
+        multiplied by <m>\bar{\nu}_1'</m> or <m>\bar{\nu}_1''</m>, may still be regarded as an insensible
+        quantity.
+    </p>
+    <p>
+        We can now perceive the leading characteristics with respect
+        to properties sensible to human faculties of such an ensemble
+        as we are considering (a grand ensemble canonically
+        distributed), when the average numbers of particles of the various
+        kinds are of the same order of magnitude as the number
+        of molecules in the bodies which are the subject of physical
+        <!-- page 203 (PDF 227) -->
+        experiment. Although the ensemble contains systems having
+        the widest possible variations in respect to the numbers of
+        the particles which they contain, these variations are practically
+        contained within such narrow limits as to be insensible,
+        except for particular values of the constants of the ensemble.
+        This exception corresponds precisely to the case of nature,
+        when certain thermodynamic quantities corresponding to <m>\Theta</m>,
+        <m>\mu_1</m>, <m>\mu_2</m>, etc., which in general determine the separate densities
+        of various components of a body, have certain values which
+        make these densities indeterminate, in other words, when the
+        conditions are such as determine coexistent phases of matter.
+        Except in the case of these particular values, the grand ensemble
+        would not differ to human faculties of perception from
+        a petit ensemble, viz., any one of the petit ensembles which it
+        contains in which <m>\bar{\nu}_1</m>, <m>\bar{\nu}_2</m>, etc., do not sensibly differ from their
+        average values.
+    </p>
+    <p>
+        Let us now compare the quantities <m>\mathrm{H}</m> and <m>\eta</m>, the average
+        values of which (in a grand and a petit ensemble respectively)
+        we have seen to correspond to entropy. Since
+        <md>
+            \mathrm{H} = \frac{\Omega + \mu_1\nu_1 \ldots + \mu_h\nu_h - \epsilon}{\Theta},
+        </md>
+        and
+        <md>
+            <mrow number="no">\eta \amp= \frac{\psi - \epsilon}{\Theta},</mrow>
+            <!-- Original: (545) -->
+            <mrow xml:id="ch15-eq-545" number="yes">\mathrm{H} - \eta \amp= \frac{\Omega + \mu_1\nu_1 \ldots + \mu_h\nu_h - \psi}{\Theta}.</mrow>
+        </md>
+        A part of this difference is due to the fact that <m>\mathrm{H}</m> relates to
+        generic phases and <m>\eta</m> to specific. If we write <m>\eta_{\text{gen}}</m> for the
+        index of probability for generic phases in a petit ensemble,
+        we have
+        <md>
+            <!-- Original: (546) -->
+            <mrow xml:id="ch15-eq-546" number="yes">\eta_{\text{gen}} \amp= \eta + \log \underline{|\nu_1} \ldots \underline{|\nu_h},</mrow>
+            <!-- Original: (547) -->
+            <mrow xml:id="ch15-eq-547" number="yes">\mathrm{H} - \eta \amp= \mathrm{H} - \eta_{\text{gen}} + \log \underline{|\nu_1} \ldots \underline{|\nu_h},</mrow>
+            <!-- Original: (548); the page sets two dots, "mu_1 nu_1 . . + mu_h nu_h", where the other formulae have three. -->
+            <mrow xml:id="ch15-eq-548" number="yes">\mathrm{H} - \eta_{\text{gen}} \amp= \frac{\Omega + \mu_1\nu_1 \ldots + \mu_h\nu_h - \psi}{\Theta} - \log \underline{|\nu_1} \ldots \underline{|\nu_h}.</mrow>
+        </md>
+        This is the logarithm of the probability of the petit ensemble
+        (<m>\nu_1 \ldots \nu_h</m>).<!-- Original: footnote * --><fn xml:id="ch15-fn-formula">See formula <xref ref="ch15-eq-517"/>.</fn> If we set
+        <!-- page 204 (PDF 228) -->
+        <!-- Original: (549) -->
+        <md xml:id="ch15-eq-549" number="yes">
+            \frac{\psi_{\text{gen}} - \epsilon}{\Theta} = \eta_{\text{gen}},
+        </md>
+        which corresponds to the equation
+        <!-- Original: (550) -->
+        <md xml:id="ch15-eq-550" number="yes">
+            \frac{\psi - \epsilon}{\Theta} = \eta,
+        </md>
+        we have
+        <md>
+            \psi_{\text{gen}} = \psi + \Theta \log \underline{|\nu_1} \ldots \underline{|\nu_h},
+        </md>
+        and
+        <!-- Original: (551) -->
+        <md xml:id="ch15-eq-551" number="yes">
+            \mathrm{H} - \eta_{\text{gen}} = \frac{\Omega + \mu_1\nu_1 \ldots + \mu_h\nu_h - \psi_{\text{gen}}}{\Theta}.
+        </md>
+        This will have a maximum when<!-- Original: footnote * --><fn xml:id="ch15-fn-interpolation">Strictly speaking, <m>\psi_{\text{gen}}</m> is not determined as function of <m>\nu_1, \ldots \nu_h</m>, except
+        for integral values of these variables. Yet we may suppose it to be determined
+        as a continuous function by any suitable process of interpolation.</fn>
+        <!-- Original: (552) -->
+        <md xml:id="ch15-eq-552" number="yes">
+            \frac{d\psi_{\text{gen}}}{d\nu_1} = \mu_1, \qquad \frac{d\psi_{\text{gen}}}{d\nu_2} = \mu_2, \qquad \text{etc.}
+        </md>
+    </p>
+    <p>
+        Distinguishing values corresponding to this maximum by
+        accents, we have approximately, when <m>\nu_1, \ldots \nu_h</m> are of the
+        same order of magnitude as the numbers of molecules in ordinary
+        bodies,
+        <md>
+            <mrow number="no">\mathrm{H} - \eta_{\text{gen}} \amp= \frac{\Omega + \mu_1\nu_1 \ldots + \mu_h\nu_h - \psi_{\text{gen}}}{\Theta}</mrow>
+            <mrow number="no">\amp= \frac{\Omega + \mu_1\nu_1' \ldots + \mu_h\nu_h' - \psi_{\text{gen}}'}{\Theta}</mrow>
+            <!-- Original: (553) -->
+            <mrow xml:id="ch15-eq-553" number="yes">\amp\qquad - \left(\frac{d^2\psi_{\text{gen}}}{d\nu_1^2}\right)' \frac{(\Delta\nu_1)^2}{2\Theta} - \left(\frac{d^2\psi_{\text{gen}}}{d\nu_1\, d\nu_2}\right)' \frac{\Delta\nu_1\Delta\nu_2}{\Theta} \ldots - \left(\frac{d^2\psi_{\text{gen}}}{d\nu_h^2}\right)' \frac{(\Delta\nu_h)^2}{2\Theta},</mrow>
+        </md>
+        <!-- Original: (554); the last term of the exponent is printed d^2 psi / d nu_h^2, without the subscript "gen" of the other terms. -->
+        <md xml:id="ch15-eq-554" number="yes">
+            e^{\mathrm{H} - \eta_{\text{gen}}} = e^{C} e^{-\left(\frac{d^2\psi_{\text{gen}}}{d\nu_1^2}\right)' \frac{(\Delta\nu_1)^2}{2\Theta} - \left(\frac{d^2\psi_{\text{gen}}}{d\nu_1\, d\nu_2}\right)' \frac{\Delta\nu_1\Delta\nu_2}{\Theta} \ldots - \left(\frac{d^2\psi}{d\nu_h^2}\right)' \frac{(\Delta\nu_h)^2}{2\Theta}},
+        </md>
+        where
+        <!-- Original: (555) -->
+        <md xml:id="ch15-eq-555" number="yes">
+            C = \frac{\Omega + \mu_1\nu_1' \ldots + \mu_h\nu_h' - \psi_{\text{gen}}'}{\Theta},
+        </md>
+        and
+        <!-- Original: (556) -->
+        <md xml:id="ch15-eq-556" number="yes">
+            \Delta\nu_1 = \nu_1 - \nu_1', \qquad \Delta\nu_2 = \nu_2 - \nu_2', \qquad \text{etc.}
+        </md>
+        This is the probability of the system (<m>\nu_1 \ldots \nu_h</m>). The probabilty
+        that the values of <m>\nu_1, \ldots \nu_h</m> lie within given limits is
+        given by the multiple integral
+        <!-- page 205 (PDF 229) -->
+        <!-- Original: (557) -->
+        <md xml:id="ch15-eq-557" number="yes">
+            \int\cdots\int e^{C} e^{-\left(\frac{d^2\psi_{\text{gen}}}{d\nu_1^2}\right)' \frac{(\Delta\nu_1)^2}{2\Theta} - \left(\frac{d^2\psi_{\text{gen}}}{d\nu_1\, d\nu_2}\right)' \frac{\Delta\nu_1\Delta\nu_2}{\Theta} \ldots - \left(\frac{d^2\psi_{\text{gen}}}{d\nu_h^2}\right)' \frac{(\Delta\nu_h)^2}{2\Theta}}\, d\nu_1 \ldots d\nu_h.
+        </md>
+    </p>
+    <p>
+        This shows that the distribution of the grand ensemble with
+        respect to the values of <m>\nu_1, \ldots \nu_h</m> follows the <q>law of errors</q>
+        when <m>\nu_1', \ldots \nu_h'</m> are very great. The value of this integral
+        for the limits <m>\pm\infty</m> should be unity. This gives
+        <!-- Original: (558) -->
+        <md xml:id="ch15-eq-558" number="yes">
+            e^{C} \frac{(2\pi\Theta)^{\frac{h}{2}}}{D^{\frac{1}{2}}} = 1,
+        </md>
+        or
+        <!-- Original: (559) -->
+        <md xml:id="ch15-eq-559" number="yes">
+            C = \tfrac{1}{2}\log D - \frac{h}{2}\log (2\pi\Theta),
+        </md>
+        where
+        <!-- Original: (560) -->
+        <md xml:id="ch15-eq-560" number="yes">
+            D = \begin{vmatrix}
+            \left(\frac{d^2\psi_{\text{gen}}}{d\nu_1^2}\right)' \amp \left(\frac{d^2\psi_{\text{gen}}}{d\nu_1\, d\nu_2}\right)' \amp \cdots \amp \left(\frac{d^2\psi_{\text{gen}}}{d\nu_1\, d\nu_h}\right)' \\
+            \left(\frac{d^2\psi_{\text{gen}}}{d\nu_2\, d\nu_1}\right)' \amp \left(\frac{d^2\psi_{\text{gen}}}{d\nu_2^2}\right)' \amp \cdots \amp \left(\frac{d^2\psi_{\text{gen}}}{d\nu_2\, d\nu_h}\right)' \\
+            \cdots \amp \cdots \amp \cdots \amp \cdots \\
+            \cdots \amp \cdots \amp \cdots \amp \cdots \\
+            \left(\frac{d^2\psi_{\text{gen}}}{d\nu_h\, d\nu_1}\right)' \amp \left(\frac{d^2\psi_{\text{gen}}}{d\nu_h\, d\nu_2}\right)' \amp \cdots \amp \left(\frac{d^2\psi_{\text{gen}}}{d\nu_h^2}\right)'
+            \end{vmatrix}
+        </md>
+        that is,
+        <!-- Original: (561) -->
+        <md xml:id="ch15-eq-561" number="yes">
+            D = \begin{vmatrix}
+            \left(\frac{d\mu_1}{d\nu_1}\right)' \amp \left(\frac{d\mu_1}{d\nu_2}\right)' \amp \cdots \amp \left(\frac{d\mu_1}{d\nu_h}\right)' \\
+            \left(\frac{d\mu_2}{d\nu_1}\right)' \amp \left(\frac{d\mu_2}{d\nu_2}\right)' \amp \cdots \amp \left(\frac{d\mu_2}{d\nu_h}\right)' \\
+            \cdots \amp \cdots \amp \cdots \amp \cdots \\
+            \cdots \amp \cdots \amp \cdots \amp \cdots \\
+            \left(\frac{d\mu_h}{d\nu_1}\right)' \amp \left(\frac{d\mu_h}{d\nu_2}\right)' \amp \cdots \amp \left(\frac{d\mu_h}{d\nu_h}\right)'
+            \end{vmatrix}
+        </md>
+    </p>
+    <p>
+        Now, by <xref ref="ch15-eq-553"/>, we have for the first approximation
+        <!-- Original: (562) -->
+        <md xml:id="ch15-eq-562" number="yes">
+            \bar{\mathrm{H}} - \bar{\eta}_{\text{gen}} = C = \tfrac{1}{2}\log D - \frac{h}{2}\log (2\pi\Theta),
+        </md>
+        and if we divide by the constant <m>K</m>,<!-- Original: footnote * --><fn xml:id="ch15-fn-pages">See page 184-186.<!-- XREF: ch14, pages 184-186 (PDF 208-210), the discussion of the constant K relating the modulus to temperature --></fn> to reduce these quantities
+        to the usual unit of entropy,
+        <!-- Original: (563) -->
+        <md xml:id="ch15-eq-563" number="yes">
+            \frac{\bar{\mathrm{H}} - \bar{\eta}_{\text{gen}}}{K} = \frac{\log D - h \log (2\pi\Theta)}{2K}
+        </md>
+        <!-- page 206 (PDF 230) -->
+        This is evidently a negligible quantity, since <m>K</m> is of the same
+        order of magnitude as the number of molecules in ordinary
+        bodies. It is to be observed that <m>\bar{\eta}_{\text{gen}}</m> is here the average in
+        the grand ensemble, whereas the quantity which we wish to
+        compare with <m>\bar{\mathrm{H}}</m> is the average in a petit ensemble. But as we
+        have seen that in the case considered the grand ensemble would
+        appear to human observation as a petit ensemble, this distinction
+        may be neglected.
+    </p>
+    <p>
+        The differences therefore, in the case considered, between the
+        quantities which may be represented by the notations<!-- Original: footnote * --><fn xml:id="ch15-fn-notations">In this paragraph, for greater distinctness, <m>\overline{\mathrm{H}_{\text{gen}}}\big|_{\text{grand}}</m> and <m>\overline{\eta_{\text{spec}}}\big|_{\text{petit}}</m> have
+        been written for the quantities which elsewhere are denoted by <m>\bar{\mathrm{H}}</m> and <m>\bar{\eta}</m>.</fn>
+        <md>
+            \overline{\mathrm{H}_{\text{gen}}}\big|_{\text{grand}}, \qquad \overline{\eta_{\text{gen}}}\big|_{\text{grand}}, \qquad \overline{\eta_{\text{gen}}}\big|_{\text{petit}}
+        </md>
+        are not sensible to human faculties. The difference
+        <md>
+            \overline{\eta_{\text{gen}}}\big|_{\text{petit}} - \overline{\eta_{\text{spec}}}\big|_{\text{petit}} = \underline{|\nu_1} \ldots \underline{|\nu_h},
+        </md>
+        and is therefore constant, so long as the numbers <m>\nu_1, \ldots \nu_h</m>
+        are constant. For constant values of these numbers, therefore,
+        it is immaterial whether we use the average of <m>\eta_{\text{gen}}</m> or of <m>\eta</m> for
+        entropy, since this only affects the arbitrary constant of integration
+        which is added to entropy. But when the numbers
+        <m>\nu_1, \ldots \nu_h</m> are varied, it is no longer possible to use the index
+        for specific phases. For the principle that the entropy of any
+        body has an arbitrary additive constant is subject to limitation,
+        when different quantities of the same substance are
+        concerned. In this case, the constant being determined for
+        one quantity of a substance, is thereby determined for all
+        quantities of the same substance.
+    </p>
+    <p>
+        To fix our ideas, let us suppose that we have two identical
+        fluid masses in contiguous chambers. The entropy of the
+        whole is equal to the sum of the entropies of the parts, and
+        double that of one part. Suppose a valve is now opened,
+        making a communication between the chambers. We do not
+        regard this as making any change in the entropy, although
+        the masses of gas or liquid diffuse into one another, and although
+        the same process of diffusion would increase the
+        <!-- page 207 (PDF 231) -->
+        entropy, if the masses of fluid were different. It is evident,
+        therefore, that it is equilibrium with respect to generic phases,
+        and not with respect to specific, with which we have to do in
+        the evaluation of entropy, and therefore, that we must use
+        the average of <m>\mathrm{H}</m> or of <m>\eta_{\text{gen}}</m>, and not that of <m>\eta</m>, as the equivalent
+        of entropy, except in the thermodynamics of bodies in
+        which the number of molecules of the various kinds is
+        constant.
     </p>
 </chapter>

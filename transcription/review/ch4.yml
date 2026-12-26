@@ -1,0 +1,3 @@
+entry: ch4
+decisions: []
+summary: "The single reviewer (claude) reported no findings for PDF 56-69. A spot check of PDF 63 against the scan agrees with the transcription, including the misprints kept as printed (omega_1 + omega', epsilon_1 + epsilon'). I found no further errors and left source/entries/ch4.ptx unchanged."

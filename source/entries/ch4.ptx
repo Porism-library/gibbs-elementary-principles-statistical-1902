@@ -2,7 +2,630 @@
 <!-- Original: IV. On the distribution in phase called canonical, in which the index of probability is a linear function of the energy -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On the distribution in phase called canonical, in which the index of probability is a linear function of the energy</title>
+
+    <!-- page 32 (PDF 56) -->
+    <!-- The heading is printed in capitals, "CHAPTER IV." over the title, which ends in a full stop. -->
+    <!-- A reader's pencil and ink marks (a box round (97) on PDF 61, underlinings and brackets on PDF 62, 64 and 65, marginal strokes and scribbles on PDF 63 and 65, a written-in d in (117) on PDF 69) are not transcribed, except as noted at (117). -->
     <p>
-        Not yet transcribed (printed pages 32-45).
+        Let us now give our attention to the statistical equilibrium
+        of ensembles of conservation systems, especially to those cases
+        and properties which promise to throw light on the phenomena
+        of thermodynamics.
+    </p>
+    <p>
+        The condition of statistical equilibrium may be expressed
+        in the form<!-- Original: footnote * on page 32 --><fn xml:id="ch4-fn-1">See equations <xref ref="ch1-eq-20"/>, <xref ref="ch1-eq-41"/>, <xref ref="ch1-eq-42"/>, also the paragraph following equation <xref ref="ch1-eq-20"/>.<!-- XREF: ch1, the paragraph following (20), page 8 (PDF 32) -->
+        The positions of any external bodies which can affect the systems are here
+        supposed uniform for all the systems and constant in time.</fn>
+        <!-- Original: (88) -->
+        <md xml:id="ch4-eq-88" number="yes">
+            \Sigma \left(\frac{dP}{dp_1}\, \dot{p}_1 + \frac{dP}{dq_1}\, \dot{q}_1\right) = 0,
+        </md>
+        where <m>P</m> is the coefficient of probability, or the quotient of
+        the density-in-phase by the whole number of systems. To
+        satisfy this condition, it is necessary and sufficient that <m>P</m>
+        should be a function of the <m>p</m>'s and <m>q</m>'s (the momenta and
+        coördinates) which does not vary with the time in a moving
+        system. In all cases which we are now considering, the
+        energy, or any function of the energy, is such a function.
+        <md>
+            P = \text{func.}\ (\epsilon)
+        </md>
+        will therefore satisfy the equation, as indeed appears identically
+        if we write it in the form
+        <md>
+            \Sigma \left(\frac{dP}{dq_1}\, \frac{d\epsilon}{dp_1} - \frac{dP}{dp_1}\, \frac{d\epsilon}{dq_1}\right) = 0.
+        </md>
+    </p>
+    <p>
+        There are, however, other conditions to which <m>P</m> is subject,
+        which are not so much conditions of statistical equilibrium, as
+        conditions implicitly involved in the definition of the coefficient
+        <!-- page 33 (PDF 57) -->
+        of probability, whether the case is one of equilibrium
+        or not. These are: that <m>P</m> should be single-valued, and
+        neither negative nor imaginary for any phase, and that expressed
+        by equation <xref ref="ch1-eq-46"/>, viz.,
+        <!-- Original: (89) -->
+        <md xml:id="ch4-eq-89" number="yes">
+            \int\limits_{\text{phases}}^{\text{all}} \ldots \int P\, dp_1 \ldots dq_n = 1.
+        </md>
+        These considerations exclude
+        <md>
+            P = \epsilon \times \text{constant},
+        </md>
+        as well as
+        <md>
+            P = \text{constant},
+        </md>
+        as cases to be considered.
+    </p>
+    <p>
+        The distribution represented by
+        <!-- Original: (90) -->
+        <md xml:id="ch4-eq-90" number="yes">
+            \eta = \log P = \frac{\psi - \epsilon}{\Theta},
+        </md>
+        or
+        <!-- Original: (91) -->
+        <md xml:id="ch4-eq-91" number="yes">
+            P = e^{\frac{\psi - \epsilon}{\Theta}},
+        </md>
+        where <m>\Theta</m> and <m>\psi</m> are constants, and <m>\Theta</m> positive, seems to represent
+        the most simple case conceivable, since it has the property
+        that when the system consists of parts with separate energies,
+        the laws of the distribution in phase of the separate parts are
+        of the same nature,<mdash/> a property which enormously simplifies
+        the discussion, and is the foundation of extremely important
+        relations to thermodynamics. The case is not rendered less
+        simple by the divisor <m>\Theta</m>, (a quantity of the same dimensions as
+        <m>\epsilon</m>,) but the reverse, since it makes the distribution independent
+        of the units employed. The negative sign of <m>\epsilon</m> is required by
+        <xref ref="ch4-eq-89"/>, which determines also the value of <m>\psi</m> for any given
+        <m>\Theta</m>, viz.,
+        <!-- Original: (92) -->
+        <md xml:id="ch4-eq-92" number="yes">
+            e^{-\frac{\psi}{\Theta}} = \int\limits_{\text{phases}}^{\text{all}} \ldots \int e^{-\frac{\epsilon}{\Theta}}\, dp_1 \ldots dq_n.
+        </md>
+    </p>
+    <p>
+        When an ensemble of systems is distributed in phase in the
+        manner described, <em>i. e.</em>, when the index of probability is a
+        <!-- page 34 (PDF 58) -->
+        linear function of the energy, we shall say that the ensemble is
+        <em>canonically distributed</em>, and shall call the divisor of the energy
+        (<m>\Theta</m>) the <em>modulus</em> of distribution.
+    </p>
+    <p>
+        The fractional part of an ensemble canonically distributed
+        which lies within any given limits of phase is therefore represented
+        by the multiple integral
+        <!-- Original: (93) -->
+        <md xml:id="ch4-eq-93" number="yes">
+            \int \ldots \int e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n
+        </md>
+        taken within those limits. We may express the same thing
+        by saying that the multiple integral expresses the probability
+        that an unspecified system of the ensemble (<em>i. e.</em>, one of
+        which we only know that it belongs to the ensemble) falls
+        within the given limits.
+    </p>
+    <p>
+        Since the value of a multiple integral of the form <xref ref="ch1-eq-23"/>
+        (which we have called an extension-in-phase) bounded by any
+        given phases is independent of the system of coördinates by
+        which it is evaluated, the same must be true of the multiple
+        integral in <xref ref="ch4-eq-92"/>, as appears at once if we divide up this
+        integral into parts so small that the exponential factor may be
+        regarded as constant in each. The value of <m>\psi</m> is therefore independent
+        of the system of coördinates employed.
+    </p>
+    <p>
+        It is evident that <m>\psi</m> might be defined as the energy for
+        which the coefficient of probability of phase has the value
+        unity. Since however this coefficient has the dimensions of
+        the inverse <m>n</m>th power of the product of energy and time,<!-- Original: footnote * on page 34 --><fn xml:id="ch4-fn-2">See <xref ref="ch1" text="custom">Chapter I</xref>, p. 19.<!-- XREF: ch1, page 19 (PDF 43), the paragraph on the dimensions of the coefficient of probability, before (47) --></fn>
+        the energy represented by <m>\psi</m> is not independent of the units
+        of energy and time. But when these units have been chosen,
+        the definition of <m>\psi</m> will involve the same arbitrary constant as
+        <m>\epsilon</m>, so that, while in any given case the numerical values of
+        <m>\psi</m> or <m>\epsilon</m> will be entirely indefinite until the zero of energy has
+        also been fixed for the system considered, the difference <m>\psi - \epsilon</m>
+        will represent a perfectly definite amount of energy, which is
+        entirely independent of the zero of energy which we may
+        choose to adopt.
+    </p>
+    <!-- page 35 (PDF 59) -->
+    <p xml:id="ch4-p-finite-integral-intro">
+        It is evident that the canonical distribution is entirely determined
+        by the modulus (considered as a quantity of energy)
+        and the nature of the system considered, since when equation
+        <xref ref="ch4-eq-92"/> is satisfied the value of the multiple integral <xref ref="ch4-eq-93"/> is
+        independent of the units and of the coördinates employed, and
+        of the zero chosen for the energy of the system.
+    </p>
+    <p xml:id="ch4-p-finite-integral">
+        In treating of the canonical distribution, we shall always
+        suppose the multiple integral in equation <xref ref="ch4-eq-92"/> to have a
+        finite value, as otherwise the coefficient of probability vanishes,
+        and the law of distribution becomes illusory. This will
+        exclude certain cases, but not such apparently, as will affect
+        the value of our results with respect to their bearing on thermodynamics.
+        It will exclude, for instance, cases in which the
+        system or parts of it can be distributed in unlimited space
+        (or in a space which has limits, but is still infinite in volume),
+        while the energy remains beneath a finite limit. It also
+        excludes many cases in which the energy can decrease without
+        limit, as when the system contains material points which
+        attract one another inversely as the squares of their distances.
+        Cases of material points attracting each other inversely as the
+        distances would be excluded for some values of <m>\Theta</m>, and not
+        for others. The investigation of such points is best left to
+        the particular cases. For the purposes of a general discussion,
+        it is sufficient to call attention to the assumption implicitly
+        involved in the formula <xref ref="ch4-eq-92"/>.<!-- Original: footnote * on page 35 --><fn xml:id="ch4-fn-3">It will be observed that similar limitations exist in thermodynamics. In
+        order that a mass of gas can be in thermodynamic equilibrium, it is necessary
+        that it be enclosed. There is no thermodynamic equilibrium of a (finite) mass
+        of gas in an infinite space. Again, that two attracting particles should be
+        able to do an infinite amount of work in passing from one configuration
+        (which is regarded as possible) to another, is a notion which, although perfectly
+        intelligible in a mathematical formula, is quite foreign to our ordinary
+        conceptions of matter.</fn>
+    </p>
+    <p>
+        The modulus <m>\Theta</m> has properties analogous to those of temperature
+        in thermodynamics. Let the system <m>A</m> be defined as
+        one of an ensemble of systems of <m>m</m> degrees of freedom
+        distributed in phase with a probability-coefficient
+        <md>
+            e^{\frac{\psi_A - \epsilon_A}{\Theta}},
+        </md>
+        <!-- page 36 (PDF 60) -->
+        and the system <m>B</m> as one of an ensemble of systems of <m>n</m>
+        degrees of freedom distributed in phase with a probability-coefficient
+        <md>
+            e^{\frac{\psi_B - \epsilon_B}{\Theta}},
+        </md>
+        which has the same modulus. Let <m>q_1, \ldots q_m</m>, <m>p_1, \ldots p_m</m> be the
+        coördinates and momenta of <m>A</m>, and <m>q_{m+1}, \ldots q_{m+n}</m>, <m>p_{m+1}, \ldots p_{m+n}</m>
+        those of <m>B</m>. Now we may regard the systems <m>A</m> and <m>B</m> as
+        together forming a system <m>C</m>, having <m>m + n</m> degrees of freedom,
+        and the coördinates and momenta <m>q_1, \ldots q_{m+n}</m>, <m>p_1, \ldots p_{m+n}</m>.
+        The probability that the phase of the system <m>C</m>, as thus defined,
+        will fall within the limits
+        <md>
+            dp_1, \ldots dp_{m+n},\ dq_1, \ldots dq_{m+n}
+        </md>
+        is evidently the product of the probabilities that the systems
+        <m>A</m> and <m>B</m> will each fall within the specified limits, viz.,
+        <!-- Original: (94) -->
+        <md xml:id="ch4-eq-94" number="yes">
+            e^{\frac{\psi_A + \psi_B - \epsilon_A - \epsilon_B}{\Theta}}\, dp_1 \ldots dp_{m+n}\, dq_1 \ldots dq_{m+n}.
+        </md>
+        We may therefore regard <m>C</m> as an undetermined system of an
+        ensemble distributed with the probability-coefficient
+        <!-- Original: (95) -->
+        <md xml:id="ch4-eq-95" number="yes">
+            e^{\frac{\psi_A + \psi_B - (\epsilon_A + \epsilon_B)}{\Theta}},
+        </md>
+        an ensemble which might be defined as formed by combining
+        each system of the first ensemble with each of the second.
+        But since <m>\epsilon_A + \epsilon_B</m> is the energy of the whole system, and
+        <m>\psi_A</m> and <m>\psi_B</m> are constants, the probability-coefficient is of the
+        general form which we are considering, and the ensemble to
+        which it relates is in statistical equilibrium and is canonically
+        distributed.
+    </p>
+    <p>
+        This result, however, so far as statistical equilibrium is
+        concerned, is rather nugatory, since conceiving of separate
+        systems as forming a single system does not create any interaction
+        between them, and if the systems combined belong to
+        ensembles in statistical equilibrium, to say that the ensemble
+        formed by such combinations as we have supposed is in statistical
+        equilibrium, is only to repeat the data in different
+        <!-- page 37 (PDF 61) -->
+        words. Let us therefore suppose that in forming the system
+        <m>C</m> we add certain forces acting between <m>A</m> and <m>B</m>, and having
+        the force-function <m>-\epsilon_{AB}</m>. The energy of the system <m>C</m> is now
+        <m>\epsilon_A + \epsilon_B + \epsilon_{AB}</m>, and an ensemble of such systems distributed
+        with a density proportional to
+        <!-- Original: (96) -->
+        <md xml:id="ch4-eq-96" number="yes">
+            e^{\frac{-(\epsilon_A + \epsilon_B + \epsilon_{AB})}{\Theta}}
+        </md>
+        would be in statistical equilibrium. Comparing this with the
+        probability-coefficient of <m>C</m> given above <xref ref="ch4-eq-95"/>, we see that if
+        we suppose <m>\epsilon_{AB}</m> (or rather the variable part of this term when
+        we consider all possible configurations of the systems <m>A</m> and <m>B</m>)
+        to be infinitely small, the actual distribution in phase of <m>C</m>
+        will differ infinitely little from one of statistical equilibrium,
+        which is equivalent to saying that its distribution in phase
+        will vary infinitely little even in a time indefinitely prolonged.<!-- Original: footnote * on page 37 --><fn xml:id="ch4-fn-4">It will be observed that the above condition relating to the forces which
+        act between the different systems is entirely analogous to that which must
+        hold in the corresponding case in thermodynamics. The most simple test
+        of the equality of temperature of two bodies is that they remain in equilibrium
+        when brought into thermal contact. Direct thermal contact implies
+        molecular forces acting between the bodies. Now the test will fail unless
+        the energy of these forces can be neglected in comparison with the other
+        energies of the bodies. Thus, in the case of energetic chemical action between
+        the bodies, or when the number of particles affected by the forces
+        acting between the bodies is not negligible in comparison with the whole
+        number of particles (as when the bodies have the form of exceedingly thin
+        sheets), the contact of bodies of the same temperature may produce considerable
+        thermal disturbance, and thus fail to afford a reliable criterion of
+        the equality of temperature.</fn>
+        The case would be entirely different if <m>A</m> and <m>B</m> belonged to
+        ensembles having different moduli, say <m>\Theta_A</m> and <m>\Theta_B</m>. The probability-coefficient
+        of <m>C</m> would then be
+        <!-- Original: (97) -->
+        <md xml:id="ch4-eq-97" number="yes">
+            e^{\frac{\psi_A - \epsilon_A}{\Theta_A} + \frac{\psi_B - \epsilon_B}{\Theta_B}},
+        </md>
+        which is not approximately proportional to any expression of
+        the form <xref ref="ch4-eq-96"/>.
+    </p>
+    <p xml:id="ch4-p-other-distributions">
+        Before proceeding farther in the investigation of the distribution
+        in phase which we have called canonical, it will be
+        interesting to see whether the properties with respect to
+        <!-- page 38 (PDF 62) -->
+        statistical equilibrium which have been described are peculiar
+        to it, or whether other distributions may have analogous
+        properties.
+    </p>
+    <p>
+        Let <m>\eta'</m> and <m>\eta''</m> be the indices of probability in two independent
+        ensembles which are each in statistical equilibrium, then
+        <m>\eta' + \eta''</m> will be the index in the ensemble obtained by combining
+        each system of the first ensemble with each system of the
+        second. This third ensemble will of course be in statistical
+        equilibrium, and the function of phase <m>\eta' + \eta''</m> will be a constant
+        of motion. Now when infinitesimal forces are added to
+        the compound systems, if <m>\eta' + \eta''</m> or a function differing
+        infinitesimally from this is still a constant of motion, it must
+        be on account of the nature of the forces added, or if their action
+        is not entirely specified, on account of conditions to which
+        they are subject. Thus, in the case already considered,
+        <m>\eta' + \eta''</m> is a function of the energy of the compound system,
+        and the infinitesimal forces added are subject to the law of
+        conservation of energy.
+    </p>
+    <p>
+        Another natural supposition in regard to the added forces
+        is that they should be such as not to affect the moments of
+        momentum of the compound system. To get a case in which
+        moments of momentum of the compound system shall be
+        constants of motion, we may imagine material particles contained
+        in two concentric spherical shells, being prevented from
+        passing the surfaces bounding the shells by repulsions acting
+        always in lines passing through the common centre of the
+        shells. Then, if there are no forces acting between particles in
+        different shells, the mass of particles in each shell will have,
+        besides its energy, the moments of momentum about three
+        axes through the centre as constants of motion.
+    </p>
+    <p>
+        Now let us imagine an ensemble formed by distributing in
+        phase the system of particles in one shell according to the
+        index of probability
+        <!-- Original: (98) -->
+        <md xml:id="ch4-eq-98" number="yes">
+            A - \frac{\epsilon}{\Theta} + \frac{\omega_1}{\Omega_1} + \frac{\omega_2}{\Omega_2} + \frac{\omega_3}{\Omega_3},
+        </md>
+        where <m>\epsilon</m> denotes the energy of the system, and <m>\omega_1</m>, <m>\omega_2</m>, <m>\omega_3</m>, its
+        three moments of momentum, and the other letters constants.
+        <!-- page 39 (PDF 63) -->
+        In like manner let us imagine a second ensemble formed by
+        distributing in phase the system of particles in the other shell
+        according to the index
+        <!-- Original: (99) -->
+        <md xml:id="ch4-eq-99" number="yes">
+            A' - \frac{\epsilon'}{\Theta} + \frac{\omega_1'}{\Omega_1} + \frac{\omega_2'}{\Omega_2} + \frac{\omega_3'}{\Omega_3},
+        </md>
+        where the letters have similar significations, and <m>\Theta</m>, <m>\Omega_1</m>, <m>\Omega_2</m>, <m>\Omega_3</m>
+        the same values as in the preceding formula. Each of the
+        two ensembles will evidently be in statistical equilibrium, and
+        therefore also the ensemble of compound systems obtained by
+        combining each system of the first ensemble with each of the
+        second. In this third ensemble the index of probability will be
+        <!-- Original: (100) -->
+        <md xml:id="ch4-eq-100" number="yes">
+            A + A' - \frac{\epsilon + \epsilon'}{\Theta} + \frac{\omega_1 + \omega_1'}{\Omega_1} + \frac{\omega_2 + \omega_2'}{\Omega_2} + \frac{\omega_3 + \omega_3'}{\Omega_3},
+        </md>
+        where the four numerators represent functions of phase which
+        are constants of motion for the compound systems.
+    </p>
+    <p>
+        Now if we add in each system of this third ensemble infinitesimal
+        conservative forces of attraction or repulsion between
+        particles in different shells, determined by the same law for
+        <!-- As printed: "\omega_1 + \omega'" (no subscript on the second term) and "\epsilon_1 + \epsilon'" (a subscript 1 on the first), where (100) has \omega_1 + \omega_1' and \epsilon + \epsilon'. -->
+        all the systems, the functions <m>\omega_1 + \omega'</m>, <m>\omega_2 + \omega_2'</m>, and <m>\omega_3 + \omega_3'</m>
+        will remain constants of motion, and a function differing infinitely
+        little from <m>\epsilon_1 + \epsilon'</m> will be a constant of motion. It
+        would therefore require only an infinitesimal change in the
+        distribution in phase of the ensemble of compound systems to
+        make it a case of statistical equilibrium. These properties are
+        entirely analogous to those of canonical ensembles.<!-- Original: footnote * on page 39; two paragraphs in the original, joined here since a footnote holds no paragraphs --><fn xml:id="ch4-fn-5">It would not be possible to omit the term relating to energy in the above
+        indices, since without this term the condition expressed by equation <xref ref="ch4-eq-89"/>
+        cannot be satisfied.
+        The consideration of the above case of statistical equilibrium may be
+        made the foundation of the theory of the thermodynamic equilibrium of
+        rotating bodies,<mdash/>a subject which has been treated by Maxwell in his memoir
+        <q>On Boltzmann's theorem on the average distribution of energy in a system
+        of material points.</q> <pubtitle>Cambr. Phil. Trans.</pubtitle>, vol. XII, p. 547, (1878).</fn>
+    </p>
+    <p>
+        Again, if the relations between the forces and the coördinates
+        can be expressed by linear equations, there will be certain
+        <q>normal</q> types of vibration of which the actual motion may
+        be regarded as composed, and the whole energy may be divided
+        <!-- page 40 (PDF 64) -->
+        into parts relating separately to vibrations of these different
+        types. These partial energies will be constants of motion,
+        and if such a system is distributed according to an index
+        which is any function of the partial energies, the ensemble will
+        be in statistical equilibrium. Let the index be a linear function
+        of the partial energies, say
+        <!-- Original: (101) -->
+        <md xml:id="ch4-eq-101" number="yes">
+            A - \frac{\epsilon_1}{\Theta_1} \ldots - \frac{\epsilon_n}{\Theta_n}.
+        </md>
+        Let us suppose that we have also a second ensemble composed
+        of systems in which the forces are linear functions of
+        the coördinates, and distributed in phase according to an index
+        which is a linear function of the partial energies relating to
+        the normal types of vibration, say
+        <!-- Original: (102) -->
+        <md xml:id="ch4-eq-102" number="yes">
+            A' - \frac{\epsilon_1'}{\Theta_1'} \ldots - \frac{\epsilon_m'}{\Theta_m'}.
+        </md>
+    </p>
+    <p>
+        Since the two ensembles are both in statistical equilibrium,
+        the ensemble formed by combining each system of the first
+        with each system of the second will also be in statistical
+        equilibrium. Its distribution in phase will be represented by
+        the index
+        <!-- Original: (103) -->
+        <md xml:id="ch4-eq-103" number="yes">
+            A + A' - \frac{\epsilon_1}{\Theta_1} \ldots - \frac{\epsilon_n}{\Theta_n} - \frac{\epsilon_1'}{\Theta_1'} \ldots - \frac{\epsilon_m'}{\Theta_m'},
+        </md>
+        and the partial energies represented by the numerators in the
+        formula will be constants of motion of the compound systems
+        which form this third ensemble.
+    </p>
+    <p>
+        Now if we add to these compound systems infinitesimal
+        forces acting between the component systems and subject to
+        the same general law as those already existing, viz., that they
+        are conservative and linear functions of the coördinates, there
+        will still be <m>n + m</m> types of normal vibration, and <m>n + m</m>
+        partial energies which are independent constants of motion.
+        If all the original <m>n + m</m> normal types of vibration have different
+        periods, the new types of normal vibration will differ infinitesimally
+        from the old, and the new partial energies, which are
+        constants of motion, will be nearly the same functions of
+        phase as the old. Therefore the distribution in phase of the
+        <!-- page 41 (PDF 65) -->
+        ensemble of compound systems after the addition of the supposed
+        infinitesimal forces will differ infinitesimally from one
+        which would be in statistical equilibrium.
+    </p>
+    <p>
+        The case is not so simple when some of the normal types of
+        motion have the same periods. In this case the addition of
+        infinitesimal forces may completely change the normal types
+        of motion. But the sum of the partial energies for all the
+        original types of vibration which have any same period, will
+        be nearly identical (as a function of phase, <em>i. e.</em>, of the coördinates
+        and momenta,) with the sum of the partial energies for
+        the normal types of vibration which have the same, or nearly
+        the same, period after the addition of the new forces. If,
+        therefore, the partial energies in the indices of the first two
+        ensembles <xref ref="ch4-eq-101"/> and <xref ref="ch4-eq-102"/> which relate to types of vibration
+        having the same periods, have the same divisors, the same will
+        be true of the index <xref ref="ch4-eq-103"/> of the ensemble of compound systems,
+        and the distribution represented will differ infinitesimally
+        from one which would be in statistical equilibrium after the
+        addition of the new forces.<!-- Original: footnote * on page 41 --><fn xml:id="ch4-fn-6">It is interesting to compare the above relations with the laws respecting
+        the exchange of energy between bodies by radiation, although the phenomena
+        of radiations lie entirely without the scope of the present treatise, in which
+        the discussion is limited to systems of a finite number of degrees of freedom.</fn>
+    </p>
+    <p>
+        The same would be true if in the indices of each of the
+        original ensembles we should substitute for the term or terms
+        relating to any period which does not occur in the other ensemble,
+        any function of the total energy related to that period,
+        subject only to the general limitation expressed by equation
+        <xref ref="ch4-eq-89"/>. But in order that the ensemble of compound systems
+        (with the added forces) shall always be approximately in
+        statistical equilibrium, it is necessary that the indices of the
+        original ensembles should be linear functions of those partial
+        energies which relate to vibrations of periods common to the
+        two ensembles, and that the coefficients of such partial energies
+        should be the same in the two indices.<!-- Original: footnote † on page 41 --><fn xml:id="ch4-fn-7">The above may perhaps be sufficiently illustrated by the simple case
+        where <m>n = 1</m> in each system. If the periods are different in the two systems,
+        they may be distributed according to any functions of the energies: but if
+        <!-- page 42 (PDF 66): the footnote continues -->
+        the periods are the same they must be distributed canonically with same
+        modulus in order that the compound ensemble with additional forces may
+        be in statistical equilibrium.</fn>
+    </p>
+    <!-- page 42 (PDF 66) -->
+    <p>
+        The properties of canonically distributed ensembles of
+        systems with respect to the equilibrium of the new ensembles
+        which may be formed by combining each system of one ensemble
+        with each system of another, are therefore not peculiar
+        to them in the sense that analogous properties do not belong
+        to some other distributions under special limitations in regard
+        to the systems and forces considered. Yet the canonical
+        distribution evidently constitutes the most simple case of the
+        kind, and that for which the relations described hold with the
+        least restrictions.
+    </p>
+    <p>
+        Returning to the case of the canonical distribution, we
+        shall find other analogies with thermodynamic systems, if we
+        suppose, as in the preceding chapters,<!-- Original: footnote * on page 42 --><fn xml:id="ch4-fn-8">See especially <xref ref="ch1" text="custom">Chapter I</xref>, p. 4.<!-- XREF: ch1, page 4 (PDF 28), the paragraph on the coördinates a_1, a_2 of external bodies, at (7) --></fn> that the potential
+        energy (<m>\epsilon_q</m>) depends not only upon the coördinates <m>q_1 \ldots q_n</m>
+        which determine the configuration of the system, but also
+        upon certain coördinates <m>a_1</m>, <m>a_2</m>, etc. of bodies which we call
+        <em>external</em>, meaning by this simply that they are not to be regarded
+        as forming any part of the system, although their
+        positions affect the forces which act on the system. The
+        forces exerted by the system upon these external bodies will
+        be represented by <m>-d\epsilon_q/da_1</m>, <m>-d\epsilon_q/da_2</m>, etc., while <m>-d\epsilon_q/dq_1</m>,
+        <m>\ldots -d\epsilon_q/dq_n</m> represent all the forces acting upon the bodies
+        of the system, including those which depend upon the position
+        of the external bodies, as well as those which depend only
+        upon the configuration of the system itself. It will be understood
+        that <m>\epsilon_p</m> depends only upon <m>q_1, \ldots q_n</m>, <m>p_1, \ldots p_n</m>, in other
+        words, that the kinetic energy of the bodies which we call
+        external forms no part of the kinetic energy of the system.
+        It follows that we may write
+        <!-- Original: (104) -->
+        <!-- A faint mark after the comma, below the line, is a speck, not type. -->
+        <md xml:id="ch4-eq-104" number="yes">
+            \frac{d\epsilon}{da_1} = \frac{d\epsilon_q}{da_1} = -A_1,
+        </md>
+        although a similar equation would not hold for differentiations
+        relative to the internal coördinates.
+    </p>
+    <!-- page 43 (PDF 67) -->
+    <p>
+        We always suppose these external coördinates to have the
+        same values for all systems of any ensemble. In the case of
+        a canonical distribution, <em>i. e.</em>, when the index of probability
+        of phase is a linear function of the energy, it is evident that
+        the values of the external coördinates will affect the distribution,
+        since they affect the energy. In the equation
+        <!-- Original: (105) -->
+        <md xml:id="ch4-eq-105" number="yes">
+            e^{-\frac{\psi}{\Theta}} = \int\limits_{\text{phases}}^{\text{all}} \ldots \int e^{-\frac{\epsilon}{\Theta}}\, dp_1 \ldots dq_n,
+        </md>
+        <!-- A grey speck after "\Theta," below is not type. -->
+        by which <m>\psi</m> may be determined, the external coördinates, <m>a_1</m>,
+        <m>a_2</m>, etc., contained implicitly in <m>\epsilon</m>, as well as <m>\Theta</m>, are to be regarded
+        as constant in the integrations indicated. The equation
+        indicates that <m>\psi</m> is a function of these constants. If we
+        imagine their values varied, and the ensemble distributed
+        canonically according to their new values, we have by
+        <!-- A grey speck after "equation", like the one after "\Theta," above, is taken for a mark on the paper, not punctuation. -->
+        differentiation of the equation
+        <!-- Original: (106) -->
+        <md>
+            <mrow number="no">e^{-\frac{\psi}{\Theta}} \left(-\frac{1}{\Theta}\, d\psi + \frac{\psi}{\Theta^2}\, d\Theta\right) = \frac{1}{\Theta^2}\, d\Theta \int\limits_{\text{phases}}^{\text{all}} \ldots \int \epsilon\, e^{-\frac{\epsilon}{\Theta}}\, dp_1 \ldots dq_n</mrow>
+            <mrow number="no">\qquad - \frac{1}{\Theta}\, da_1 \int\limits_{\text{phases}}^{\text{all}} \ldots \int \frac{d\epsilon}{da_1}\, e^{-\frac{\epsilon}{\Theta}}\, dp_1 \ldots dq_n</mrow>
+            <mrow xml:id="ch4-eq-106" number="yes">\qquad - \frac{1}{\Theta}\, da_2 \int\limits_{\text{phases}}^{\text{all}} \ldots \int \frac{d\epsilon}{da_2}\, e^{-\frac{\epsilon}{\Theta}}\, dp_1 \ldots dq_n - \text{etc.},</mrow>
+        </md>
+        or, multiplying by <m>\Theta\, e^{\frac{\psi}{\Theta}}</m>, and setting
+        <md>
+            -\frac{d\epsilon}{da_1} = A_1, \qquad -\frac{d\epsilon}{da_2} = A_2, \quad \text{etc.},
+        </md>
+        <!-- Original: (107) -->
+        <md>
+            <mrow number="no">-d\psi + \frac{\psi}{\Theta}\, d\Theta = \frac{1}{\Theta}\, d\Theta \int\limits_{\text{phases}}^{\text{all}} \ldots \int \epsilon\, e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n</mrow>
+            <mrow number="no">\qquad + da_1 \int\limits_{\text{phases}}^{\text{all}} \ldots \int A_1\, e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n</mrow>
+            <mrow xml:id="ch4-eq-107" number="yes">\qquad + da_2 \int\limits_{\text{phases}}^{\text{all}} \ldots \int A_2\, e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n + \text{etc.}</mrow>
+        </md>
+    </p>
+    <!-- page 44 (PDF 68) -->
+    <p>
+        Now the average value in the ensemble of any quantity
+        (which we shall denote in general by a horizontal line above
+        the proper symbol) is determined by the equation
+        <!-- Original: (108) -->
+        <md xml:id="ch4-eq-108" number="yes">
+            \bar{u} = \int\limits_{\text{phases}}^{\text{all}} \ldots \int u\, e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n.
+        </md>
+        Comparing this with the preceding equation, we have
+        <!-- Original: (109) -->
+        <md xml:id="ch4-eq-109" number="yes">
+            d\psi = \frac{\psi}{\Theta}\, d\Theta - \frac{\bar{\epsilon}}{\Theta}\, d\Theta - \bar{A}_1\, da_1 - \bar{A}_2\, da_2 - \text{etc.}
+        </md>
+        Or, since
+        <!-- Original: (110) -->
+        <md xml:id="ch4-eq-110" number="yes">
+            \frac{\psi - \epsilon}{\Theta} = \eta,
+        </md>
+        and
+        <!-- Original: (111) -->
+        <md xml:id="ch4-eq-111" number="yes">
+            \frac{\psi - \bar{\epsilon}}{\Theta} = \bar{\eta},
+        </md>
+        <!-- Original: (112) -->
+        <md xml:id="ch4-eq-112" number="yes">
+            d\psi = \bar{\eta}\, d\Theta - \bar{A}_1\, da_1 - \bar{A}_2\, da_2 - \text{etc.}
+        </md>
+        Moreover, since <xref ref="ch4-eq-111"/> gives
+        <!-- Original: (113) -->
+        <md xml:id="ch4-eq-113" number="yes">
+            d\psi - d\bar{\epsilon} = \Theta\, d\bar{\eta} + \bar{\eta}\, d\Theta,
+        </md>
+        we have also
+        <!-- Original: (114) -->
+        <!-- A speck above the first minus sign is not type. -->
+        <md xml:id="ch4-eq-114" number="yes">
+            d\bar{\epsilon} = -\Theta\, d\bar{\eta} - \bar{A}_1\, da_1 - \bar{A}_2\, da_2 - \text{etc.}
+        </md>
+    </p>
+    <p>
+        This equation, if we neglect the sign of averages, is identical
+        in form with the thermodynamic equation
+        <!-- Original: (115) -->
+        <md xml:id="ch4-eq-115" number="yes">
+            d\eta = \frac{d\epsilon + A_1\, da_1 + A_2\, da_2 + \text{etc.}}{T},
+        </md>
+        or
+        <!-- Original: (116) -->
+        <md xml:id="ch4-eq-116" number="yes">
+            d\epsilon = T\, d\eta - A_1\, da_1 - A_2\, da_2 - \text{etc.},
+        </md>
+        which expresses the relation between the energy, temperature,
+        and entropy of a body in thermodynamic equilibrium,
+        and the forces which it exerts on external bodies,<mdash/>a relation
+        which is the mathematical expression of the second law of
+        thermodynamics for reversible changes. The modulus in the
+        statistical equation corresponds to temperature in the thermodynamic
+        equation, and the average index of probability <em>with
+        its sign reversed</em> corresponds to entropy. But in the thermodynamic
+        equation the entropy (<m>\eta</m>) is a quantity which is
+        <!-- page 45 (PDF 69) -->
+        only defined by the equation itself, and incompletely defined
+        in that the equation only determines its differential, and the
+        constant of integration is arbitrary. On the other hand, the
+        <m>\bar{\eta}</m> in the statistical equation has been completely defined as
+        the average value in a canonical ensemble of systems of
+        the logarithm of the coefficient of probability of phase.
+    </p>
+    <p>
+        We may also compare equation <xref ref="ch4-eq-112"/> with the thermodynamic
+        equation
+        <!-- Original: (117) -->
+        <!-- UNREADABLE: PDF page 69, eq. (117): the first "d" (of d\psi) is written in by hand, in a reader's ink; no printed d can be seen under it.  Supplied as d, as the mathematics and (112) require. -->
+        <md xml:id="ch4-eq-117" number="yes">
+            d\psi = -\eta\, dT - A_1\, da_1 - A_2\, da_2 - \text{etc.},
+        </md>
+        where <m>\psi</m> represents the function obtained by subtracting the
+        product of the temperature and entropy from the energy.
+    </p>
+    <p>
+        How far, or in what sense, the similarity of these equations
+        constitutes any demonstration of the thermodynamic equations,
+        or accounts for the behavior of material systems, as
+        described in the theorems of thermodynamics, is a question
+        of which we shall postpone the consideration until we have
+        further investigated the properties of an ensemble of systems
+        distributed in phase according to the law which we are considering.
+        The analogies which have been pointed out will at
+        least supply the motive for this investigation, which will
+        naturally commence with the determination of the average
+        values in the ensemble of the most important quantities relating
+        to the systems, and to the distribution of the ensemble with
+        respect to the different values of these quantities.
     </p>
 </chapter>

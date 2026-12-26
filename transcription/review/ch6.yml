@@ -1,0 +1,24 @@
+entry: ch6
+decisions:
+  - pdf_page: 87
+    where: "paragraph 'It should be observed that the quantities which have been called ...', first sentence"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "the page sets 'extension-in-configuration' and 'extension-in-velocity' in italics; both are now in em"
+  - pdf_page: 87
+    where: "same paragraph, 'they might appropriately have been called, respectively, ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "the page italicises 'the dynamical measure of the extension in configuration' (with 'the') and 'dynamical measure of the extension in velocity' (without the 'the' before it); now in em, matching the page exactly"
+  - pdf_page: 88
+    where: "unheaded statement 'If an ensemble of similar systems of n degrees of freedom ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page sets the statement as an ordinary roman paragraph with no heading or label. No rule in conventions.md or the skill asks for a theorem element here, and using one would print a 'Theorem' heading the book does not have. The plain p with its explaining comment matches the page."
+summary: "Two missing-italics findings on PDF 87 were confirmed on the scan and fixed with em. The request to make the unheaded statement on PDF 88 a theorem was rejected, because the page prints it as a plain roman paragraph."

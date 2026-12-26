@@ -316,12 +316,12 @@
 
     <p>
         It should be observed that the quantities which have been
-        called extension-in-configuration and extension-in-velocity are
+        called <em>extension-in-configuration</em> and <em>extension-in-velocity</em> are
         not, as the terms might seem to imply, purely geometrical or
         kinematical conceptions. To express their nature more fully,
-        they might appropriately have been called, respectively, the
-        dynamical measure of the extension in configuration, and the
-        dynamical measure of the extension in velocity. They depend
+        they might appropriately have been called, respectively, <em>the
+        dynamical measure of the extension in configuration</em>, and the
+        <em>dynamical measure of the extension in velocity</em>. They depend
         upon the masses, although not upon the forces of the
         system. In the simple case of material points, where each
         point is limited to a given space, the extension-in-configuration

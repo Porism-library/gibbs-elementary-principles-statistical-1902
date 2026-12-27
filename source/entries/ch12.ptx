@@ -223,7 +223,7 @@
         probability of phase (<m>\bar{\eta}</m>) is unique, and is that in which the
         <!-- page 144 (PDF 168) -->
         index of probability (<m>\eta</m>) is a function of the functions mentioned.<!-- Original: footnote * -->
-        <fn>See Chapter XI, Theorem IV.<!-- XREF: ch11, Theorem IV --></fn>
+        <fn>See <xref ref="ch11" text="custom">Chapter XI</xref>, Theorem IV.</fn>
         It is therefore a permanent distribution,<!-- Original: footnote † -->
         <fn>See <xref ref="ch4" text="custom">Chapter IV</xref>, <em>sub init.</em></fn>
         and the
@@ -480,7 +480,7 @@
         the logarithm of the quotient, we would get a number which
         would be less than the average value of <m>\eta</m> for the systems
         within <m>DV''</m> based on the distribution in phase at the time <m>t'</m>.<!-- Original: footnote * -->
-        <fn>See Chapter XI, Theorem IX.<!-- XREF: ch11, Theorem IX --></fn>
+        <fn>See <xref ref="ch11" text="custom">Chapter XI</xref>, Theorem IX.</fn>
         Hence the average value of <m>\eta</m> for the whole ensemble of
         systems based on the distribution at <m>t''</m> will be less than the
         average value based on the distribution at <m>t'</m>.
@@ -533,7 +533,7 @@
         at random from the ensemble composed of all the systems
         of the given ensemble in their phases at the time <m>t'</m>, together
         with the same systems in their phases at the time <m>t''</m>, etc. By
-        Theorem VIII of Chapter XI<!-- XREF: ch11, Theorem VIII --> this will give an ensemble in
+        Theorem VIII of <xref ref="ch11" text="custom">Chapter XI</xref> this will give an ensemble in
         which the average index of probability will be less than in
         the given ensemble, except in the case when the distribution
         in the given ensemble is the same at the times <m>t'</m>, <m>t''</m>, etc.

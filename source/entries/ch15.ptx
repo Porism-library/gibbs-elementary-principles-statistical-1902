@@ -264,7 +264,7 @@
         Unless <m>-\Omega</m> has a finite value, our formulae become illusory.
         We have already, in considering petit ensembles canonically
         distributed, found it necessary to exclude cases in which <m>-\psi</m>
-        has not a finite value.<!-- Original: footnote * --><fn xml:id="ch15-fn-chapter-four">See <xref ref="ch4" text="custom">Chapter IV</xref>, page 35.<!-- XREF: ch4, page 35 (PDF 59), the paragraph supposing the multiple integral in equation (92) to have a finite value --></fn> The same exclusion would here
+        has not a finite value.<!-- Original: footnote * --><fn xml:id="ch15-fn-chapter-four">See <xref ref="ch4" text="custom">Chapter IV</xref>, <xref ref="ch4-eq-92" text="custom">page 35</xref>.</fn> The same exclusion would here
         make <m>-\psi</m> finite for any finite values of <m>\nu_1 \ldots \nu_h</m>. This does
         not necessarily make a multiple series of the form <xref ref="ch15-eq-506"/> finite.
         We may observe, however, that if for all values of <m>\nu_1 \ldots \nu_h</m>

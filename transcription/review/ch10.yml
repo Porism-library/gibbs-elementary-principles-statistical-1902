@@ -1,3 +1,49 @@
 entry: ch10
-decisions: []
+decisions:
+  - pdf_page: 145
+    where: 'text after (386)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'd\phi \quad d\log V'
+    corrected: 'd\phi/d\log V'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 147
+    where: 'text before (396)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'becomes <m>\epsilon^{\phi}\, d\epsilon</m>'
+    corrected: 'becomes <m>e^{\phi}\, d\epsilon</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 150
+    where: '(407), second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-\frac{(\epsilon-\epsilon'')}{\omega^2}+\phi}'
+    corrected: 'e^{-\frac{(\epsilon-\epsilon'')^2}{\omega^2}+\phi}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 151
+    where: 'text, p. 127'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'If <m>n \lt 2</m>'
+    corrected: 'If <m>n \gt 2</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 152
+    where: '(417)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{de + \overline{A_1}'
+    corrected: '\frac{d\epsilon + \overline{A_1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 139-152 and reported no findings. The misprints the reviewer confirmed as printed (ϵ^φ dϵ on p. 123, the missing square in (407), 'de' in (417), 'dφ d log V' on p. 121, 'If n < 2' on p. 127, the bare first bar of (400)) are already kept as printed with comments. A read-through of the file found no further error, so nothing was changed."
+corrections: "2026-12-27: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

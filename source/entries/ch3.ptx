@@ -114,11 +114,10 @@
         <m>db</m> is by <xref ref="ch3-eq-73"/> a function of <m>b, \ldots h</m>. It is not indeed a
         known function of these quantities, but since <m>c, \ldots h</m> are regarded as constant in
         the equation, we know that the first member must represent the differential of some
-        function of <m>b, \ldots h</m>, for which we may write <m>b'</m>. We have thus
+        function of <m>b, \ldots h</m>, for which we may write <m>b'</m>. We have thus<fn xml:id="ch3-corrected-1">The original prints <m>d(c_1, \ldots h)</m> in the second denominator, an apparent misprint. The coefficients are those of <xref ref="ch3-eq-77"/>.</fn>
         <!-- Original: (78) -->
-        <!-- As printed: the second denominator has d(c_1, ... h), where (77) has d(c, ... h). -->
         <md xml:id="ch3-eq-78" number="yes">
-            db' = \frac{\dot{r}_2}{\dfrac{d(c, \ldots h)}{d(r_3, \ldots r_{2n})}}\, dr_1 - \frac{\dot{r}_1}{\dfrac{d(c_1, \ldots h)}{d(r_3, \ldots r_{2n})}}\, dr_2,
+            db' = \frac{\dot{r}_2}{\dfrac{d(c, \ldots h)}{d(r_3, \ldots r_{2n})}}\, dr_1 - \frac{\dot{r}_1}{\dfrac{d(c, \ldots h)}{d(r_3, \ldots r_{2n})}}\, dr_2,
         </md>
         which may be integrated by quadratures and gives <m>b'</m> as functions of
         <m>r_1, r_2, \ldots c, \ldots h</m>, and thus as function of <m>r_1, \ldots r_{2n}</m>.
@@ -210,14 +209,13 @@
     <p>
         Now we know by <xref ref="ch3-eq-71"/> that the coefficient of <m>da</m> is a function of
         <m>a, \ldots h</m>. Therefore, as <m>b, \ldots h</m> are regarded as constant in the
-        equation, the first number<!-- As printed: "number" (for "member", as on PDF 52 and 53). -->
+        equation, the first member<fn xml:id="ch3-corrected-2">The original prints <q>number</q>, an apparent typo.</fn>
         represents the differential
         <!-- page 31 (PDF 55) -->
-        of a function of <m>a, \ldots h</m>, which we may denote by <m>a'</m>. We have then
+        of a function of <m>a, \ldots h</m>, which we may denote by <m>a'</m>. We have then<fn xml:id="ch3-corrected-3">The original prints <m>\dot{r}_1'</m>, an apparent misprint. The right-hand side is that of <xref ref="ch3-eq-84"/>, which has no accent.</fn>
         <!-- Original: (85) -->
-        <!-- As printed: the numerator of the second term is \dot{r}_1 with a prime. -->
         <md xml:id="ch3-eq-85" number="yes">
-            da' = \frac{1}{\dfrac{d(b, \ldots h)}{d(r_2, \ldots r_{2n})}}\, dr_1 - \frac{\dot{r}_1'}{\dfrac{d(b, \ldots h)}{d(r_2, \ldots r_{2n})}}\, dt,
+            da' = \frac{1}{\dfrac{d(b, \ldots h)}{d(r_2, \ldots r_{2n})}}\, dr_1 - \frac{\dot{r}_1}{\dfrac{d(b, \ldots h)}{d(r_2, \ldots r_{2n})}}\, dt,
         </md>
         which may be integrated by quadratures. In this case we may say that the principle of
         conservation of extension-in-phase has supplied the <sq>multiplier</sq>

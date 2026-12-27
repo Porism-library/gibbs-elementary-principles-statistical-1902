@@ -126,11 +126,10 @@
         <md xml:id="ch7-eq-192" number="yes">
             \bar{\epsilon}_q = \psi_q - \Theta\, \bar{\eta}_q = \psi_q - \Theta\, \frac{d\psi_q}{d\Theta}.
         </md>
-        The corresponding equation relating to kinetic energy,
+        The corresponding equation relating to kinetic energy,<fn xml:id="ch7-corrected-1">The original prints <m>\eta_p</m> without the sign of average, an apparent misprint. Compare <xref ref="ch7-eq-191"/> and <xref ref="ch7-eq-192"/>.</fn>
         <!-- Original: (193) -->
-        <!-- As printed: \eta_p without the bar of the average, where (191) and (192) have \bar\eta and \bar\eta_q (PDF 94, read at 600 dpi). -->
         <md xml:id="ch7-eq-193" number="yes">
-            \bar{\epsilon}_p = \psi_p - \Theta\, \eta_p = \psi_p - \Theta\, \frac{d\psi_p}{d\Theta}.
+            \bar{\epsilon}_p = \psi_p - \Theta\, \bar{\eta}_p = \psi_p - \Theta\, \frac{d\psi_p}{d\Theta}.
         </md>
         which may be obtained in the same way, may be verified by
         the known relations <xref ref="ch7-eq-186"/>, <xref ref="ch7-eq-187"/>, and <xref ref="ch7-eq-188"/> between the
@@ -192,11 +191,10 @@
         <md xml:id="ch7-eq-201" number="yes">
             \bar{\epsilon}_p = \int\limits_{\text{veloc.}}^{\text{all}}\cdots\int \epsilon_p\, e^{\frac{\psi_p - \epsilon_p}{\Theta}}\, \Delta_p^{\frac{1}{2}}\, dp_1 \ldots dp_n,
         </md>
-        we obtain
+        we obtain<fn xml:id="ch7-corrected-2">The original prints <m>d\epsilon_p</m> without the sign of average, an apparent misprint. Compare <xref ref="ch7-eq-200"/>.</fn>
         <!-- Original: (202) -->
-        <!-- As printed: d\epsilon_p in the first fraction has no bar, where (198) and (200) have d\bar\epsilon and d\bar\epsilon_q (PDF 95, read at 600 dpi). -->
         <md xml:id="ch7-eq-202" number="yes">
-            \overline{\epsilon_p^2} = \bar{\epsilon}_p^2 + \Theta^2\, \frac{d\epsilon_p}{d\Theta} = \left(\psi_p - \Theta\, \frac{d\psi_p}{d\Theta}\right)^2 - \Theta^3\, \frac{d^2\psi_p}{d\Theta^2},
+            \overline{\epsilon_p^2} = \bar{\epsilon}_p^2 + \Theta^2\, \frac{d\bar{\epsilon}_p}{d\Theta} = \left(\psi_p - \Theta\, \frac{d\psi_p}{d\Theta}\right)^2 - \Theta^3\, \frac{d^2\psi_p}{d\Theta^2},
         </md>
         which by <xref ref="ch7-eq-187"/> reduces to
         <!-- Original: (203) -->
@@ -369,7 +367,7 @@
         human observation the effect would be, that in ensembles in
         which <m>\Theta</m> and <m>\bar{\epsilon}_p</m> had certain critical values, <m>\bar{\epsilon}_q</m> would be indeterminate
         within certain limits, viz., the values which would
-        correspond to values of <m>\Theta</m> and <m>\epsilon_p</m><!-- As printed: \epsilon_p without a bar, where the line above has \bar\epsilon_p (PDF 99, read at 600 dpi). --> slightly less and slightly
+        correspond to values of <m>\Theta</m> and <m>\bar{\epsilon}_p</m><fn xml:id="ch7-corrected-3">The original prints <m>\epsilon_p</m> without the sign of average, an apparent misprint. The critical values just spoken of are those of <m>\Theta</m> and <m>\bar{\epsilon}_p</m>.</fn> slightly less and slightly
         greater than the critical values. Such indeterminateness corresponds
         precisely to what we observe in experiments on the
         bodies which nature presents to us.<!-- Original: footnote † -->
@@ -415,11 +413,10 @@
     </p>
     <!-- The line "From (215) we have also" begins at the margin, without an indent. -->
     <p>
-        From <xref ref="ch7-eq-215"/> we have also
+        From <xref ref="ch7-eq-215"/> we have also<fn xml:id="ch7-corrected-4">The original prints the last <m>\epsilon^{h-1}</m> without the sign of average, an apparent misprint. The second member has it twice.</fn>
         <!-- Original: (219) -->
-        <!-- As printed: the last factor \epsilon^{h-1} has no bar (PDF 100, read at 600 dpi). -->
         <md xml:id="ch7-eq-219" number="yes">
-            \overline{\epsilon^h} = \bar{\epsilon}\, \overline{\epsilon^{h-1}} + \Theta^2\, \frac{d\overline{\epsilon^{h-1}}}{d\Theta} = \left(\bar{\epsilon} + \Theta^2\, \frac{d}{d\Theta}\right) \epsilon^{h-1},
+            \overline{\epsilon^h} = \bar{\epsilon}\, \overline{\epsilon^{h-1}} + \Theta^2\, \frac{d\overline{\epsilon^{h-1}}}{d\Theta} = \left(\bar{\epsilon} + \Theta^2\, \frac{d}{d\Theta}\right) \overline{\epsilon^{h-1}},
         </md>
         <!-- Original: (220) -->
         <md xml:id="ch7-eq-220" number="yes">
@@ -455,12 +452,11 @@
         <md xml:id="ch7-eq-224" number="yes">
             \overline{\epsilon_p^h} = \left(\bar{\epsilon}_p + \Theta^2\, \frac{d}{d\Theta}\right) \overline{\epsilon_p^{h-1}}
         </md>
-        reduces to
+        reduces to<fn xml:id="ch7-corrected-5">The original prints <m>{}^2\Theta</m>, an apparent misprint. Compare <xref ref="ch7-eq-224"/>.</fn>
         <!-- Original: (225) -->
-        <!-- As printed: the first bracket has the exponent 2 set before the Theta ({}^2\Theta), where the second has \Theta^2 (PDF 100, read at 600 dpi). -->
         <!-- In \overline{\epsilon_p^{h-1}} the subscript is a broken mark under the epsilon, in the place of the p of (224); read as p. -->
         <md xml:id="ch7-eq-225" number="yes">
-            \overline{\epsilon_p^h} = \left(\frac{n}{2}\, \Theta + {}^2\Theta\, \frac{d}{d\Theta}\right) \overline{\epsilon_p^{h-1}} = \frac{n}{2} \left(\frac{n}{2}\, \Theta + \Theta^2\, \frac{d}{d\Theta}\right)^{h-1} \Theta.
+            \overline{\epsilon_p^h} = \left(\frac{n}{2}\, \Theta + \Theta^2\, \frac{d}{d\Theta}\right) \overline{\epsilon_p^{h-1}} = \frac{n}{2} \left(\frac{n}{2}\, \Theta + \Theta^2\, \frac{d}{d\Theta}\right)^{h-1} \Theta.
         </md>
         <!-- page 77 (PDF 101) -->
         We have therefore
@@ -662,18 +658,17 @@
         <md xml:id="ch7-eq-244" number="yes">
             \overline{(\epsilon - \bar{\epsilon})^2} = - \Theta^3\, \frac{d^2\psi}{d\Theta^2} = \Theta^2\, \frac{d\bar{\epsilon}}{d\Theta}.
         </md>
-        The two last equations give
+        The two last equations give<fn xml:id="ch7-corrected-6">The original prints <m>d\bar{A}</m> without a suffix, an apparent misprint. It follows from the last line of <xref ref="ch7-eq-243"/> and <xref ref="ch7-eq-244"/>.</fn>
         <!-- Original: (245) -->
-        <!-- As printed: d\bar{A} in the fraction has no subscript 1 (PDF 105, read at 600 dpi). -->
         <md xml:id="ch7-eq-245" number="yes">
-            \overline{(A_1 - \bar{A}_1)\, (\epsilon - \bar{\epsilon})} = \frac{d\bar{A}}{d\bar{\epsilon}}\, \overline{(\epsilon - \bar{\epsilon})^2}.
+            \overline{(A_1 - \bar{A}_1)\, (\epsilon - \bar{\epsilon})} = \frac{d\bar{A}_1}{d\bar{\epsilon}}\, \overline{(\epsilon - \bar{\epsilon})^2}.
         </md>
     </p>
     <p>
         If <m>\psi</m> or <m>\bar{\epsilon}</m> is known as function of <m>\Theta</m>, <m>a_1</m>, <m>a_2</m>, etc., <m>\overline{(\epsilon - \bar{\epsilon})^2}</m> may
         be obtained by differentiation as function of the same variables.
         And if <m>\psi</m>, or <m>\bar{A}_1</m>, or <m>\bar{\eta}</m> is known as function of <m>\Theta</m>, <m>a_1</m>, etc.,
-        <m>\overline{(A_1 - A_1)\, (\epsilon - \bar{\epsilon})}</m><!-- As printed: the second A_1 has no bar of its own under the long overline (PDF 105, read at 900 dpi), where (243), (245) and the same expression four lines below have \bar{A}_1. --> may be obtained by differentiation. But
+        <m>\overline{(A_1 - \bar{A}_1)\, (\epsilon - \bar{\epsilon})}</m><fn xml:id="ch7-corrected-7">The original prints a bar over the whole of <m>(A_1 - A_1)</m> besides the long one, an apparent misprint. The quantity is the one in <xref ref="ch7-eq-245"/>.</fn> may be obtained by differentiation. But
         <m>\overline{(A_1 - \bar{A}_1)^2}</m> and <m>\overline{(A_1 - \bar{A}_1)\, (A_2 - \bar{A}_2)}</m> cannot be obtained in any
         similar manner. We have seen that <m>\overline{(\epsilon - \bar{\epsilon})^2}</m> is in general a
         vanishing quantity for very great values of <m>n</m>, which we may
@@ -791,7 +786,7 @@
     <p>
         If we differentiate equation <xref ref="ch7-eq-250"/> with respect to <m>a</m> (which
         may represent any of the external coördinates), and write <m>A</m>
-        for the force <m>- \dfrac{d\epsilon}{dA}</m><!-- As printed: dA, a capital A, in the denominator, where the external coördinate is a (PDF 108). -->, we get
+        for the force <m>- \dfrac{d\epsilon}{da}</m><fn xml:id="ch7-corrected-8">The original prints <m>dA</m>, an apparent misprint. The force is that for the external coördinate <m>a</m>.</fn>, we get
         <md>
             \frac{d\bar{u}}{da} = \int\limits_{\text{phases}}^{\text{all}}\cdots\int \left(\frac{du}{da} + \frac{u}{\Theta}\, \frac{d\psi}{da} + \frac{u}{\Theta}\, A\right) e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n
         </md>

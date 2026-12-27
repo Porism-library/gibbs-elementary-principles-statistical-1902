@@ -7,4 +7,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints a full stop after dq_n' in (51), and the file already ends (51) with a full stop, not a comma."
+  - pdf_page: 46
+    where: 'last lines, text'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'in terms of <m>p_1'''', \ldots q_1''''</m>'
+    corrected: 'in terms of <m>p_1'''', \ldots q_n''''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one finding (the punctuation at the end of display (51)) is rejected: the transcription already has the full stop the page prints. No changes were made to source/entries/ch2.ptx."
+corrections: "2026-12-27: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

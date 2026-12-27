@@ -105,11 +105,10 @@
         <md xml:id="ch9-eq-324" number="yes">
             -\frac{1}{\Theta}\, d\psi + \frac{\psi}{\Theta^2}\, d\Theta = \frac{\bar{\epsilon}}{\Theta^2}\, d\Theta + \overline{\frac{d\phi}{da_1}}\, da_1 + \overline{\frac{d\phi}{da_2}}\, da_2 + \text{etc.},
         </md>
-        or, since<fn xml:id="ch9-reading-1">Equation <xref ref="ch9-eq-325"/> is given as printed, with a plus sign in the numerator, but this appears to be a misprint for a minus sign: <m>\frac{\psi - \bar{\epsilon}}{\Theta} = \bar{\eta}</m>. Equation <xref ref="ch9-eq-331"/>, which is obtained by differentiating it, requires the minus sign.</fn>
+        or, since<fn xml:id="ch9-corrected-1">The original prints <m>\psi + \bar{\epsilon}</m>, an apparent misprint. Equations <xref ref="ch9-eq-326"/> and <xref ref="ch9-eq-331"/> require the minus sign.</fn>
         <!-- Original: (325) -->
-        <!-- As printed, a plus sign in the numerator; a reader's pencil blot covers the top of it. (331) and the definition of \eta imply a minus. Kept as printed. -->
         <md xml:id="ch9-eq-325" number="yes">
-            \frac{\psi + \bar{\epsilon}}{\Theta} = \bar{\eta},
+            \frac{\psi - \bar{\epsilon}}{\Theta} = \bar{\eta},
         </md>
         <!-- Original: (326) -->
         <md xml:id="ch9-eq-326" number="yes">
@@ -304,12 +303,11 @@
         <md xml:id="ch9-eq-345" number="yes">
             \bar{\eta} + \phi_0 = \frac{\psi - \bar{\epsilon}}{\Theta} + \phi_0 = -\tfrac{1}{2} \log \left(2\pi \overline{(\epsilon - \bar{\epsilon})^2}\right) = -\tfrac{1}{2} \log \left(\frac{4\pi}{n} \frac{d\bar{\epsilon}}{d\bar{\epsilon}_p} \bar{\epsilon}_p^2\right)
         </md>
-        approximately. The order of magnitude of <m>\bar{\eta} - \phi_0</m> is therefore
+        approximately. The order of magnitude of <m>\bar{\eta} + \phi_0</m><fn xml:id="ch9-corrected-2">The original prints <m>\bar{\eta} - \phi_0</m>, an apparent misprint. It is the quantity in <xref ref="ch9-eq-345"/>.</fn> is therefore
         that of <m>\log n</m>. This magnitude is mainly constant.
         The order of magnitude of <m>\bar{\eta} + \phi_0 - \frac{1}{2} \log n</m> is that of unity.
         The order of magnitude of <m>\phi_0</m>, and therefore of <m>-\bar{\eta}</m>, is that
         of <m>n</m>.<!-- Original: footnote * on page 106 --><fn xml:id="ch9-fn-4">Compare (289), (314)<!-- XREF: ch8, (289), (314) -->.</fn>
-        <!-- "\bar{\eta} - \phi_0" is printed with a minus (checked at 600 dpi), where (345) has a plus. Kept as printed. -->
     </p>
     <p>
         Equation <xref ref="ch9-eq-338"/> gives for the first approximation
@@ -389,11 +387,10 @@
         <md xml:id="ch9-eq-353" number="yes">
             e^{\phi_0+\eta_0} \int\limits_{\epsilon'}^{\epsilon''} e^{\left[\left(\frac{d^2\eta}{d\epsilon^2}\right)_0 + \left(\frac{d^2\phi}{d\epsilon^2}\right)_0\right] \frac{(\epsilon-\epsilon_0)^2}{2}}\, d\epsilon.
         </md>
-        This gives
+        This gives<fn xml:id="ch9-corrected-3">The original prints <m>d\epsilon_2^{\,2}</m>, an apparent misprint. The derivative is the one in <xref ref="ch9-eq-353"/>.</fn>
         <!-- Original: (354) -->
-        <!-- The first denominator is printed d\epsilon_2^2, with a suffix 2 (checked at 800 dpi). Kept as printed. -->
         <md xml:id="ch9-eq-354" number="yes">
-            \eta_0 + \phi_0 = \tfrac{1}{2} \log \left[\frac{-1}{2\pi} \left(\frac{d^2\eta}{d\epsilon_2^{\,2}}\right)_0 - \frac{1}{2\pi} \left(\frac{d^2\phi}{d\epsilon^2}\right)_0\right],
+            \eta_0 + \phi_0 = \tfrac{1}{2} \log \left[\frac{-1}{2\pi} \left(\frac{d^2\eta}{d\epsilon^2}\right)_0 - \frac{1}{2\pi} \left(\frac{d^2\phi}{d\epsilon^2}\right)_0\right],
         </md>
         and
         <!-- Original: (355) -->
@@ -501,10 +498,9 @@
     </p>
     <p>
         When this condition is fulfilled, the second member of
-        <xref ref="ch9-eq-359"/> will vanish for <m>u = e^{-\phi} V</m>. For, if we set <m>\Theta' = 2\Theta</m>,
-        <!-- The numerator of the last exponent but one is printed \epsilon' (with a prime, checked at 700 dpi), though the next page speaks of this member vanishing for \epsilon = \infty. Kept as printed. -->
+        <xref ref="ch9-eq-359"/> will vanish for <m>u = e^{-\phi} V</m>. For, if we set <m>\Theta' = 2\Theta</m>,<fn xml:id="ch9-corrected-4">The original prints <m>\epsilon'</m> in the last member, an apparent misprint. The factor is carried over from the member before it, and the text goes on to let <m>\epsilon</m> become infinite in it.</fn>
         <md>
-            e^{-\frac{\epsilon}{\Theta}} V = e^{-\frac{\epsilon}{\Theta}} \int\limits_{V=0}^{\epsilon} e^{\phi}\, d\epsilon \leqq e^{-\frac{\epsilon}{\Theta'}} \int\limits_{V=0}^{\epsilon} e^{-\frac{\epsilon}{\Theta'}+\phi}\, d\epsilon \leqq e^{-\frac{\epsilon'}{\Theta'}}\, e^{-\frac{\psi'}{\Theta'}},
+            e^{-\frac{\epsilon}{\Theta}} V = e^{-\frac{\epsilon}{\Theta}} \int\limits_{V=0}^{\epsilon} e^{\phi}\, d\epsilon \leqq e^{-\frac{\epsilon}{\Theta'}} \int\limits_{V=0}^{\epsilon} e^{-\frac{\epsilon}{\Theta'}+\phi}\, d\epsilon \leqq e^{-\frac{\epsilon}{\Theta'}}\, e^{-\frac{\psi'}{\Theta'}},
         </md>
         <!-- page 111 (PDF 135) -->
         where <m>\psi'</m> denotes the value of <m>\psi</m> for the modulus <m>\Theta'</m>. Since
@@ -577,11 +573,10 @@
         </md>
     </p>
     <p>
-        If <m>n \gt 4</m>,
+        If <m>n \gt 4</m>,<fn xml:id="ch9-corrected-5">The original prints the last member with a square, <m>\overline{\left(\frac{d^2\phi}{d\epsilon^2}\right)^2}</m>, an apparent misprint. The case <m>h = 2</m> of <xref ref="ch9-eq-371"/> gives it without the square.</fn>
         <!-- Original: (369), printed "†(369)", the footnote mark standing before the number -->
-        <!-- The last member is printed with the square, -\overline{(d^2\phi/d\epsilon^2)^2} (checked at 700 dpi), where the footnote on page 107 and the case h = 2 below have no square. Kept as printed. -->
         <md xml:id="ch9-eq-369" number="yes">
-            \overline{\left(\frac{d\phi}{d\epsilon} - \frac{1}{\Theta}\right)^2} = \overline{\left(\frac{d\phi}{d\epsilon}\right)^2} - \frac{1}{\Theta^2} = -\overline{\left(\frac{d^2\phi}{d\epsilon^2}\right)^2}.
+            \overline{\left(\frac{d\phi}{d\epsilon} - \frac{1}{\Theta}\right)^2} = \overline{\left(\frac{d\phi}{d\epsilon}\right)^2} - \frac{1}{\Theta^2} = -\overline{\left(\frac{d^2\phi}{d\epsilon^2}\right)}.
         </md>
         <!-- The footnote mark of the next footnote stands before the equation number (369); PreTeXt allows no fn in a display, so the footnote hangs here, after the display. -->
         <!-- Original: footnote † on page 112 --><fn xml:id="ch9-fn-9">Compare equation <xref ref="ch9-eq-350"/>, obtained by an approximative method.</fn>

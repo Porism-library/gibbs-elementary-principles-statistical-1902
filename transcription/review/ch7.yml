@@ -7,4 +7,77 @@ decisions:
     verdict: rejected
     cause: misread
     note: "Zoomed at 300 dpi, the mark over the second A_1 on the left is the same short bar as over A_1 on the right-hand side of (249) and in (248), so \\bar{A}_1 is what is printed. No comment is needed."
+  - pdf_page: 94
+    where: '(193)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Theta\, \eta_p'
+    corrected: '\Theta\, \bar{\eta}_p'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 95
+    where: '(202)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d\epsilon_p}{d\Theta}'
+    corrected: '\frac{d\bar{\epsilon}_p}{d\Theta}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 99
+    where: 'text'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'correspond to values of <m>\Theta</m> and <m>\epsilon_p</m>'
+    corrected: 'correspond to values of <m>\Theta</m> and <m>\bar{\epsilon}_p</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 100
+    where: '(219)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\right) \epsilon^{h-1},'
+    corrected: '\right) \overline{\epsilon^{h-1}},'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 100
+    where: '(225)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '{}^2\Theta'
+    corrected: '\Theta^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 105
+    where: '(245)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d\bar{A}}{d\bar{\epsilon}}'
+    corrected: '\frac{d\bar{A}_1}{d\bar{\epsilon}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 105
+    where: 'text after (245)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overline{(A_1 - A_1)\,'
+    corrected: '\overline{(A_1 - \bar{A}_1)\,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 108
+    where: 'text before (253)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\dfrac{d\epsilon}{dA}'
+    corrected: '\dfrac{d\epsilon}{da}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only finding was a doubtful bar in (249). At 300 dpi it is a clear bar, the same as the other \\bar{A}_1 on the page, so the transcription already matches and the file is unchanged."
+corrections: "2026-12-27: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

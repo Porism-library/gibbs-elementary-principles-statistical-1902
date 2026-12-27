@@ -38,7 +38,7 @@
         of one system are described as entirely similar to one another
         and to <m>\nu</m> of another system, nothing remains on which to base
         <!-- page 188 (PDF 212) -->
-        the indentification of any particular particle of the first system
+        the identification<fn xml:id="ch15-corrected-1">The original prints <q>indentification</q>, an apparent typo.</fn> of any particular particle of the first system
         with any particular particle of the second. And this would
         be true, if the ensemble of systems had a simultaneous
         objective existence. But it hardly applies to the creations
@@ -215,15 +215,15 @@
     <!-- page 192 (PDF 216) -->
     <p>
         The constant <m>\Omega</m> we may regard as determined by the
-        equation
+        equation<fn xml:id="ch15-corrected-2">The original prints <m>\mu_1\nu_1 \ldots \mu_h\nu_h</m> without the last plus sign, an apparent misprint. The exponent is that of <xref ref="ch15-eq-503"/>, where the terms are added.</fn>
         <!-- Original: (504) -->
         <md xml:id="ch15-eq-504" number="yes">
-            N = \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \int\limits_{\text{phases}}^{\text{all}}\cdots\int \frac{N e^{\frac{\Omega+\mu_1\nu_1\ldots\mu_h\nu_h-\epsilon}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}\, dp_1 \ldots dq_n,
+            N = \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \int\limits_{\text{phases}}^{\text{all}}\cdots\int \frac{N e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\epsilon}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}\, dp_1 \ldots dq_n,
         </md>
-        or
+        or<fn xml:id="ch15-corrected-3">The original prints <m>\mu_1\nu_1 \ldots \mu_h\nu_h</m> without the last plus sign, an apparent misprint. The exponent is that of <xref ref="ch15-eq-503"/>, where the terms are added.</fn>
         <!-- Original: (505) -->
         <md xml:id="ch15-eq-505" number="yes">
-            e^{-\frac{\Omega}{\Theta}} = \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \frac{e^{\frac{\mu_1\nu_1\ldots\mu_h\nu_h}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}} \int\limits_{\text{phases}}^{\text{all}}\cdots\int e^{-\frac{\epsilon}{\Theta}}\, dp_1 \ldots dq_n,
+            e^{-\frac{\Omega}{\Theta}} = \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \frac{e^{\frac{\mu_1\nu_1\ldots+\mu_h\nu_h}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}} \int\limits_{\text{phases}}^{\text{all}}\cdots\int e^{-\frac{\epsilon}{\Theta}}\, dp_1 \ldots dq_n,
         </md>
         where the multiple sum indicated by <m>\Sigma_{\nu_1} \ldots \Sigma_{\nu_h}</m> includes all
         terms obtained by giving to each of the symbols <m>\nu_1 \ldots \nu_h</m> all
@@ -233,10 +233,10 @@
         of the system having the specified numbers of particles of the
         various kinds. The multiple integral in the last equation is
         what we have represented by <m>e^{-\frac{\psi}{\Theta}}</m>. See equation (92).<!-- XREF: ch4, (92) --> We
-        may therefore write
+        may therefore write<fn xml:id="ch15-corrected-4">The original prints <m>\mu_1\nu_1 \ldots \mu_h\nu_h</m> without the last plus sign, an apparent misprint. Compare <xref ref="ch15-eq-518"/>, which agrees with this equation.</fn>
         <!-- Original: (506) -->
         <md xml:id="ch15-eq-506" number="yes">
-            e^{-\frac{\Omega}{\Theta}} = \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \frac{e^{\frac{\mu_1\nu_1\ldots\mu_h\nu_h-\psi}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}.
+            e^{-\frac{\Omega}{\Theta}} = \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \frac{e^{\frac{\mu_1\nu_1\ldots+\mu_h\nu_h-\psi}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}.
         </md>
     </p>
     <p>
@@ -272,12 +272,11 @@
         <md xml:id="ch15-eq-507" number="yes">
             -\psi \leqq c_0 + c_1\nu_1, \ldots + c_h\nu_h,
         </md>
-        where <m>c_0</m>, <m>c_1, \ldots c_h</m> are constants or functions of <m>\Theta</m>,
+        where <m>c_0</m>, <m>c_1, \ldots c_h</m> are constants or functions of <m>\Theta</m>,<fn xml:id="ch15-corrected-5">The original prints <m>\mu_h + \nu_h</m> in the third line, an apparent misprint. The lines before and after it have <m>c_h</m>.</fn>
         <md>
             <mrow number="no">e^{-\frac{\Omega}{\Theta}} \amp\leqq \Sigma_{\nu_1} \ldots \Sigma_{\nu_h} \frac{e^{\frac{c_0+(\mu_1+c_1)\nu_1\ldots+(\mu_h+c_h)\nu_h}{\Theta}}}{\underline{|\nu_1} \ldots \underline{|\nu_h}}</mrow>
             <mrow number="no">\textit{i.\ e.,} \qquad e^{-\frac{\Omega}{\Theta}} \amp\leqq e^{\frac{c_0}{\Theta}}\, \Sigma_{\nu_1} \frac{e^{\frac{\mu_1+c_1}{\Theta}\nu_1}}{\underline{|\nu_1}} \ldots \Sigma_{\nu_h} \frac{e^{\frac{\mu_h+c_h}{\Theta}\nu_h}}{\underline{|\nu_h}}</mrow>
-            <!-- The page prints the last exponent of this line as (mu_h + nu_h)/Theta, where the other lines have (mu_h + c_h)/Theta; kept as printed. -->
-            <mrow number="no">\textit{i.\ e.,} \qquad e^{-\frac{\Omega}{\Theta}} \amp\leqq e^{\frac{c_0}{\Theta}}\, e^{e^{\frac{\mu_1+c_1}{\Theta}}} \ldots e^{e^{\frac{\mu_h+\nu_h}{\Theta}}}</mrow>
+            <mrow number="no">\textit{i.\ e.,} \qquad e^{-\frac{\Omega}{\Theta}} \amp\leqq e^{\frac{c_0}{\Theta}}\, e^{e^{\frac{\mu_1+c_1}{\Theta}}} \ldots e^{e^{\frac{\mu_h+c_h}{\Theta}}}</mrow>
             <!-- Original: (508) -->
             <mrow xml:id="ch15-eq-508" number="yes">\textit{i.\ e.,} \qquad -\frac{\Omega}{\Theta} \amp\leqq \frac{c_0}{\Theta} + e^{\frac{\mu_1+c_1}{\Theta}} \ldots + e^{\frac{\mu_h+c_h}{\Theta}}.</mrow>
         </md>
@@ -291,7 +290,7 @@
     </p>
     <p>
         The interest of the ensemble which has been described lies
-        in the fact that it may be in statistical equilbrium, both in
+        in the fact that it may be in statistical equilibrium<fn xml:id="ch15-corrected-6">The original prints <q>equilbrium</q>, an apparent typo.</fn>, both in
         <!-- page 194 (PDF 218) -->
         respect to exchange of energy and exchange of particles, with
         other grand ensembles canonically distributed and having the
@@ -543,10 +542,10 @@
             <mrow xml:id="ch15-eq-524" number="yes">\amp\qquad + \frac{da_1}{\Theta}\, \bar{A}_1 + \frac{da_2}{\Theta}\, \bar{A}_2 + \text{etc.};</mrow>
         </md>
         <!-- page 200 (PDF 224) -->
-        that is,
+        that is,<fn xml:id="ch15-corrected-7">The original prints <m>\mu_1\bar{\nu}_1 \ldots \mu_h\bar{\nu}_h</m> without the last plus sign, an apparent misprint. Equation <xref ref="ch15-eq-526"/> has it.</fn>
         <!-- Original: (525) -->
         <md xml:id="ch15-eq-525" number="yes">
-            d\Omega = \frac{\Omega + \mu_1\bar{\nu}_1 \ldots \mu_h\bar{\nu}_h - \bar{\epsilon}}{\Theta}\, d\Theta - \Sigma\bar{\nu}_1\, d\mu_1 - \Sigma\bar{A}_1\, da_1.
+            d\Omega = \frac{\Omega + \mu_1\bar{\nu}_1 \ldots + \mu_h\bar{\nu}_h - \bar{\epsilon}}{\Theta}\, d\Theta - \Sigma\bar{\nu}_1\, d\mu_1 - \Sigma\bar{A}_1\, da_1.
         </md>
         Since equation <xref ref="ch15-eq-503"/> gives
         <!-- Original: (526) -->
@@ -568,12 +567,12 @@
         <md xml:id="ch15-eq-529" number="yes">
             d\bar{\epsilon} = -\Theta\, d\bar{\mathrm{H}} + \Sigma\mu_1\, d\bar{\nu}_1 - \Sigma\bar{A}_1\, da_1.
         </md>
-        If we set
+        If we set<fn xml:id="ch15-corrected-8">The original prints <m>d\epsilon</m> without the sign of average, in the second equation, an apparent misprint. It is the differential of <xref ref="ch15-eq-530"/>.</fn>
         <md>
             <!-- Original: (530) -->
             <mrow xml:id="ch15-eq-530" number="yes">\Psi \amp= \bar{\epsilon} + \Theta\bar{\mathrm{H}},</mrow>
-            <!-- Original: (531); the page prints d epsilon here without the bar of (528) and (529). -->
-            <mrow xml:id="ch15-eq-531" number="yes">d\Psi \amp= d\epsilon + \Theta\, d\bar{\mathrm{H}} + \bar{\mathrm{H}}\, d\Theta,</mrow>
+            <!-- Original: (531) -->
+            <mrow xml:id="ch15-eq-531" number="yes">d\Psi \amp= d\bar{\epsilon} + \Theta\, d\bar{\mathrm{H}} + \bar{\mathrm{H}}\, d\Theta,</mrow>
         </md>
         we have
         <!-- Original: (532) -->
@@ -650,10 +649,10 @@
         From equation <xref ref="ch15-eq-539"/> we may get an idea of the order of
         magnitude of the divergences of <m>\nu_1</m> from its average value
         in the ensemble, when that average value is great. The
-        equation may be written
-        <!-- Original: (541); the page prints no bar over the numerator here, though (539) and (542) have one. -->
+        equation may be written<fn xml:id="ch15-corrected-9">The original prints <m>(\nu_1 - \bar{\nu}_1)^2</m> without the sign of average, an apparent misprint. It is <xref ref="ch15-eq-539"/> divided by <m>\bar{\nu}_1^2</m>.</fn>
+        <!-- Original: (541) -->
         <md xml:id="ch15-eq-541" number="yes">
-            \frac{(\nu_1 - \bar{\nu}_1)^2}{\bar{\nu}_1^2} = \frac{\Theta}{\bar{\nu}_1^2}\, \frac{d\bar{\nu}_1}{d\mu_1},
+            \frac{\overline{(\nu_1 - \bar{\nu}_1)^2}}{\bar{\nu}_1^2} = \frac{\Theta}{\bar{\nu}_1^2}\, \frac{d\bar{\nu}_1}{d\mu_1},
         </md>
         The second member of this equation will in general be small
         when <m>\bar{\nu}_1</m> is great. Large values are not necessarily excluded,
@@ -767,16 +766,16 @@
         Distinguishing values corresponding to this maximum by
         accents, we have approximately, when <m>\nu_1, \ldots \nu_h</m> are of the
         same order of magnitude as the numbers of molecules in ordinary
-        bodies,
+        bodies,<fn xml:id="ch15-corrected-10">The original prints <m>\psi</m> in the last term of the exponent of <xref ref="ch15-eq-554"/>, an apparent misprint. Compare <xref ref="ch15-eq-553"/>.</fn>
         <md>
             <mrow number="no">\mathrm{H} - \eta_{\text{gen}} \amp= \frac{\Omega + \mu_1\nu_1 \ldots + \mu_h\nu_h - \psi_{\text{gen}}}{\Theta}</mrow>
             <mrow number="no">\amp= \frac{\Omega + \mu_1\nu_1' \ldots + \mu_h\nu_h' - \psi_{\text{gen}}'}{\Theta}</mrow>
             <!-- Original: (553) -->
             <mrow xml:id="ch15-eq-553" number="yes">\amp\qquad - \left(\frac{d^2\psi_{\text{gen}}}{d\nu_1^2}\right)' \frac{(\Delta\nu_1)^2}{2\Theta} - \left(\frac{d^2\psi_{\text{gen}}}{d\nu_1\, d\nu_2}\right)' \frac{\Delta\nu_1\Delta\nu_2}{\Theta} \ldots - \left(\frac{d^2\psi_{\text{gen}}}{d\nu_h^2}\right)' \frac{(\Delta\nu_h)^2}{2\Theta},</mrow>
         </md>
-        <!-- Original: (554); the last term of the exponent is printed d^2 psi / d nu_h^2, without the subscript "gen" of the other terms. -->
+        <!-- Original: (554) -->
         <md xml:id="ch15-eq-554" number="yes">
-            e^{\mathrm{H} - \eta_{\text{gen}}} = e^{C} e^{-\left(\frac{d^2\psi_{\text{gen}}}{d\nu_1^2}\right)' \frac{(\Delta\nu_1)^2}{2\Theta} - \left(\frac{d^2\psi_{\text{gen}}}{d\nu_1\, d\nu_2}\right)' \frac{\Delta\nu_1\Delta\nu_2}{\Theta} \ldots - \left(\frac{d^2\psi}{d\nu_h^2}\right)' \frac{(\Delta\nu_h)^2}{2\Theta}},
+            e^{\mathrm{H} - \eta_{\text{gen}}} = e^{C} e^{-\left(\frac{d^2\psi_{\text{gen}}}{d\nu_1^2}\right)' \frac{(\Delta\nu_1)^2}{2\Theta} - \left(\frac{d^2\psi_{\text{gen}}}{d\nu_1\, d\nu_2}\right)' \frac{\Delta\nu_1\Delta\nu_2}{\Theta} \ldots - \left(\frac{d^2\psi_{\text{gen}}}{d\nu_h^2}\right)' \frac{(\Delta\nu_h)^2}{2\Theta}},
         </md>
         where
         <!-- Original: (555) -->
@@ -788,7 +787,7 @@
         <md xml:id="ch15-eq-556" number="yes">
             \Delta\nu_1 = \nu_1 - \nu_1', \qquad \Delta\nu_2 = \nu_2 - \nu_2', \qquad \text{etc.}
         </md>
-        This is the probability of the system (<m>\nu_1 \ldots \nu_h</m>). The probabilty
+        This is the probability of the system (<m>\nu_1 \ldots \nu_h</m>). The probability<fn xml:id="ch15-corrected-11">The original prints <q>probabilty</q>, an apparent typo.</fn>
         that the values of <m>\nu_1, \ldots \nu_h</m> lie within given limits is
         given by the multiple integral
         <!-- page 205 (PDF 229) -->
@@ -863,9 +862,9 @@
         <md>
             \overline{\mathrm{H}_{\text{gen}}}\big|_{\text{grand}}, \qquad \overline{\eta_{\text{gen}}}\big|_{\text{grand}}, \qquad \overline{\eta_{\text{gen}}}\big|_{\text{petit}}
         </md>
-        are not sensible to human faculties. The difference
+        are not sensible to human faculties. The difference<fn xml:id="ch15-corrected-12">The original prints the second member without <m>\log</m>, an apparent misprint. It follows from <xref ref="ch15-eq-546"/>.</fn>
         <md>
-            \overline{\eta_{\text{gen}}}\big|_{\text{petit}} - \overline{\eta_{\text{spec}}}\big|_{\text{petit}} = \underline{|\nu_1} \ldots \underline{|\nu_h},
+            \overline{\eta_{\text{gen}}}\big|_{\text{petit}} - \overline{\eta_{\text{spec}}}\big|_{\text{petit}} = \log \underline{|\nu_1} \ldots \underline{|\nu_h},
         </md>
         and is therefore constant, so long as the numbers <m>\nu_1, \ldots \nu_h</m>
         are constant. For constant values of these numbers, therefore,

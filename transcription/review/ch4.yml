@@ -1,3 +1,22 @@
 entry: ch4
-decisions: []
+decisions:
+  - pdf_page: 63
+    where: 'text after (100)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the functions <m>\omega_1 + \omega''</m>'
+    corrected: 'the functions <m>\omega_1 + \omega_1''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 63
+    where: 'text after (100)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'little from <m>\epsilon_1 + \epsilon''</m>'
+    corrected: 'little from <m>\epsilon + \epsilon''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for PDF 56-69. A spot check of PDF 63 against the scan agrees with the transcription, including the misprints kept as printed (omega_1 + omega', epsilon_1 + epsilon'). I found no further errors and left source/entries/ch4.ptx unchanged."
+corrections: "2026-12-27: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

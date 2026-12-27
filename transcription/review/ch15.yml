@@ -14,4 +14,113 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "the display already ends with a comma after \\underline{|\\nu_h}"
+  - pdf_page: 212
+    where: 'line 1'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'indentification'
+    corrected: 'identification'
+    note: 'A spelling slip or a wrong word, checked on the full-size photograph.'
+  - pdf_page: 217
+    where: 'last line'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'equilbrium'
+    corrected: 'equilibrium'
+    note: 'A spelling slip or a wrong word, checked on the full-size photograph.'
+  - pdf_page: 228
+    where: 'text before (557)'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'probabilty'
+    corrected: 'probability'
+    note: 'A spelling slip or a wrong word, checked on the full-size photograph.'
+  - pdf_page: 216
+    where: '(504)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'N e^{\frac{\Omega+\mu_1\nu_1\ldots\mu_h\nu_h-\epsilon}{\Theta}}'
+    corrected: 'N e^{\frac{\Omega+\mu_1\nu_1\ldots+\mu_h\nu_h-\epsilon}{\Theta}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 216
+    where: '(505)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{\frac{\mu_1\nu_1\ldots\mu_h\nu_h}{\Theta}}'
+    corrected: 'e^{\frac{\mu_1\nu_1\ldots+\mu_h\nu_h}{\Theta}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 216
+    where: '(506)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{\frac{\mu_1\nu_1\ldots\mu_h\nu_h-\psi}{\Theta}}'
+    corrected: 'e^{\frac{\mu_1\nu_1\ldots+\mu_h\nu_h-\psi}{\Theta}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 217
+    where: '(508), third line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{e^{\frac{\mu_h+\nu_h}{\Theta}}}'
+    corrected: 'e^{e^{\frac{\mu_h+c_h}{\Theta}}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 224
+    where: '(525)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\ldots \mu_h\bar{\nu}_h - \bar{\epsilon}}{\Theta}\, d\Theta'
+    corrected: '\ldots + \mu_h\bar{\nu}_h - \bar{\epsilon}}{\Theta}\, d\Theta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 224
+    where: '(531)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'd\Psi \amp= d\epsilon +'
+    corrected: 'd\Psi \amp= d\bar{\epsilon} +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 226
+    where: '(541)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{(\nu_1 - \bar{\nu}_1)^2}{\bar{\nu}_1^2} ='
+    corrected: '\frac{\overline{(\nu_1 - \bar{\nu}_1)^2}}{\bar{\nu}_1^2} ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 228
+    where: '(554)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(\frac{d^2\psi}{d\nu_h^2}\right)'
+    corrected: '\left(\frac{d^2\psi_{\text{gen}}}{d\nu_h^2}\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 230
+    where: 'the display after "The difference"'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\big|_{\text{petit}} = \underline{|\nu_1} \ldots'
+    corrected: '\big|_{\text{petit}} = \log \underline{|\nu_1} \ldots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two minor findings: the en dash in the footnote's page range on PDF 229 is fixed; the comma said to be missing at the end of the display on PDF 230 is already in the file."
+corrections: "2026-12-27: 12 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

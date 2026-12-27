@@ -1,0 +1,17 @@
+entry: ch9
+decisions:
+  - pdf_page: 126
+    where: "page 102, display (325), sign in the numerator"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "The archive's full-size photograph (zoom p126-eq325-sign-photo) shows a printed '+': a solid black vertical stroke crosses the bar, with arms above and below about as long as those of the '+' signs in (324) (zooms p126-eq324-plus2-photo, p126-eq324-plus-etc-photo). The two minus signs in (326) are bare bars (zoom p126-eq326-minus-photo). The pencil blot is grey and lies above the sign, with a pencil scribble to its right; it does not make the vertical. The entry keeps '+' as printed, with its misprint comment, which now describes the blot correctly. The mathematics ((324)→(326), (331), η = (ψ − ε)/Θ) needs a minus, so this is a printed misprint, kept by the convention. READING 1 and its reader note are removed."
+  - pdf_page: 130
+    where: "page 106, unnumbered display after 'Now it has been proved in Chapter VII that'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The display already ends with the full stop after \\bar{\\epsilon}_p^2, as the page shows."
+summary: "Both findings are rejected. The full stop on page 106 is already in the file. On page 102 the full-size photograph shows a clearly printed '+' in (325), a misprint for '−', which the entry keeps as printed with a comment. The reader note there has been removed."

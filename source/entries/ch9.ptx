@@ -105,9 +105,9 @@
         <md xml:id="ch9-eq-324" number="yes">
             -\frac{1}{\Theta}\, d\psi + \frac{\psi}{\Theta^2}\, d\Theta = \frac{\bar{\epsilon}}{\Theta^2}\, d\Theta + \overline{\frac{d\phi}{da_1}}\, da_1 + \overline{\frac{d\phi}{da_2}}\, da_2 + \text{etc.},
         </md>
-        or, since
+        or, since<fn xml:id="ch9-reading-1">Equation <xref ref="ch9-eq-325"/> is given as printed, with a plus sign in the numerator, but this appears to be a misprint for a minus sign: <m>\frac{\psi - \bar{\epsilon}}{\Theta} = \bar{\eta}</m>. Equation <xref ref="ch9-eq-331"/>, which is obtained by differentiating it, requires the minus sign.</fn>
         <!-- Original: (325) -->
-        <!-- As printed, a plus sign in the numerator (clear in the archive's full-size photograph; a reader's pencil blot lies just above it). (331) and the definition of \eta imply a minus. Kept as printed. -->
+        <!-- As printed, a plus sign in the numerator; a reader's pencil blot covers the top of it. (331) and the definition of \eta imply a minus. Kept as printed. -->
         <md xml:id="ch9-eq-325" number="yes">
             \frac{\psi + \bar{\epsilon}}{\Theta} = \bar{\eta},
         </md>

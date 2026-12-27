@@ -1,8 +1,546 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VI. Extension in configuration and extension in velocity -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The heading is printed in capitals: "CHAPTER VI. / EXTENSION IN CONFIGURATION AND EXTENSION IN VELOCITY." -->
     <title>Extension in configuration and extension in velocity</title>
+
+    <!-- page 57 (PDF 81) -->
     <p>
-        Not yet transcribed (printed pages 57-67).
+        The formulae relating to canonical ensembles in the closing
+        paragraphs of the last chapter suggest certain general notions
+        and principles, which we shall consider in this chapter, and
+        which are not at all limited in their application to the canonical
+        law of distribution.<!-- Original: footnote * --><fn>These notions and principles are in fact such as a more logical arrangement of the subject would place in connection with those of <xref ref="ch1" text="custom">Chapter I</xref>., to which they are closely related. The strict requirements of logical order have been sacrificed to the natural development of the subject, and very elementary notions have been left until they have presented themselves in the study of the leading problems.</fn>
+    </p>
+
+    <p>
+        We have seen in <xref ref="ch4" text="custom">Chapter IV</xref>. that the nature of the distribution
+        which we have called canonical is independent of the
+        system of coördinates by which it is described, being determined
+        entirely by the modulus. It follows that the value
+        represented by the multiple integral (142)<!-- XREF: ch5, (142) -->, which is the fractional
+        part of the ensemble which lies within certain limiting
+        configurations, is independent of the system of coördinates,
+        being determined entirely by the limiting configurations with
+        the modulus. Now <m>\psi</m>, as we have already seen, represents
+        a value which is independent of the system of coördinates
+        by which it is defined. The same is evidently true of
+        <m>\psi_p</m> by equation (140)<!-- XREF: ch5, (140) -->, and therefore, by (141)<!-- XREF: ch5, (141) -->, of <m>\psi_q</m>.
+        Hence the exponential factor in the multiple integral (142)<!-- XREF: ch5, (142) -->
+        represents a value which is independent of the system of
+        coördinates. It follows that the value of a multiple integral
+        of the form
+        <!-- Original: (148) -->
+        <md xml:id="ch6-eq-148" number="yes">
+            \int\ldots\int \Delta_{\dot q}^{\frac{1}{2}}\, dq_1 \ldots dq_n
+        </md>
+        <!-- page 58 (PDF 82) -->
+        is independent of the system of coördinates which is employed
+        for its evaluation, as will appear at once, if we suppose the
+        multiple integral to be broken up into parts so small that
+        the exponential factor may be regarded as constant in each.
+    </p>
+
+    <p>
+        In the same way the formulae (144)<!-- XREF: ch5, (144) --> and (145)<!-- XREF: ch5, (145) --> which express
+        the probability that a system (in a canonical ensemble) of given
+        configuration will fall within certain limits of velocity, show
+        that multiple integrals of the form
+        <!-- Original: (149) -->
+        <md xml:id="ch6-eq-149" number="yes">
+            \int\ldots\int \Delta_p^{\frac{1}{2}}\, dp_1 \ldots dp_n
+        </md>
+        or
+        <!-- Original: (150) -->
+        <md xml:id="ch6-eq-150" number="yes">
+            \int\ldots\int \Delta_{\dot q}^{\frac{1}{2}}\, d\dot q_1 \ldots d\dot q_n
+        </md>
+        relating to velocities possible for a given configuration, when
+        the limits are formed by given velocities, have values independent
+        of the system of coördinates employed.
+    </p>
+
+    <p>
+        These relations may easily be verified directly. It has already
+        been proved that
+        <!-- The middle numerator has no comma, as printed. -->
+        <md>
+            \frac{d(P_1, \ldots P_n)}{d(p_1, \ldots p_n)} = \frac{d(\dot q_1 \ldots \dot q_n)}{d(\dot Q_1, \ldots \dot Q_n)} = \frac{d(q_1, \ldots q_n)}{d(Q_1, \ldots Q_n)}
+        </md>
+        where <m>q_1, \ldots q_n, p_1, \ldots p_n</m> and <m>Q_1, \ldots Q_n, P_1, \ldots P_n</m> are two
+        systems of coördinates and momenta.<!-- Original: footnote * --><fn>See equation (29)<!-- XREF: ch1, (29) -->.</fn> It follows that
+        <!-- "dQ_1 . . dQ_n" in the second line is printed with two dots.  The last line opens a -->
+        <!-- parenthesis that is never closed and has no exponent 1/2: as printed (PDF 82). -->
+        <md>
+            <mrow>\int\ldots\int \left(\frac{d(p_1, \ldots p_n)}{d(\dot q_1, \ldots \dot q_n)}\right)^{\frac{1}{2}} dq_1 \ldots dq_n</mrow>
+            <mrow>= \int\ldots\int \left(\frac{d(p_1, \ldots p_n)}{d(\dot q_1, \ldots \dot q_n)}\right)^{\frac{1}{2}} \frac{d(q_1, \ldots q_n)}{d(Q_1, \ldots Q_n)}\, dQ_1 \,.\,.\, dQ_n</mrow>
+            <mrow>= \int\ldots\int \left(\frac{d(p_1, \ldots p_n)}{d(\dot q_1, \ldots \dot q_n)}\right)^{\frac{1}{2}} \left(\frac{d(P_1, \ldots P_n)}{d(p_1, \ldots p_n)}\right)^{\frac{1}{2}} \left(\frac{d(\dot q_1, \ldots \dot q_n)}{d(\dot Q_1, \ldots \dot Q_n)}\right)^{\frac{1}{2}} dQ_1 \ldots dQ_n</mrow>
+            <mrow>= \int\ldots\int \biggl(\frac{d(P_1, \ldots P_n)}{d(\dot Q_1, \ldots \dot Q_n)}\, dQ_1 \ldots dQ_n,</mrow>
+        </md>
+        <!-- page 59 (PDF 83) -->
+        and
+        <!-- "dP_1 . . dP_n" in the first line is printed with two dots (PDF 83). -->
+        <md>
+            <mrow>\int\ldots\int \left(\frac{d(\dot Q_1, \ldots \dot Q_n)}{d(P_1, \ldots P_n)}\right)^{\frac{1}{2}} dP_1 \,.\,.\, dP_n</mrow>
+            <mrow>= \int\ldots\int \left(\frac{d(\dot Q_1, \ldots \dot Q_n)}{d(P_1, \ldots P_n)}\right)^{\frac{1}{2}} \frac{d(P_1, \ldots P_n)}{d(p_1, \ldots p_n)}\, dp_1 \ldots dp_n</mrow>
+            <mrow>= \int\ldots\int \left(\frac{d(\dot Q_1, \ldots \dot Q_n)}{d(P_1, \ldots P_n)}\right)^{\frac{1}{2}} \left(\frac{d(P_1, \ldots P_n)}{d(p_1, \ldots p_n)}\right)^{\frac{1}{2}} \left(\frac{d(\dot q_1, \ldots \dot q_n)}{d(\dot Q_1, \ldots \dot Q_n)}\right)^{\frac{1}{2}} dp_1 \ldots dp_n</mrow>
+            <mrow>= \int\ldots\int \left(\frac{d(\dot q_1, \ldots \dot q_n)}{d(p_1, \ldots p_n)}\right)^{\frac{1}{2}} dp_1 \ldots dp_n.</mrow>
+        </md>
+    </p>
+
+    <p>
+        The multiple integral
+        <!-- Original: (151) -->
+        <md xml:id="ch6-eq-151" number="yes">
+            \int\ldots\int dp_1 \ldots dp_n\, dq_1 \ldots dq_n,
+        </md>
+        which may also be written
+        <!-- Original: (152) -->
+        <md xml:id="ch6-eq-152" number="yes">
+            \int\ldots\int \Delta_{\dot q}\, d\dot q_1 \ldots d\dot q_n\, dq_1 \ldots dq_n,
+        </md>
+        and which, when taken within any given limits of phase, has
+        been shown to have a value independent of the coördinates
+        employed, expresses what we have called an <em>extension-in-phase</em>.<!-- Original: footnote * --><fn>See <xref ref="ch1" text="custom">Chapter I</xref>, p. 10<!-- XREF: ch1, page 10 (PDF 34), where extension-in-phase is defined -->.</fn>
+        In like manner we may say that the multiple integral
+        <xref ref="ch6-eq-148"/> expresses an <em>extension-in-configuration</em>, and that the
+        multiple integrals <xref ref="ch6-eq-149"/> and <xref ref="ch6-eq-150"/> express an <em>extension-in-velocity</em>.
+        We have called
+        <!-- Original: (153) -->
+        <md xml:id="ch6-eq-153" number="yes">
+            dp_1 \ldots dp_n\, dq_1 \ldots dq_n,
+        </md>
+        which is equivalent to
+        <!-- Original: (154) -->
+        <md xml:id="ch6-eq-154" number="yes">
+            \Delta_{\dot q}\, d\dot q_1 \ldots d\dot q_n\, dq_1 \ldots dq_n,
+        </md>
+        an element of extension-in-phase. We may call
+        <!-- Original: (155) -->
+        <md xml:id="ch6-eq-155" number="yes">
+            \Delta_{\dot q}^{\frac{1}{2}}\, dq_1 \ldots dq_n
+        </md>
+        an element of extension-in-configuration, and
+        <!-- Original: (156) -->
+        <md xml:id="ch6-eq-156" number="yes">
+            \Delta_p^{\frac{1}{2}}\, dp_1 \ldots dp_n,
+        </md>
+        <!-- page 60 (PDF 84) -->
+        or its equivalent
+        <!-- Original: (157) -->
+        <md xml:id="ch6-eq-157" number="yes">
+            \Delta_{\dot q}^{\frac{1}{2}}\, d\dot q_1 \ldots d\dot q_n,
+        </md>
+        an element of extension-in-velocity.
+    </p>
+
+    <p>
+        An extension-in-phase may always be regarded as an integral
+        of elementary extensions-in-configuration multiplied each by
+        an extension-in-velocity. This is evident from the formulae
+        <xref ref="ch6-eq-151"/> and <xref ref="ch6-eq-152"/> which express an extension-in-phase, if we
+        imagine the integrations relative to velocity to be first carried
+        out.
+    </p>
+
+    <p>
+        The product of the two expressions for an element of
+        extension-in-velocity <xref ref="ch6-eq-149"/> and <xref ref="ch6-eq-150"/> is evidently of the same
+        dimensions as the product
+        <md>
+            p_1 \ldots p_n\, \dot q_1 \ldots \dot q_n
+        </md>
+        that is, as the <m>n</m>th power of energy, since every product of the
+        form <m>p_1 \dot q_1</m> has the dimensions of energy. Therefore an extension-in-velocity
+        has the dimensions of the square root of the
+        <m>n</m>th power of energy. Again we see by <xref ref="ch6-eq-155"/> and <xref ref="ch6-eq-156"/> that
+        the product of an extension-in-configuration and an extension-in-velocity
+        have the dimensions of the <m>n</m>th power of energy
+        multiplied by the <m>n</m>th power of time. Therefore an extension-in-configuration
+        has the dimensions of the <m>n</m>th power of time
+        multiplied by the square root of the <m>n</m>th power of energy.
+    </p>
+
+    <p>
+        To the notion of extension-in-configuration there attach
+        themselves certain other notions analogous to those which have
+        presented themselves in connection with the notion of extension-in-phase.
+        The number of systems of any ensemble
+        (whether distributed canonically or in any other manner)
+        which are contained in an element of extension-in-configuration,
+        divided by the numerical value of that element, may be
+        called the <em>density-in-configuration</em>. That is, if a certain configuration
+        is specified by the coördinates <m>q_1 \ldots q_n</m>, and the
+        number of systems of which the coördinates fall between the
+        limits <m>q_1</m> and <m>q_1 + dq_1, \ldots q_n</m> and <m>q_n + dq_n</m> is expressed by
+        <!-- Original: (158) -->
+        <md xml:id="ch6-eq-158" number="yes">
+            D_q \Delta_{\dot q}^{\frac{1}{2}}\, dq_1 \ldots dq_n,
+        </md>
+        <!-- page 61 (PDF 85) -->
+        <m>D_q</m> will be the density-in-configuration. And if we set
+        <!-- Original: (159) -->
+        <md xml:id="ch6-eq-159" number="yes">
+            e^{\eta_q} = \frac{D_q}{N},
+        </md>
+        where <m>N</m> denotes, as usual, the total number of systems in the
+        ensemble, the probability that an unspecified system of the
+        ensemble will fall within the given limits of configuration, is
+        expressed by
+        <!-- Original: (160) -->
+        <md xml:id="ch6-eq-160" number="yes">
+            e^{\eta_q} \Delta_{\dot q}^{\frac{1}{2}}\, dq_1 \ldots dq_n.
+        </md>
+        We may call <m>e^{\eta_q}</m> the <em>coefficient of probability of the configuration</em>,
+        and <m>\eta_q</m> the <em>index of probability of the configuration</em>.
+    </p>
+
+    <p>
+        The fractional part of the whole number of systems which
+        are within any given limits of configuration will be expressed
+        by the multiple integral
+        <!-- Original: (161) -->
+        <md xml:id="ch6-eq-161" number="yes">
+            \int\ldots\int e^{\eta_q} \Delta_{\dot q}^{\frac{1}{2}}\, dq_1 \ldots dq_n.
+        </md>
+        The value of this integral (taken within any given configurations)
+        is therefore independent of the system of coördinates
+        which is used. Since the same has been proved of the same
+        integral without the factor <m>e^{\eta_q}</m>, it follows that the values of
+        <m>\eta_q</m> and <m>D_q</m> for a given configuration in a given ensemble are
+        independent of the system of coördinates which is used.
+    </p>
+
+    <p>
+        The notion of extension-in-velocity relates to systems having
+        the same configuration.<!-- Original: footnote * --><fn>Except in some simple cases, such as a system of material points, we cannot compare velocities in one configuration with velocities in another, and speak of their identity or difference except in a sense entirely artificial. We may indeed say that we call the velocities in one configuration the same as those in another when the quantities <m>\dot q_1, \ldots \dot q_n</m> have the same values in the two cases. But this signifies nothing until the system of coördinates has been defined. We might identify the velocities in the two cases which make the quantities <m>p_1, \ldots p_n</m> the same in each. This again would signify nothing independently of the system of coördinates employed.</fn>
+        If an ensemble is distributed
+        both in configuration and in velocity, we may confine our
+        attention to those systems which are contained within certain
+        infinitesimal limits of configuration, and compare the whole
+        number of such systems with those which are also contained
+        <!-- page 62 (PDF 86) -->
+        within certain infinitesimal limits of velocity. The second
+        of these numbers divided by the first expresses the probability
+        that a system which is only specified as falling within the infinitesimal
+        limits of configuration shall also fall within the
+        infinitesimal limits of velocity. If the limits with respect to
+        velocity are expressed by the condition that the momenta
+        shall fall between the limits <m>p_1</m> and <m>p_1 + dp_1, \ldots p_n</m> and
+        <m>p_n + dp_n</m>, the extension-in-velocity within those limits will be
+        <md>
+            \Delta_p^{\frac{1}{2}}\, dp_1 \ldots dp_n,
+        </md>
+        and we may express the probability in question by
+        <!-- Original: (162) -->
+        <md xml:id="ch6-eq-162" number="yes">
+            e^{\eta_p} \Delta_p^{\frac{1}{2}}\, dp_1 \ldots dp_n.
+        </md>
+        This may be regarded as defining <m>\eta_p</m>.
+    </p>
+
+    <p>
+        The probability that a system which is only specified as
+        having a configuration within certain infinitesimal limits shall
+        also fall within any given limits of velocity will be expressed
+        by the multiple integral
+        <!-- Original: (163) -->
+        <md xml:id="ch6-eq-163" number="yes">
+            \int\ldots\int e^{\eta_p} \Delta_p^{\frac{1}{2}}\, dp_1 \ldots dp_n,
+        </md>
+        or its equivalent
+        <!-- Original: (164).  The exponent 1/2 is printed before the subscript (Delta^{1/2}_{q dot}). -->
+        <md xml:id="ch6-eq-164" number="yes">
+            \int\ldots\int e^{\eta_p} \Delta_{\dot q}^{\frac{1}{2}}\, d\dot q_1 \ldots d\dot q_n,
+        </md>
+        taken within the given limits.
+    </p>
+
+    <p>
+        It follows that the probability that the system will fall
+        within the limits of velocity, <m>\dot q_1</m> and <m>\dot q_1 + d\dot q_1, \ldots \dot q_n</m> and
+        <m>\dot q_n + d\dot q_n</m> is expressed by
+        <!-- Original: (165) -->
+        <md xml:id="ch6-eq-165" number="yes">
+            e^{\eta_p} \Delta_{\dot q}^{\frac{1}{2}}\, d\dot q_1 \ldots d\dot q_n.
+        </md>
+    </p>
+
+    <p>
+        The value of the integrals <xref ref="ch6-eq-163"/>, <xref ref="ch6-eq-164"/> is independent of
+        the system of coördinates and momenta which is used, as is
+        also the value of the same integrals without the factor
+        <m>e^{\eta_p}</m>; therefore the value of <m>\eta_p</m> must be independent of the
+        system of coördinates and momenta. We may call <m>e^{\eta_p}</m> the
+        <em>coefficient of probability of velocity</em>, and <m>\eta_p</m> the <em>index of probability
+        of velocity</em>.
+    </p>
+
+    <!-- page 63 (PDF 87) -->
+    <p>
+        Comparing <xref ref="ch6-eq-160"/> and <xref ref="ch6-eq-162"/> with (40)<!-- XREF: ch1, (40) -->, we get
+        <!-- Original: (166) -->
+        <md xml:id="ch6-eq-166" number="yes">
+            e^{\eta_q} e^{\eta_p} = P = e^{\eta}
+        </md>
+        or
+        <!-- Original: (167) -->
+        <md xml:id="ch6-eq-167" number="yes">
+            \eta_q + \eta_p = \eta.
+        </md>
+        That is: the product of the coefficients of probability of configuration
+        and of velocity is equal to the coefficient of probability
+        of phase; the sum of the indices of probability of
+        configuration and of velocity is equal to the index of
+        probability of phase.
+    </p>
+
+    <p>
+        It is evident that <m>e^{\eta_q}</m> and <m>e^{\eta_p}</m> have the dimensions of the
+        reciprocals of extension-in-configuration and extension-in-velocity
+        respectively, <em>i. e.</em>, the dimensions of <m>t^{-n} \epsilon^{-\frac{n}{2}}</m> and <m>\epsilon^{-\frac{n}{2}}</m>,
+        where <m>t</m> represent any time, and <m>\epsilon</m> any energy. If, therefore,
+        the unit of time is multiplied by <m>c_t</m>, and the unit of energy by
+        <m>c_\epsilon</m>, every <m>\eta_q</m> will be increased by the addition of
+        <!-- Original: (168) -->
+        <md xml:id="ch6-eq-168" number="yes">
+            n \log c_t + \tfrac{1}{2} n \log c_\epsilon,
+        </md>
+        and every <m>\eta_p</m> by the addition of
+        <!-- Original: (169).  The footnote mark * is printed inside the display, after the full stop; -->
+        <!-- PreTeXt allows no footnote in mathematics, so the note hangs on the end of the display. -->
+        <md xml:id="ch6-eq-169" number="yes">
+            \tfrac{1}{2} n \log c_\epsilon.
+        </md><!-- Original: footnote * --><fn>Compare (47)<!-- XREF: ch1, (47) --> in <xref ref="ch1" text="custom">Chapter I</xref>.</fn>
+    </p>
+
+    <p>
+        It should be observed that the quantities which have been
+        called <em>extension-in-configuration</em> and <em>extension-in-velocity</em> are
+        not, as the terms might seem to imply, purely geometrical or
+        kinematical conceptions. To express their nature more fully,
+        they might appropriately have been called, respectively, <em>the
+        dynamical measure of the extension in configuration</em>, and the
+        <em>dynamical measure of the extension in velocity</em>. They depend
+        upon the masses, although not upon the forces of the
+        system. In the simple case of material points, where each
+        point is limited to a given space, the extension-in-configuration
+        is the product of the volumes within which the several points
+        are confined (these may be the same or different), multiplied
+        by the square root of the cube of the product of the masses of
+        the several points. The extension-in-velocity for such systems
+        is most easily defined as the extension-in-configuration of
+        systems which have moved from the same configuration for
+        the unit of time with the given velocities.
+    </p>
+
+    <!-- page 64 (PDF 88) -->
+    <p>
+        In the general case, the notions of extension-in-configuration
+        and extension-in-velocity may be connected as follows.
+    </p>
+
+    <!-- The statement below is set as an ordinary roman paragraph with no heading, although -->
+    <!-- the next paragraph calls it "this theorem"; kept a paragraph (see notes). -->
+    <p xml:id="ch6-theorem-velocity-configuration">
+        If an ensemble of similar systems of <m>n</m> degrees of freedom
+        have the same configuration at a given instant, but are distributed
+        throughout any finite extension-in-velocity, the same
+        ensemble after an infinitesimal interval of time <m>\delta t</m> will be
+        distributed throughout an extension in configuration equal to
+        its original extension-in-velocity multiplied by <m>\delta t^n</m>.
+    </p>
+
+    <p>
+        In demonstrating this theorem, we shall write <m>q_1', \ldots q_n'</m> for
+        the initial values of the coördinates. The final values will
+        evidently be connected with the initial by the equations
+        <!-- Original: (170) -->
+        <md xml:id="ch6-eq-170" number="yes">
+            q_1 - q_1' = \dot q_1 \delta t, \ldots q_n - q_n' = \dot q_n \delta t.
+        </md>
+        Now the original extension-in-velocity is by definition represented
+        by the integral
+        <!-- Original: (171) -->
+        <md xml:id="ch6-eq-171" number="yes">
+            \int\ldots\int \Delta_{\dot q}^{\frac{1}{2}}\, d\dot q_1 \ldots d\dot q_n,
+        </md>
+        where the limits may be expressed by an equation of the form
+        <!-- Original: (172) -->
+        <md xml:id="ch6-eq-172" number="yes">
+            F(\dot q_1, \ldots \dot q_n) = 0.
+        </md>
+        The same integral multiplied by the constant <m>\delta t^n</m> may be
+        written
+        <!-- Original: (173) -->
+        <md xml:id="ch6-eq-173" number="yes">
+            \int\ldots\int \Delta_{\dot q}^{\frac{1}{2}}\, d(\dot q_1 \delta t), \ldots d(\dot q_n \delta t),
+        </md>
+        and the limits may be written
+        <!-- Original: (174) -->
+        <md xml:id="ch6-eq-174" number="yes">
+            F(\dot q_1 \ldots \dot q_n) = f(\dot q_1 \delta t, \ldots \dot q_n \delta t) = 0.
+        </md>
+        (It will be observed that <m>\delta t</m> as well as <m>\Delta_{\dot q}</m> is constant in the
+        integrations.) Now this integral is identically equal to
+        <!-- Original: (175).  As printed: Delta_q without the dot over q, and d(q_n ... q_n') -->
+        <!-- with dots where d(q_n - q_n') is meant (PDF 88). -->
+        <md xml:id="ch6-eq-175" number="yes">
+            \int\ldots\int \Delta_q^{\frac{1}{2}}\, d(q_1 - q_1') \ldots d(q_n \ldots q_n'),
+        </md>
+        or its equivalent
+        <!-- Original: (176) -->
+        <md xml:id="ch6-eq-176" number="yes">
+            \int\ldots\int \Delta_{\dot q}^{\frac{1}{2}}\, dq_1 \ldots dq_n,
+        </md>
+        with limits expressed by the equation
+        <!-- Original: (177) -->
+        <md xml:id="ch6-eq-177" number="yes">
+            f(q_1 - q_1', \ldots q_n - q_n') = 0.
+        </md>
+        <!-- page 65 (PDF 89) -->
+        But the systems which initially had velocities satisfying the
+        equation <xref ref="ch6-eq-172"/> will after the interval <m>\delta t</m> have configurations
+        satisfying equation <xref ref="ch6-eq-177"/>. Therefore the extension-in-configuration
+        represented by the last integral is that which
+        belongs to the systems which originally had the extension-in-velocity
+        represented by the integral <xref ref="ch6-eq-171"/>.
+    </p>
+
+    <p>
+        Since the quantities which we have called extensions-in-phase,
+        extensions-in-configuration, and extensions-in-velocity
+        are independent of the nature of the system of coördinates
+        used in their definitions, it is natural to seek definitions which
+        shall be independent of the use of any coördinates. It will be
+        sufficient to give the following definitions without formal proof
+        of their equivalence with those given above, since they are
+        less convenient for use than those founded on systems of coördinates,
+        and since we shall in fact have no occasion to use
+        them.
+    </p>
+
+    <p>
+        We commence with the definition of extension-in-velocity.
+        We may imagine <m>n</m> independent velocities, <m>V_1, \ldots V_n</m> of which a
+        system in a given configuration is capable. We may conceive
+        of the system as having a certain velocity <m>V_0</m> combined with a
+        part of each of these velocities <m>V_1 \ldots V_n</m>. By a part of <m>V_1</m> is
+        meant a velocity of the same nature as <m>V_1</m> but in amount being
+        anything between zero and <m>V_1</m>. Now all the velocities which
+        may be thus described may be regarded as forming or lying in
+        a certain extension of which we desire a measure. The case
+        is greatly simplified if we suppose that certain relations exist
+        between the velocities <m>V_1, \ldots V_n</m>, viz: that the kinetic energy
+        due to any two of these velocities combined is the sum of the
+        kinetic energies due to the velocities separately. In this case
+        the extension-in-motion is the square root of the product of
+        the doubled kinetic energies due to the <m>n</m> velocities <m>V_1, \ldots V_n</m>
+        taken separately.
+    </p>
+
+    <p>
+        The more general case may be reduced to this simpler case
+        as follows. The velocity <m>V_2</m> may always be regarded as
+        composed of two velocities <m>V_2'</m> and <m>V_2''</m>, of which <m>V_2'</m> is of
+        the same nature as <m>V_1</m>, (it may be more or less in amount, or
+        opposite in sign,) while <m>V_2''</m> satisfies the relation that the
+        <!-- page 66 (PDF 90) -->
+        kinetic energy due to <m>V_1</m> and <m>V_2''</m> combined is the sum of the
+        kinetic energies due to these velocities taken separately. And
+        the velocity <m>V_3</m> may be regarded as compounded of three,
+        <m>V_3'</m>, <m>V_3''</m>, <m>V_3'''</m>, of which <m>V_3'</m> is of the same nature as <m>V_1</m>, <m>V_3''</m>
+        of the same nature as <m>V_2''</m>, while <m>V_3'''</m> satisfies the relations
+        that if combined either with <m>V_1</m> or <m>V_2''</m> the kinetic energy of
+        the combined velocities is the sum of the kinetic energies of
+        the velocities taken separately. When all the velocities
+        <m>V_2, \ldots V_n</m> have been thus decomposed, the square root of the
+        product of the doubled kinetic energies of the several velocities
+        <m>V_1</m>, <m>V_2''</m>, <m>V_3'''</m>, etc., will be the value of the extension-in-velocity
+        which is sought.
+    </p>
+
+    <p>
+        This method of evaluation of the extension-in-velocity which
+        we are considering is perhaps the most simple and natural, but
+        the result may be expressed in a more symmetrical form. Let
+        us write <m>\epsilon_{12}</m> for the kinetic energy of the velocities <m>V_1</m> and <m>V_2</m>
+        combined, diminished by the sum of the kinetic energies due
+        to the same velocities taken separately. This may be called
+        the mutual energy of the velocities <m>V_1</m> and <m>V_2</m>. Let the
+        mutual energy of every pair of the velocities <m>V_1, \ldots V_n</m> be
+        expressed in the same way. Analogy would make <m>\epsilon_{11}</m> represent
+        the energy of twice <m>V_1</m> diminished by twice the energy of <m>V_1</m>,
+        <em>i. e.</em>, <m>\epsilon_{11}</m> would represent twice the energy of <m>V_1</m>, although the
+        term mutual energy is hardly appropriate to this case. At all
+        events, let <m>\epsilon_{11}</m> have this signification, and <m>\epsilon_{22}</m> represent twice
+        the energy of <m>V_2</m>, etc. The square root of the determinant
+        <!-- The row of dots is printed as five dots across the determinant. -->
+        <md>
+            \begin{vmatrix}
+            \epsilon_{11} \amp \epsilon_{12} \amp \ldots \amp \epsilon_{1n} \\
+            \epsilon_{21} \amp \epsilon_{22} \amp \ldots \amp \epsilon_{2n} \\
+            \cdot \amp \cdot \amp \cdot\ \ \cdot \amp \cdot \\
+            \epsilon_{n1} \amp \epsilon_{n2} \amp \ldots \amp \epsilon_{nn}
+            \end{vmatrix}
+        </md>
+        represents the value of the extension-in-velocity determined as
+        above described by the velocities <m>V_1, \ldots V_n</m>.
+    </p>
+
+    <p>
+        The statements of the preceding paragraph may be readily
+        proved from the expression <xref ref="ch6-eq-157"/> on <xref ref="ch6-eq-157" text="custom">page 60</xref>, viz.,
+        <md>
+            \Delta_{\dot q}^{\frac{1}{2}}\, d\dot q_1 \ldots d\dot q_n
+        </md>
+        by which the notion of an element of extension-in-velocity was
+        <!-- page 67 (PDF 91) -->
+        originally defined. Since <m>\Delta_{\dot q}</m> in this expression represents
+        the determinant of which the general element is
+        <!-- The Delta in the sentence is printed in a sloping (italic) form here; written \Delta like the rest. -->
+        <md>
+            \frac{d^2\epsilon}{d\dot q_i\, d\dot q_j}
+        </md>
+        the square of the preceding expression represents the determinant
+        of which the general element is
+        <md>
+            \frac{d^2\epsilon}{d\dot q_i\, d\dot q_j}\, d\dot q_i\, d\dot q_j.
+        </md>
+        Now we may regard the differentials of velocity <m>d\dot q_i</m>, <m>d\dot q_j</m> as
+        themselves infinitesimal velocities. Then the last expression
+        represents the mutual energy of these velocities, and
+        <md>
+            \frac{d^2\epsilon}{d\dot q_i^2}\, d\dot q_i^2
+        </md>
+        represents twice the energy due to the velocity <m>d\dot q_i</m>.
+    </p>
+
+    <p>
+        The case which we have considered is an extension-in-velocity
+        of the simplest form. All extensions-in-velocity do not
+        have this form, but all may be regarded as composed of
+        elementary extensions of this form, in the same manner as
+        all volumes may be regarded as composed of elementary
+        parallelepipeds.
+    </p>
+
+    <p>
+        Having thus a measure of extension-in-velocity founded, it
+        will be observed, on the dynamical notion of kinetic energy,
+        and not involving an explicit mention of coördinates, we may
+        derive from it a measure of extension-in-configuration by the
+        principle connecting these quantities which has been given in
+        a preceding paragraph of this chapter.
+    </p>
+
+    <p>
+        The measure of extension-in-phase may be obtained from
+        that of extension-in-configuration and of extension-in-velocity.
+        For to every configuration in an extension-in-phase there will
+        belong a certain extension-in-velocity, and the integral of the
+        elements of extension-in-configuration within any extension-in-phase
+        multiplied each by its extension-in-velocity is the
+        measure of the extension-in-phase.
     </p>
 </chapter>

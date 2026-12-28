@@ -287,7 +287,7 @@
         Initially, we suppose that we have two separate ensembles
         of systems, <m>E_1</m> and <m>E_2</m>. The numbers of degrees of freedom
         of the systems in the two ensembles will be denoted by <m>n_1</m> and
-        <m>n_2</m> respectively, and the probability-coefficients by <m>e^{\eta_1}</m> and <m>e^{\eta_2}</m>,<!-- sic: the page prints a comma here, though the next sentence opens with a capital -->
+        <m>n_2</m> respectively, and the probability-coefficients by <m>e^{\eta_1}</m> and <m>e^{\eta_2}</m>.<!-- A full stop: the speck under it in this copy is not print (the copy elementaryprinci00gibbuoft, n179, has a clean full stop). -->
         Now we may regard any system of the first ensemble combined
         with any system of the second as forming a single
         system of <m>n_1 + n_2</m> degrees of freedom. Let us consider the
@@ -392,11 +392,10 @@
         <md xml:id="ch13-eq-465" number="yes">
             \bar{\eta}_2' + \frac{\bar{\epsilon}_2'}{\Theta_2} \leqq \bar{\eta}_2'' + \frac{\bar{\epsilon}_2''}{\Theta_2}
         </md>
-        Whence with <xref ref="ch13-eq-463"/> we have
+        Whence with <xref ref="ch13-eq-463"/> we have<fn xml:id="ch13-corrected-1">The original prints <m>\epsilon_1''</m> without the sign of average, an apparent misprint. It comes from <xref ref="ch13-eq-464"/>.</fn>
         <!-- Original: (466) -->
-        <!-- As printed: the epsilon_1'' on the right has no bar (confirmed at 600 dpi), unlike the other three terms. A speck after the last Theta_2 is not read as punctuation. -->
         <md xml:id="ch13-eq-466" number="yes">
-            \frac{\bar{\epsilon}_1'}{\Theta_1} + \frac{\bar{\epsilon}_2'}{\Theta_2} \leqq \frac{\epsilon_1''}{\Theta_1} + \frac{\bar{\epsilon}_2''}{\Theta_2}
+            \frac{\bar{\epsilon}_1'}{\Theta_1} + \frac{\bar{\epsilon}_2'}{\Theta_2} \leqq \frac{\bar{\epsilon}_1''}{\Theta_1} + \frac{\bar{\epsilon}_2''}{\Theta_2}
         </md>
         or
         <!-- Original: (467) -->
@@ -549,7 +548,7 @@
     </p>
     <p>
         It will be observed that the relations expressed in the last
-        three formulae between <m>\overline{W}</m>, <m>\bar{\epsilon}_1 - \bar{\epsilon}_1''</m><!-- As printed: the first term has no accent (confirmed at 600 dpi). -->, <m>\bar{\epsilon}_2' - \bar{\epsilon}_2''</m>, etc., and <m>\Theta_1</m>,
+        three formulae between <m>\overline{W}</m>, <m>\bar{\epsilon}_1' - \bar{\epsilon}_1''</m><fn xml:id="ch13-corrected-2">The original prints <m>\bar{\epsilon}_1</m> without an accent, an apparent misprint. It is the quantity in <xref ref="ch13-eq-481"/>.</fn>, <m>\bar{\epsilon}_2' - \bar{\epsilon}_2''</m>, etc., and <m>\Theta_1</m>,
         <m>\Theta_2</m>, etc. are precisely those which hold in a Carnot's cycle for
         the work obtained, the energy lost by the several bodies which
         serve as heaters or coolers, and their initial temperatures.

@@ -21,4 +21,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "the page sets the statement as an ordinary roman paragraph with no heading or label. No rule in conventions.md or the skill asks for a theorem element here, and using one would print a 'Theorem' heading the book does not have. The plain p with its explaining comment matches the page."
+  - pdf_page: 82
+    where: 'last line of the first chain of integrals'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\biggl(\frac{d(P_1, \ldots P_n)}{d(\dot Q_1, \ldots \dot Q_n)}\, dQ_1'
+    corrected: '\left(\frac{d(P_1, \ldots P_n)}{d(\dot Q_1, \ldots \dot Q_n)}\right)^{\frac{1}{2}} dQ_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 88
+    where: '(175)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Delta_q^{\frac{1}{2}}\, d(q_1 - q_1'') \ldots d(q_n \ldots q_n'')'
+    corrected: '\Delta_{\dot q}^{\frac{1}{2}}\, d(q_1 - q_1'') \ldots d(q_n - q_n'')'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two missing-italics findings on PDF 87 were confirmed on the scan and fixed with em. The request to make the unheaded statement on PDF 88 a theorem was rejected, because the page prints it as a plain roman paragraph."
+corrections: "2026-12-27: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

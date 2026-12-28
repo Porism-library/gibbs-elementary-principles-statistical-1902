@@ -49,4 +49,95 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed: lunate epsilon here, plain e in 'The same is true of e^phi' three lines lower. Kept as printed with a misprint comment."
+  - pdf_page: 112
+    where: 'text after (267)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'we may substitute <m>\epsilon^{\phi}\, d\epsilon</m>'
+    corrected: 'we may substitute <m>e^{\phi}\, d\epsilon</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 118
+    where: 'text after (296)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'If <m>n = 2</m>, <m>\epsilon^{\phi_p} = 2\pi</m>'
+    corrected: 'If <m>n = 2</m>, <m>e^{\phi_p} = 2\pi</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 119
+    where: 'text after (299)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'where <m>V_p</m> and <m>\epsilon^{\phi_p}</m>'
+    corrected: 'where <m>V_p</m> and <m>e^{\phi_p}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 119
+    where: 'text after (300)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'If <m>n \gt 2</m>, <m>\epsilon^{\phi_p}</m>'
+    corrected: 'If <m>n \gt 2</m>, <m>e^{\phi_p}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 120
+    where: 'text before (304)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the values of <m>V_p</m> and <m>\epsilon^{\phi_p}</m>'
+    corrected: 'the values of <m>V_p</m> and <m>e^{\phi_p}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 120
+    where: 'text after (305)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\epsilon_q</m>, <m>V</m> and <m>\epsilon^{\phi}</m>'
+    corrected: '<m>\epsilon_q</m>, <m>V</m> and <m>e^{\phi}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 114
+    where: 'text after (274)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'where <m>\psi</m>'
+    corrected: 'where <m>\psi_q</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 114
+    where: '(275)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{\frac{\psi - \epsilon_q}{\Theta} + \phi_q}'
+    corrected: 'e^{\frac{\psi_q - \epsilon_q}{\Theta} + \phi_q}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 118
+    where: 'footnote * of p. 94, the integral for the total energy'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_{0}^{\infty} u\, e^{-\frac{\epsilon - \epsilon_a}{\Theta}}'
+    corrected: '\int_{\epsilon_a}^{\infty} u\, e^{-\frac{\epsilon - \epsilon_a}{\Theta}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 121
+    where: '(311)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{(\epsilon_q - \epsilon_q'')}{2}'
+    corrected: '\frac{(\epsilon_q - \epsilon_q'')^2}{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "All six lunate-epsilon exponential bases (pp. 88, 95, 96) are confirmed on the scan. They were silently corrected to e, and are now kept as printed with misprint comments. The finding about a missing comma at (276) is rejected: the comma is already in the file."
+corrections: "2026-12-27: 10 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

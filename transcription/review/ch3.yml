@@ -1,3 +1,31 @@
 entry: ch3
-decisions: []
+decisions:
+  - pdf_page: 52
+    where: '(78)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'd(c_1, \ldots h)'
+    corrected: 'd(c, \ldots h)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 54
+    where: 'last line'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'equation, the first number'
+    corrected: 'equation, the first member'
+    note: 'A spelling slip or a wrong word, checked on the full-size photograph.'
+  - pdf_page: 55
+    where: '(85)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\dot{r}_1'''
+    corrected: '\dot{r}_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer (claude) checked PDF pages 50-55 and reported no findings, and I have nothing to add. The transcription is unchanged."
+corrections: "2026-12-27: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -1,3 +1,67 @@
 entry: ch14
-decisions: []
+decisions:
+  - pdf_page: 194
+    where: 'text after (487)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '        is <m>\epsilon^{-\phi} V</m>'
+    corrected: '        is <m>e^{-\phi} V</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 194
+    where: 'text, Chapter X passage'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the average value of <m>\epsilon^{-\phi} V</m>'
+    corrected: 'the average value of <m>e^{-\phi} V</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 195
+    where: 'text, kinetic energy'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'is equal to <m>\epsilon^{-\phi} V</m>'
+    corrected: 'is equal to <m>e^{-\phi} V</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 195
+    where: 'text, imperfect correspondence'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'correspondence between <m>\epsilon^{-\phi} V</m>'
+    corrected: 'correspondence between <m>e^{-\phi} V</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 199
+    where: 'the display for the most probable division of energy'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{n_2 - 1}{\epsilon_1}'
+    corrected: '\frac{n_2 - 1}{\epsilon_2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 201
+    where: 'text'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>a_1 + d\dot{a}_1</m>'
+    corrected: '<m>\dot{a}_1 + d\dot{a}_1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 201
+    where: 'the display after "when"'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\tfrac{1}{2} m\, \dot{a}_1^2'
+    corrected: '\tfrac{1}{2} m_1 \dot{a}_1^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 189-210 and reported no findings, so there was nothing to settle and source/entries/ch14.ptx is unchanged. No independent re-check of the scan was made in this pass."
+corrections: "2026-12-27: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

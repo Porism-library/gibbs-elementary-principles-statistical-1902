@@ -14,4 +14,50 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The display already ends with the full stop after \\bar{\\epsilon}_p^2, as the page shows."
+  - pdf_page: 126
+    where: '(325)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\psi + \bar{\epsilon}}{\Theta} = \bar{\eta}'
+    corrected: '\frac{\psi - \bar{\epsilon}}{\Theta} = \bar{\eta}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 130
+    where: 'text after (345)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\bar{\eta} - \phi_0</m>'
+    corrected: '<m>\bar{\eta} + \phi_0</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 132
+    where: '(354)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'd\epsilon_2^{\,2}'
+    corrected: 'd\epsilon^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 134
+    where: 'the inequality before p. 111'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{-\frac{\epsilon''}{\Theta''}}\, e^{-\frac{\psi''}{\Theta''}}'
+    corrected: 'e^{-\frac{\epsilon}{\Theta''}}\, e^{-\frac{\psi''}{\Theta''}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 136
+    where: '(369)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-\overline{\left(\frac{d^2\phi}{d\epsilon^2}\right)^2}'
+    corrected: '-\overline{\left(\frac{d^2\phi}{d\epsilon^2}\right)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings are rejected. The full stop on page 106 is already in the file. On page 102 the full-size photograph shows a clearly printed '+' in (325), a misprint for '−', which the entry keeps as printed with a comment. The reader note there has been removed."
+corrections: "2026-12-27: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

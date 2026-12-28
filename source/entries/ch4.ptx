@@ -340,10 +340,9 @@
         Now if we add in each system of this third ensemble infinitesimal
         conservative forces of attraction or repulsion between
         particles in different shells, determined by the same law for
-        <!-- As printed: "\omega_1 + \omega'" (no subscript on the second term) and "\epsilon_1 + \epsilon'" (a subscript 1 on the first), where (100) has \omega_1 + \omega_1' and \epsilon + \epsilon'. -->
-        all the systems, the functions <m>\omega_1 + \omega'</m>, <m>\omega_2 + \omega_2'</m>, and <m>\omega_3 + \omega_3'</m>
+        all the systems, the functions <m>\omega_1 + \omega_1'</m><fn xml:id="ch4-corrected-1">The original prints <m>\omega'</m>, an apparent misprint. It is the numerator in <xref ref="ch4-eq-100"/>.</fn>, <m>\omega_2 + \omega_2'</m>, and <m>\omega_3 + \omega_3'</m>
         will remain constants of motion, and a function differing infinitely
-        little from <m>\epsilon_1 + \epsilon'</m> will be a constant of motion. It
+        little from <m>\epsilon + \epsilon'</m><fn xml:id="ch4-corrected-2">The original prints <m>\epsilon_1</m>, an apparent misprint. It is the numerator in <xref ref="ch4-eq-100"/>.</fn> will be a constant of motion. It
         would therefore require only an infinitesimal change in the
         distribution in phase of the ensemble of compound systems to
         make it a case of statistical equilibrium. These properties are

@@ -282,10 +282,10 @@
     <p>
         The general integral which expresses the fractional part of
         the ensemble which falls within any given limits of phase is
-        thus reduced to the form
+        thus reduced to the form<fn xml:id="ch5-corrected-1">The original prints <m>u_1^2 \ldots u_n^2</m> in the exponent, an apparent misprint. The kinetic energy is half the sum of the squares of the <m>u</m>'s.</fn>
         <!-- Original: (134) -->
         <md xml:id="ch5-eq-134" number="yes">
-            \int \ldots \int e^{\frac{\psi-\epsilon_q}{\Theta}}\, \frac{d(p_1 \ldots p_n)}{d(u_1 \ldots u_n)}\, e^{-\frac{u_1^2 \ldots u_n^2}{2\Theta}}\, du_1 \ldots du_n\, dq_1 \ldots dq_n.
+            \int \ldots \int e^{\frac{\psi-\epsilon_q}{\Theta}}\, \frac{d(p_1 \ldots p_n)}{d(u_1 \ldots u_n)}\, e^{-\frac{u_1^2 \ldots + u_n^2}{2\Theta}}\, du_1 \ldots du_n\, dq_1 \ldots dq_n.
         </md>
     </p>
     <p>
@@ -328,16 +328,15 @@
         </md>
     </p>
     <p>
-        Therefore
+        Therefore<fn xml:id="ch5-corrected-2">The original prints <m>p</m>, <m>u</m> and <m>\dot{q}</m> without a suffix as the first variables, an apparent misprint. These are the determinants of all the <m>p</m>'s, <m>u</m>'s and <m>\dot{q}</m>'s.</fn>
         <!-- Original: (138) -->
-        <!-- As printed: a comma where the subscript 1 is expected after p, u and the dotted q, here and in (139) and (140). -->
         <md xml:id="ch5-eq-138" number="yes">
-            \frac{d(p, \ldots p_n)}{d(u, \ldots u_n)} = \frac{d(u, \ldots u_n)}{d(\dot{q}, \ldots \dot{q}_n)}
+            \frac{d(p_1, \ldots p_n)}{d(u_1, \ldots u_n)} = \frac{d(u_1, \ldots u_n)}{d(\dot{q}_1, \ldots \dot{q}_n)}
         </md>
-        and
+        and<fn xml:id="ch5-corrected-3">The original prints <m>p</m>, <m>u</m> and <m>\dot{q}</m> without a suffix as the first variables, an apparent misprint. These are the determinants of all the <m>p</m>'s, <m>u</m>'s and <m>\dot{q}</m>'s.</fn>
         <!-- Original: (139) -->
         <md xml:id="ch5-eq-139" number="yes">
-            \left(\frac{d(p, \ldots p_n)}{d(u, \ldots u_n)}\right)^2 = \left(\frac{d(u, \ldots u_n)}{d(\dot{q}, \ldots \dot{q}_n)}\right)^2 = \frac{d(p, \ldots p_n)}{d(\dot{q}, \ldots \dot{q}_n)}
+            \left(\frac{d(p_1, \ldots p_n)}{d(u_1, \ldots u_n)}\right)^2 = \left(\frac{d(u_1, \ldots u_n)}{d(\dot{q}_1, \ldots \dot{q}_n)}\right)^2 = \frac{d(p_1, \ldots p_n)}{d(\dot{q}_1, \ldots \dot{q}_n)}
         </md>
     </p>
     <p>
@@ -355,10 +354,10 @@
         of the <m>p</m>'s, we shall denote by <m>\Delta_p</m>.
     </p>
     <p>
-        If we set
+        If we set<fn xml:id="ch5-corrected-4">The original prints <m>dp, \ldots dp_n</m>, an apparent misprint. The integral is over all the <m>p</m>'s.</fn>
         <!-- Original: (140), the number on the second line only -->
         <md>
-            <mrow number="no">e^{-\frac{\psi_p}{\Theta}} \amp = \int\limits_{-\infty}^{+\infty} \ldots \int\limits_{-\infty}^{+\infty} e^{-\frac{\epsilon_p}{\Theta}}\, \Delta_p^{\frac{1}{2}}\, dp, \ldots dp_n</mrow>
+            <mrow number="no">e^{-\frac{\psi_p}{\Theta}} \amp = \int\limits_{-\infty}^{+\infty} \ldots \int\limits_{-\infty}^{+\infty} e^{-\frac{\epsilon_p}{\Theta}}\, \Delta_p^{\frac{1}{2}}\, dp_1 \ldots dp_n</mrow>
             <mrow xml:id="ch5-eq-140" number="yes">\amp = \int\limits_{-\infty}^{+\infty} \ldots \int\limits_{-\infty}^{+\infty} e^{\frac{-u_1^2 \ldots -u_n^2}{2\Theta}}\, du_1 \ldots du_n = (2\pi\Theta)^{\frac{n}{2}},</mrow>
         </md>
         and

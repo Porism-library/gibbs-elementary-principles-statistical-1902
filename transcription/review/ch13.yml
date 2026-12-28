@@ -7,4 +7,29 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed at 300 dpi, the mark after e^{η2} has a clear comma tail, though 'Now' that follows is capitalised. Kept the printed comma as a misprint with a sic comment; the transcription had silently put a full stop."
+  - pdf_page: 184
+    where: '(466)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\epsilon_1''''}{\Theta_1}'
+    corrected: '\frac{\bar{\epsilon}_1''''}{\Theta_1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 187
+    where: 'text after (481)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\bar{\epsilon}_1 - \bar{\epsilon}_1''''</m>'
+    corrected: '<m>\bar{\epsilon}_1'' - \bar{\epsilon}_1''''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 182
+    where: 'page 158, the mark after e^{\eta_2}'
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: 'A full stop after all, not a comma: at full size the mark is round with a speck under it, and the copy elementaryprinci00gibbuoft (n179) has a clean full stop.'
 summary: "The only finding was right: page 158 (PDF 182) prints a comma, a misprint, where the transcription had a full stop. It now keeps the comma with a sic comment. Nothing else changed."
+corrections: "2026-12-27: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

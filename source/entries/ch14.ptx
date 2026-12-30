@@ -258,14 +258,14 @@
     </p>
     <p>
         The quantity in the equation which corresponds to temperature
-        is <m>e^{-\phi} V</m><fn xml:id="ch14-corrected-1">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint. Compare <xref ref="ch14-eq-485"/>.</fn>, or <m>d\epsilon/d\log V</m>. In a canonical ensemble, the
+        is <m>e^{-\phi} V</m><fn xml:id="ch14-corrected-1">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint for <m>e</m>. Compare <xref ref="ch14-eq-485"/>.</fn>, or <m>d\epsilon/d\log V</m>. In a canonical ensemble, the
         average value of this quantity is equal to the modulus, as has
         been shown by different methods in <xref ref="ch9" text="custom">Chapters IX</xref> and <xref ref="ch10" text="custom">X</xref>.
     </p>
     <p>
         In <xref ref="ch10" text="custom">Chapter X</xref> it has also been shown that if the systems
         of a microcanonical ensemble consist of parts with separate
-        energies, the average value of <m>e^{-\phi} V</m><fn xml:id="ch14-corrected-2">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint. Compare <xref ref="ch14-eq-485"/>.</fn> for any part is equal to its
+        energies, the average value of <m>e^{-\phi} V</m><fn xml:id="ch14-corrected-2">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint for <m>e</m>. Compare <xref ref="ch14-eq-485"/>.</fn> for any part is equal to its
         average value for any other part, and to the uniform value
         of the same expression for the whole ensemble. This corresponds
         to the theorem in the theory of heat that in case of
@@ -284,7 +284,7 @@
         It is worthy of notice in this connection that the average
         value of the kinetic energy, either in a microcanonical ensemble,
         or in a canonical, divided by one half the number of
-        degrees of freedom, is equal to <m>e^{-\phi} V</m><fn xml:id="ch14-corrected-3">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint. Compare <xref ref="ch14-eq-485"/>.</fn>, or to its average value,
+        degrees of freedom, is equal to <m>e^{-\phi} V</m><fn xml:id="ch14-corrected-3">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint for <m>e</m>. Compare <xref ref="ch14-eq-485"/>.</fn>, or to its average value,
         and that this is true not only of the whole system which is
         distributed either microcanonically or canonically, but also
         of any part, although the corresponding theorem relating to
@@ -296,7 +296,7 @@
         simplest case, that of the gases known as monatomic.
     </p>
     <p>
-        But the correspondence between <m>e^{-\phi} V</m><fn xml:id="ch14-corrected-4">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint. Compare <xref ref="ch14-eq-485"/>.</fn> or <m>d\epsilon/d\log V</m> and
+        But the correspondence between <m>e^{-\phi} V</m><fn xml:id="ch14-corrected-4">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint for <m>e</m>. Compare <xref ref="ch14-eq-485"/>.</fn> or <m>d\epsilon/d\log V</m> and
         temperature is imperfect. If two isolated systems have such
         energies that
         <md>
@@ -466,7 +466,7 @@
         of <m>\epsilon_1</m>, <m>\epsilon_2</m>, and <m>\epsilon_3</m>. But it does not give the most probable
         value of <m>\epsilon_1</m>, or of <m>\epsilon_2</m>, or of <m>\epsilon_3</m>. Thus, if the energies are quadratic
         functions of the <m>p</m>'s and <m>q</m>'s, the most probable division
-        of energy is given by the equation<fn xml:id="ch14-corrected-5">The original prints <m>\epsilon_1</m> in the second denominator, an apparent misprint. It is the case of quadratic functions of the equation before it.</fn>
+        of energy is given by the equation<fn xml:id="ch14-corrected-5">The original prints <m>\epsilon_1</m> in the second denominator, an apparent misprint for <m>\epsilon_2</m>. It is the case of quadratic functions of the equation before it.</fn>
         <md>
             <mrow>\frac{n_1 - 1}{\epsilon_1} = \frac{n_2 - 1}{\epsilon_2} = \frac{n_3 - 1}{\epsilon_3}.</mrow>
         </md>
@@ -565,7 +565,7 @@
         </md>
         since <m>d\epsilon = d\mathrm{E}</m>, when <m>a_1</m>, <m>\dot{a}_1</m>, <m>a_2</m>, <m>\dot{a}_2</m>, etc., are constant. If the
         limits are expressed by <m>\mathrm{E}</m> and <m>\mathrm{E} + d\mathrm{E}</m>, <m>a_1</m> and <m>a_1 + da_1</m>, <m>\dot{a}_1</m> and
-        <m>\dot{a}_1 + d\dot{a}_1</m>,<fn xml:id="ch14-corrected-6">The original prints <m>a_1</m>, an apparent misprint. The limits are those of the velocity <m>\dot{a}_1</m>.</fn> etc., the integral reduces to
+        <m>\dot{a}_1 + d\dot{a}_1</m>,<fn xml:id="ch14-corrected-6">The original prints <m>a_1</m>, an apparent misprint for <m>\dot{a}_1</m>. The limits are those of the velocity <m>\dot{a}_1</m>.</fn> etc., the integral reduces to
         <md>
             <mrow>e^{\phi}\, d\mathrm{E}\, da_1\, m_1\, d\dot{a}_1\, da_2\, m_2\, d\dot{a}_2 \ldots</mrow>
         </md>
@@ -578,7 +578,7 @@
         <md>
             <mrow>de^{\phi} = 0,</mrow>
         </md>
-        when<fn xml:id="ch14-corrected-7">The original prints <m>m</m> without a suffix, an apparent misprint. It is the energy of the whole system, given above with <m>m_1</m>.</fn>
+        when<fn xml:id="ch14-corrected-7">The original prints <m>m</m> without a suffix, an apparent misprint for <m>m_1</m>. It is the energy of the whole system, given above with <m>m_1</m>.</fn>
         <md>
             <mrow>d(\epsilon + \epsilon_q' + \tfrac{1}{2} m_1 \dot{a}_1^2 + \tfrac{1}{2} m_2 \dot{a}_2^2 + \text{etc.}) = 0.</mrow>
         </md>

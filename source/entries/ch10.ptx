@@ -268,7 +268,7 @@
             <mrow xml:id="ch10-eq-386" number="yes">\left(1 - \frac{2}{n}\right) \overline{\epsilon_p}|_{\epsilon}\, \overline{\epsilon_p^{-1}}|_{\epsilon} = \frac{d\phi}{d\log V},</mrow>
         </md>
         <!-- page 121 (PDF 145) -->
-        which shows that <m>d\phi/d\log V</m><fn xml:id="ch10-corrected-1">The original prints <m>d\phi \quad d\log V</m> with nothing between, an apparent misprint. It is the quantity in <xref ref="ch10-eq-386"/>.</fn> approaches the value unity
+        which shows that <m>d\phi/d\log V</m><fn xml:id="ch10-corrected-1">The original prints <m>d\phi \quad d\log V</m> with nothing between, an apparent misprint for <m>d\phi/d\log V</m>. It is the quantity in <xref ref="ch10-eq-386"/>.</fn> approaches the value unity
         when <m>n</m> is very great.
     </p>
     <p>
@@ -390,7 +390,7 @@
         </md>
         To get the average value of <m>u</m> for a microcanonical distribution,
         we must make the limits <m>\epsilon</m> and <m>\epsilon + d\epsilon</m>. The denominator
-        in this case becomes <m>e^{\phi}\, d\epsilon</m><fn xml:id="ch10-corrected-2">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint. Equation <xref ref="ch10-eq-396"/> has the factor <m>e^{-\phi}</m>.</fn>, and we have
+        in this case becomes <m>e^{\phi}\, d\epsilon</m><fn xml:id="ch10-corrected-2">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint for <m>e</m>. Equation <xref ref="ch10-eq-396"/> has the factor <m>e^{-\phi}</m>.</fn>, and we have
         <!-- Original: (396) -->
         <md>
             <mrow xml:id="ch10-eq-396" number="yes">\overline{u}|_{\epsilon} = e^{-\phi} \int\limits_{V_q=0}^{\epsilon_q=\epsilon}\; \int\limits_{\epsilon_{2p}=0}^{\epsilon_{2p}=\epsilon-\epsilon_q} u\, e^{\phi_{1p}}\, dV_{2p}\, dV_q,</mrow>
@@ -567,7 +567,7 @@
         us suppose <m>a_1</m>, <m>a_2</m>, etc. to vary arbitrarily, while <m>\epsilon</m> varies so
         as always to have the least value consistent with the values
         of the external coördinates. This will make <m>V = 0</m>, and
-        <m>dV = 0</m>. If <m>n \gt 2</m><fn xml:id="ch10-corrected-4">The original prints <m>n &lt; 2</m>, an apparent misprint. It is when <m>n &gt; 2</m> that <m>e^{\phi}</m> vanishes with <m>V</m>.</fn>, we shall have also <m>e^{\phi} = 0</m>, which will
+        <m>dV = 0</m>. If <m>n \gt 2</m><fn xml:id="ch10-corrected-4">The original prints <m>n &lt; 2</m>, an apparent misprint for <m>n &gt; 2</m>. It is when <m>n &gt; 2</m> that <m>e^{\phi}</m> vanishes with <m>V</m>.</fn>, we shall have also <m>e^{\phi} = 0</m>, which will
         give
         <!-- Original: (415) -->
         <md>
@@ -595,7 +595,7 @@
         <md>
             <mrow xml:id="ch10-eq-416" number="yes">dV = e^{\phi}\, d\epsilon + e^{\phi}\, \overline{A_1}|_{\epsilon}\, da_1 + e^{\phi}\, \overline{A_2}|_{\epsilon}\, da_2 + \text{etc.},</mrow>
         </md>
-        or<fn xml:id="ch10-corrected-5">The original prints <m>de</m>, an apparent misprint. It is <xref ref="ch10-eq-416"/> divided by <m>V</m>.</fn>
+        or<fn xml:id="ch10-corrected-5">The original prints <m>de</m>, an apparent misprint for <m>d\epsilon</m>. It is <xref ref="ch10-eq-416"/> divided by <m>V</m>.</fn>
         <!-- Original: (417) -->
         <md>
             <mrow xml:id="ch10-eq-417" number="yes">d\log V = \frac{d\epsilon + \overline{A_1}|_{\epsilon}\, da_1 + \overline{A_2}|_{\epsilon}\, da_2 + \text{etc.}}{e^{-\phi} V},</mrow>

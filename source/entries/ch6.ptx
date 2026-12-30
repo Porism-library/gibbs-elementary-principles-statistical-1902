@@ -381,7 +381,7 @@
             F(\dot q_1 \ldots \dot q_n) = f(\dot q_1 \delta t, \ldots \dot q_n \delta t) = 0.
         </md>
         (It will be observed that <m>\delta t</m> as well as <m>\Delta_{\dot q}</m> is constant in the
-        integrations.) Now this integral is identically equal to<fn xml:id="ch6-corrected-2">The original prints <m>\Delta_q</m> and <m>d(q_n \ldots q_n')</m>, an apparent misprint. The integral is that of <xref ref="ch6-eq-173"/> with <m>q_1 - q_1'</m> for <m>\dot q_1 \delta t</m>, and so on.</fn>
+        integrations.) Now this integral is identically equal to<fn xml:id="ch6-corrected-2">The original prints <m>\Delta_q</m> and <m>d(q_n \ldots q_n')</m>, an apparent misprint for <m>\Delta_{\dot q}</m> and <m>d(q_n - q_n')</m>. The integral is that of <xref ref="ch6-eq-173"/> with <m>q_1 - q_1'</m> for <m>\dot q_1 \delta t</m>, and so on.</fn>
         <!-- Original: (175) -->
         <md xml:id="ch6-eq-175" number="yes">
             \int\ldots\int \Delta_{\dot q}^{\frac{1}{2}}\, d(q_1 - q_1') \ldots d(q_n - q_n'),

@@ -282,7 +282,7 @@
     <p>
         The general integral which expresses the fractional part of
         the ensemble which falls within any given limits of phase is
-        thus reduced to the form<fn xml:id="ch5-corrected-1">The original prints <m>u_1^2 \ldots u_n^2</m> in the exponent, an apparent misprint. The kinetic energy is half the sum of the squares of the <m>u</m>'s.</fn>
+        thus reduced to the form<fn xml:id="ch5-corrected-1">The original prints <m>u_1^2 \ldots u_n^2</m> in the exponent, an apparent misprint for <m>u_1^2 \ldots + u_n^2</m>. The kinetic energy is half the sum of the squares of the <m>u</m>'s.</fn>
         <!-- Original: (134) -->
         <md xml:id="ch5-eq-134" number="yes">
             \int \ldots \int e^{\frac{\psi-\epsilon_q}{\Theta}}\, \frac{d(p_1 \ldots p_n)}{d(u_1 \ldots u_n)}\, e^{-\frac{u_1^2 \ldots + u_n^2}{2\Theta}}\, du_1 \ldots du_n\, dq_1 \ldots dq_n.
@@ -354,7 +354,7 @@
         of the <m>p</m>'s, we shall denote by <m>\Delta_p</m>.
     </p>
     <p>
-        If we set<fn xml:id="ch5-corrected-4">The original prints <m>dp, \ldots dp_n</m>, an apparent misprint. The integral is over all the <m>p</m>'s.</fn>
+        If we set<fn xml:id="ch5-corrected-4">The original prints <m>dp, \ldots dp_n</m>, an apparent misprint for <m>dp_1 \ldots dp_n</m>. The integral is over all the <m>p</m>'s.</fn>
         <!-- Original: (140), the number on the second line only -->
         <md>
             <mrow number="no">e^{-\frac{\psi_p}{\Theta}} \amp = \int\limits_{-\infty}^{+\infty} \ldots \int\limits_{-\infty}^{+\infty} e^{-\frac{\epsilon_p}{\Theta}}\, \Delta_p^{\frac{1}{2}}\, dp_1 \ldots dp_n</mrow>

@@ -126,7 +126,7 @@
         <md xml:id="ch7-eq-192" number="yes">
             \bar{\epsilon}_q = \psi_q - \Theta\, \bar{\eta}_q = \psi_q - \Theta\, \frac{d\psi_q}{d\Theta}.
         </md>
-        The corresponding equation relating to kinetic energy,<fn xml:id="ch7-corrected-1">The original prints <m>\eta_p</m> without the sign of average, an apparent misprint. Compare <xref ref="ch7-eq-191"/> and <xref ref="ch7-eq-192"/>.</fn>
+        The corresponding equation relating to kinetic energy,<fn xml:id="ch7-corrected-1">The original prints <m>\eta_p</m> without the sign of average, an apparent misprint for <m>\bar{\eta}_p</m>. Compare <xref ref="ch7-eq-191"/> and <xref ref="ch7-eq-192"/>.</fn>
         <!-- Original: (193) -->
         <md xml:id="ch7-eq-193" number="yes">
             \bar{\epsilon}_p = \psi_p - \Theta\, \bar{\eta}_p = \psi_p - \Theta\, \frac{d\psi_p}{d\Theta}.
@@ -191,7 +191,7 @@
         <md xml:id="ch7-eq-201" number="yes">
             \bar{\epsilon}_p = \int\limits_{\text{veloc.}}^{\text{all}}\cdots\int \epsilon_p\, e^{\frac{\psi_p - \epsilon_p}{\Theta}}\, \Delta_p^{\frac{1}{2}}\, dp_1 \ldots dp_n,
         </md>
-        we obtain<fn xml:id="ch7-corrected-2">The original prints <m>d\epsilon_p</m> without the sign of average, an apparent misprint. Compare <xref ref="ch7-eq-200"/>.</fn>
+        we obtain<fn xml:id="ch7-corrected-2">The original prints <m>d\epsilon_p</m> without the sign of average, an apparent misprint for <m>d\bar{\epsilon}_p</m>. Compare <xref ref="ch7-eq-200"/>.</fn>
         <!-- Original: (202) -->
         <md xml:id="ch7-eq-202" number="yes">
             \overline{\epsilon_p^2} = \bar{\epsilon}_p^2 + \Theta^2\, \frac{d\bar{\epsilon}_p}{d\Theta} = \left(\psi_p - \Theta\, \frac{d\psi_p}{d\Theta}\right)^2 - \Theta^3\, \frac{d^2\psi_p}{d\Theta^2},
@@ -367,7 +367,7 @@
         human observation the effect would be, that in ensembles in
         which <m>\Theta</m> and <m>\bar{\epsilon}_p</m> had certain critical values, <m>\bar{\epsilon}_q</m> would be indeterminate
         within certain limits, viz., the values which would
-        correspond to values of <m>\Theta</m> and <m>\bar{\epsilon}_p</m><fn xml:id="ch7-corrected-3">The original prints <m>\epsilon_p</m> without the sign of average, an apparent misprint. The critical values just spoken of are those of <m>\Theta</m> and <m>\bar{\epsilon}_p</m>.</fn> slightly less and slightly
+        correspond to values of <m>\Theta</m> and <m>\bar{\epsilon}_p</m><fn xml:id="ch7-corrected-3">The original prints <m>\epsilon_p</m> without the sign of average, an apparent misprint for <m>\bar{\epsilon}_p</m>. The critical values just spoken of are those of <m>\Theta</m> and <m>\bar{\epsilon}_p</m>.</fn> slightly less and slightly
         greater than the critical values. Such indeterminateness corresponds
         precisely to what we observe in experiments on the
         bodies which nature presents to us.<!-- Original: footnote † -->
@@ -413,7 +413,7 @@
     </p>
     <!-- The line "From (215) we have also" begins at the margin, without an indent. -->
     <p>
-        From <xref ref="ch7-eq-215"/> we have also<fn xml:id="ch7-corrected-4">The original prints the last <m>\epsilon^{h-1}</m> without the sign of average, an apparent misprint. The second member has it twice.</fn>
+        From <xref ref="ch7-eq-215"/> we have also<fn xml:id="ch7-corrected-4">The original prints the last <m>\epsilon^{h-1}</m> without the sign of average, an apparent misprint for <m>\overline{\epsilon^{h-1}}</m>. The second member has it twice.</fn>
         <!-- Original: (219) -->
         <md xml:id="ch7-eq-219" number="yes">
             \overline{\epsilon^h} = \bar{\epsilon}\, \overline{\epsilon^{h-1}} + \Theta^2\, \frac{d\overline{\epsilon^{h-1}}}{d\Theta} = \left(\bar{\epsilon} + \Theta^2\, \frac{d}{d\Theta}\right) \overline{\epsilon^{h-1}},
@@ -452,7 +452,7 @@
         <md xml:id="ch7-eq-224" number="yes">
             \overline{\epsilon_p^h} = \left(\bar{\epsilon}_p + \Theta^2\, \frac{d}{d\Theta}\right) \overline{\epsilon_p^{h-1}}
         </md>
-        reduces to<fn xml:id="ch7-corrected-5">The original prints <m>{}^2\Theta</m>, an apparent misprint. Compare <xref ref="ch7-eq-224"/>.</fn>
+        reduces to<fn xml:id="ch7-corrected-5">The original prints <m>{}^2\Theta</m>, an apparent misprint for <m>\Theta^2</m>. Compare <xref ref="ch7-eq-224"/>.</fn>
         <!-- Original: (225) -->
         <!-- In \overline{\epsilon_p^{h-1}} the subscript is a broken mark under the epsilon, in the place of the p of (224); read as p. -->
         <md xml:id="ch7-eq-225" number="yes">
@@ -658,7 +658,7 @@
         <md xml:id="ch7-eq-244" number="yes">
             \overline{(\epsilon - \bar{\epsilon})^2} = - \Theta^3\, \frac{d^2\psi}{d\Theta^2} = \Theta^2\, \frac{d\bar{\epsilon}}{d\Theta}.
         </md>
-        The two last equations give<fn xml:id="ch7-corrected-6">The original prints <m>d\bar{A}</m> without a suffix, an apparent misprint. It follows from the last line of <xref ref="ch7-eq-243"/> and <xref ref="ch7-eq-244"/>.</fn>
+        The two last equations give<fn xml:id="ch7-corrected-6">The original prints <m>d\bar{A}</m> without a suffix, an apparent misprint for <m>d\bar{A}_1</m>. It follows from the last line of <xref ref="ch7-eq-243"/> and <xref ref="ch7-eq-244"/>.</fn>
         <!-- Original: (245) -->
         <md xml:id="ch7-eq-245" number="yes">
             \overline{(A_1 - \bar{A}_1)\, (\epsilon - \bar{\epsilon})} = \frac{d\bar{A}_1}{d\bar{\epsilon}}\, \overline{(\epsilon - \bar{\epsilon})^2}.
@@ -668,7 +668,7 @@
         If <m>\psi</m> or <m>\bar{\epsilon}</m> is known as function of <m>\Theta</m>, <m>a_1</m>, <m>a_2</m>, etc., <m>\overline{(\epsilon - \bar{\epsilon})^2}</m> may
         be obtained by differentiation as function of the same variables.
         And if <m>\psi</m>, or <m>\bar{A}_1</m>, or <m>\bar{\eta}</m> is known as function of <m>\Theta</m>, <m>a_1</m>, etc.,
-        <m>\overline{(A_1 - \bar{A}_1)\, (\epsilon - \bar{\epsilon})}</m><fn xml:id="ch7-corrected-7">The original prints a bar over the whole of <m>(A_1 - A_1)</m> besides the long one, an apparent misprint. The quantity is the one in <xref ref="ch7-eq-245"/>.</fn> may be obtained by differentiation. But
+        <m>\overline{(A_1 - \bar{A}_1)\, (\epsilon - \bar{\epsilon})}</m><fn xml:id="ch7-corrected-7">The original prints a bar over the whole of <m>(A_1 - A_1)</m> besides the long one, an apparent misprint for <m>(A_1 - \bar{A}_1)</m>. The quantity is the one in <xref ref="ch7-eq-245"/>.</fn> may be obtained by differentiation. But
         <m>\overline{(A_1 - \bar{A}_1)^2}</m> and <m>\overline{(A_1 - \bar{A}_1)\, (A_2 - \bar{A}_2)}</m> cannot be obtained in any
         similar manner. We have seen that <m>\overline{(\epsilon - \bar{\epsilon})^2}</m> is in general a
         vanishing quantity for very great values of <m>n</m>, which we may
@@ -786,7 +786,7 @@
     <p>
         If we differentiate equation <xref ref="ch7-eq-250"/> with respect to <m>a</m> (which
         may represent any of the external coördinates), and write <m>A</m>
-        for the force <m>- \dfrac{d\epsilon}{da}</m><fn xml:id="ch7-corrected-8">The original prints <m>dA</m>, an apparent misprint. The force is that for the external coördinate <m>a</m>.</fn>, we get
+        for the force <m>- \dfrac{d\epsilon}{da}</m><fn xml:id="ch7-corrected-8">The original prints <m>dA</m>, an apparent misprint for <m>da</m>. The force is that for the external coördinate <m>a</m>.</fn>, we get
         <md>
             \frac{d\bar{u}}{da} = \int\limits_{\text{phases}}^{\text{all}}\cdots\int \left(\frac{du}{da} + \frac{u}{\Theta}\, \frac{d\psi}{da} + \frac{u}{\Theta}\, A\right) e^{\frac{\psi - \epsilon}{\Theta}}\, dp_1 \ldots dq_n
         </md>

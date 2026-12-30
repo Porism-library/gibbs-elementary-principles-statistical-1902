@@ -679,12 +679,12 @@
         <em>index of probability</em> of the phase, and denote it by the letter <m>\eta</m>.
     </p>
     <p>
-        If we substitute <m>NP</m> and <m>Ne^\eta</m> for <m>D</m> in equation <xref ref="ch1-eq-19"/>, we get<fn xml:id="ch1-corrected-1">The original prints <m>d\dot{q}_1</m>, an apparent misprint. The equation is <xref ref="ch1-eq-19"/> with <m>NP</m> written for <m>D</m>, which has no <m>d</m> there.</fn>
+        If we substitute <m>NP</m> and <m>Ne^\eta</m> for <m>D</m> in equation <xref ref="ch1-eq-19"/>, we get<fn xml:id="ch1-corrected-1">The original prints <m>d\dot{q}_1</m>, an apparent misprint for <m>\dot{q}_1</m>. The equation is <xref ref="ch1-eq-19"/> with <m>NP</m> written for <m>D</m>, which has no <m>d</m> there.</fn>
         <!-- Original: (41) -->
         <md xml:id="ch1-eq-41" number="yes">
             \left(\frac{dP}{dt}\right)_{p,q} = - \Sigma \left(\frac{dP}{dp_1}\, \dot{p}_1 + \frac{dP}{dq_1}\, \dot{q}_1\right),
         </md>
-        and<fn xml:id="ch1-corrected-2">The original prints <m>d\dot{q}_1</m>, an apparent misprint. The equation is <xref ref="ch1-eq-19"/> with <m>Ne^\eta</m> written for <m>D</m>, which has no <m>d</m> there.</fn>
+        and<fn xml:id="ch1-corrected-2">The original prints <m>d\dot{q}_1</m>, an apparent misprint for <m>\dot{q}_1</m>. The equation is <xref ref="ch1-eq-19"/> with <m>Ne^\eta</m> written for <m>D</m>, which has no <m>d</m> there.</fn>
         <!-- Original: (42) -->
         <md xml:id="ch1-eq-42" number="yes">
             \left(\frac{d\eta}{dt}\right)_{p,q} = - \Sigma \left(\frac{d\eta}{dp_1}\, \dot{p}_1 + \frac{d\eta}{dq_1}\, \dot{q}_1\right).
@@ -733,7 +733,7 @@
         the first. For either occurrence necessitates the other. That
         is, if we write <m>P'</m> for the coefficient of probability of the
         phase <m>p_1', \ldots q_n'</m> at the time <m>t'</m>, and <m>P''</m> for that of the phase
-        <m>p_1'', \ldots q_n''</m> at the time <m>t''</m>,<fn xml:id="ch1-corrected-3">The original prints <m>dq_1'</m> as the first differential, an apparent misprint. The integral on the left is over the phases <m>p_1', \ldots q_n'</m>.</fn>
+        <m>p_1'', \ldots q_n''</m> at the time <m>t''</m>,<fn xml:id="ch1-corrected-3">The original prints <m>dq_1'</m> as the first differential, an apparent misprint for <m>dp_1'</m>. The integral on the left is over the phases <m>p_1', \ldots q_n'</m>.</fn>
         <!-- page 18 (PDF 42) -->
         <!-- Original: (45) -->
         <md xml:id="ch1-eq-45" number="yes">
@@ -742,7 +742,7 @@
         where the limits in the two cases are formed by corresponding
         phases. When the integrations cover infinitely small variations
         of the momenta and coördinates, we may regard <m>P'</m> and
-        <m>P''</m> as constant in the integrations and write<fn xml:id="ch1-corrected-4">The original prints <m>P' \int \ldots \int dp_1' \ldots dq_n'' = P' \int \ldots \int dp_1'' \ldots dq_n''</m>, an apparent misprint. It follows from <xref ref="ch1-eq-45"/>, and the conclusion <m>P'' = P'</m> needs it.</fn>
+        <m>P''</m> as constant in the integrations and write<fn xml:id="ch1-corrected-4">The original prints <m>P' \int \ldots \int dp_1' \ldots dq_n'' = P' \int \ldots \int dp_1'' \ldots dq_n''</m>, an apparent misprint for <m>P' \int \ldots \int dp_1' \ldots dq_n' = P'' \int \ldots \int dp_1'' \ldots dq_n''</m>. It follows from <xref ref="ch1-eq-45"/>, and the conclusion <m>P'' = P'</m> needs it.</fn>
         <md>
             P' \int \ldots \int dp_1' \ldots dq_n' = P'' \int \ldots \int dp_1'' \ldots dq_n''.
         </md>

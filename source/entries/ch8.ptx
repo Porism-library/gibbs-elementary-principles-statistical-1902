@@ -55,7 +55,7 @@
         <md xml:id="ch8-eq-267" number="yes">
             \int_{\epsilon'}^{\epsilon''} e^{\phi}\, d\epsilon.
         </md>
-        And in general, we may substitute <m>e^{\phi}\, d\epsilon</m><fn xml:id="ch8-corrected-1">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint. It is the integrand of <xref ref="ch8-eq-267"/>.</fn> for <m>dp_1 \ldots dq_n</m> in a
+        And in general, we may substitute <m>e^{\phi}\, d\epsilon</m><fn xml:id="ch8-corrected-1">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint for <m>e</m>. It is the integrand of <xref ref="ch8-eq-267"/>.</fn> for <m>dp_1 \ldots dq_n</m> in a
         <m>2n</m>-fold integral, reducing it to a simple integral, whenever
         the limits can be expressed by the energy alone, and the other
         factor under the integral sign is a function of the energy alone,
@@ -154,11 +154,11 @@
         <md xml:id="ch8-eq-274" number="yes">
             \int_{\epsilon_q'}^{\epsilon_q''} e^{\frac{\psi_q - \epsilon_q}{\Theta} + \phi_q}\, d\epsilon_q,
         </md>
-        where <m>\psi_q</m><fn xml:id="ch8-corrected-2">The original prints <m>\psi</m>, an apparent misprint. It is the constant in <xref ref="ch8-eq-274"/>.</fn> may be determined by the condition that the value of
+        where <m>\psi_q</m><fn xml:id="ch8-corrected-2">The original prints <m>\psi</m>, an apparent misprint for <m>\psi_q</m>. It is the constant in <xref ref="ch8-eq-274"/>.</fn> may be determined by the condition that the value of
         the integral is unity, when the limits include all possible
         values of <m>\epsilon_q</m>. In the same case, the average value in the ensemble
         of any function of the potential energy is given by the
-        equation<fn xml:id="ch8-corrected-3">The original prints <m>\psi</m>, an apparent misprint. It is the constant in <xref ref="ch8-eq-274"/>.</fn>
+        equation<fn xml:id="ch8-corrected-3">The original prints <m>\psi</m>, an apparent misprint for <m>\psi_q</m>. It is the constant in <xref ref="ch8-eq-274"/>.</fn>
         <!-- Original: (275) -->
         <md xml:id="ch8-eq-275" number="yes">
             \overline{u} = \int\limits_{V_q=0}^{\epsilon_q=\infty} u\, e^{\frac{\psi_q - \epsilon_q}{\Theta} + \phi_q}\, d\epsilon_q.
@@ -343,7 +343,7 @@
         and
         <m>\displaystyle \overline{\frac{d\phi}{d\epsilon}} = \frac{1}{\Theta}, \quad \text{if} \quad n \gt 1.</m>
         If <m>n = 1</m>, <m>e^{\phi} = 2\pi</m> and <m>d\phi/d\epsilon = 0</m> for any value of <m>\epsilon</m>. If <m>n = 2</m>, the case is
-        the same with respect to <m>\phi_q</m>.</fn><fn xml:id="ch8-corrected-4">The original prints <m>0</m> as the lower limit of the second integral in the footnote just before this one, an apparent misprint. The energy cannot be less than <m>\epsilon_a</m>, as in the integral before it.</fn>
+        the same with respect to <m>\phi_q</m>.</fn><fn xml:id="ch8-corrected-4">The original prints <m>0</m> as the lower limit of the second integral in the footnote just before this one, an apparent misprint for <m>\epsilon_a</m>. The energy cannot be less than <m>\epsilon_a</m>, as in the integral before it.</fn>
     </p>
     <p>
         Thus:
@@ -370,7 +370,7 @@
         <md xml:id="ch8-eq-296" number="yes">
             \overline{e^{-\phi_p} V_p} = \Theta.
         </md>
-        If <m>n = 2</m>, <m>e^{\phi_p} = 2\pi</m><fn xml:id="ch8-corrected-5">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint. The base is that of <m>e^{\phi_p}</m> in the equations around it.</fn>, and <m>d\phi_p/d\epsilon_p = 0</m>, for any value of <m>\epsilon_p</m>.
+        If <m>n = 2</m>, <m>e^{\phi_p} = 2\pi</m><fn xml:id="ch8-corrected-5">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint for <m>e</m>. The base is that of <m>e^{\phi_p}</m> in the equations around it.</fn>, and <m>d\phi_p/d\epsilon_p = 0</m>, for any value of <m>\epsilon_p</m>.
     </p>
     <p>
         The definitions of <m>V</m>, <m>V_q</m>, and <m>V_p</m> give
@@ -390,14 +390,14 @@
         <md xml:id="ch8-eq-299" number="yes">
             e^{\phi} = \frac{dV}{d\epsilon} = \int\limits_{V_q=0}^{\epsilon_q=\epsilon} e^{\phi_p}\, dV_q,
         </md>
-        where <m>V_p</m> and <m>e^{\phi_p}</m><fn xml:id="ch8-corrected-6">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint. It is the quantity in <xref ref="ch8-eq-299"/>.</fn> are connected with <m>V_q</m> by the equation
+        where <m>V_p</m> and <m>e^{\phi_p}</m><fn xml:id="ch8-corrected-6">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint for <m>e</m>. It is the quantity in <xref ref="ch8-eq-299"/>.</fn> are connected with <m>V_q</m> by the equation
         <!-- Original: (300) -->
         <md xml:id="ch8-eq-300" number="yes">
             \epsilon_p + \epsilon_q = \text{constant} = \epsilon.
         </md>
     </p>
     <p>
-        If <m>n \gt 2</m>, <m>e^{\phi_p}</m><fn xml:id="ch8-corrected-7">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint. It is the quantity in <xref ref="ch8-eq-299"/>.</fn> vanishes at the upper limit, <em>i. e.</em>, for <m>\epsilon_p = 0</m>, and
+        If <m>n \gt 2</m>, <m>e^{\phi_p}</m><fn xml:id="ch8-corrected-7">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint for <m>e</m>. It is the quantity in <xref ref="ch8-eq-299"/>.</fn> vanishes at the upper limit, <em>i. e.</em>, for <m>\epsilon_p = 0</m>, and
         we get by another differentiation
         <!-- Original: (301) -->
         <md xml:id="ch8-eq-301" number="yes">
@@ -419,7 +419,7 @@
         on <xref ref="ch8-p-continuity" text="custom">page 90</xref>.
     </p>
     <p>
-        If we substitute in these equations the values of <m>V_p</m> and <m>e^{\phi_p}</m><fn xml:id="ch8-corrected-8">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint. It is the quantity in <xref ref="ch8-eq-299"/>.</fn>
+        If we substitute in these equations the values of <m>V_p</m> and <m>e^{\phi_p}</m><fn xml:id="ch8-corrected-8">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint for <m>e</m>. It is the quantity in <xref ref="ch8-eq-299"/>.</fn>
         which we have found, we get
         <!-- Original: (304) -->
         <md xml:id="ch8-eq-304" number="yes">
@@ -431,7 +431,7 @@
         </md>
         where <m>e^{\phi_q}\, d\epsilon_q</m> may be substituted for <m>dV_q</m> in the cases above
         described. If, therefore, <m>n</m> is known, and <m>V_q</m> as function of
-        <m>\epsilon_q</m>, <m>V</m> and <m>e^{\phi}</m><fn xml:id="ch8-corrected-9">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint. It is the quantity in <xref ref="ch8-eq-305"/>.</fn> may be found by quadratures.
+        <m>\epsilon_q</m>, <m>V</m> and <m>e^{\phi}</m><fn xml:id="ch8-corrected-9">The original prints <m>\epsilon</m> (the energy) as the base of the power, an apparent misprint for <m>e</m>. It is the quantity in <xref ref="ch8-eq-305"/>.</fn> may be found by quadratures.
     </p>
     <p>
         It appears from these equations that <m>V</m> is always a continuous

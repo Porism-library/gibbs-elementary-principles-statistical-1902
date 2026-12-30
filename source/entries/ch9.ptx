@@ -105,7 +105,7 @@
         <md xml:id="ch9-eq-324" number="yes">
             -\frac{1}{\Theta}\, d\psi + \frac{\psi}{\Theta^2}\, d\Theta = \frac{\bar{\epsilon}}{\Theta^2}\, d\Theta + \overline{\frac{d\phi}{da_1}}\, da_1 + \overline{\frac{d\phi}{da_2}}\, da_2 + \text{etc.},
         </md>
-        or, since<fn xml:id="ch9-corrected-1">The original prints <m>\psi + \bar{\epsilon}</m>, an apparent misprint. Equations <xref ref="ch9-eq-326"/> and <xref ref="ch9-eq-331"/> require the minus sign.</fn>
+        or, since<fn xml:id="ch9-corrected-1">The original prints <m>\psi + \bar{\epsilon}</m>, an apparent misprint for <m>\psi - \bar{\epsilon}</m>. Equations <xref ref="ch9-eq-326"/> and <xref ref="ch9-eq-331"/> require the minus sign.</fn>
         <!-- Original: (325) -->
         <md xml:id="ch9-eq-325" number="yes">
             \frac{\psi - \bar{\epsilon}}{\Theta} = \bar{\eta},
@@ -303,7 +303,7 @@
         <md xml:id="ch9-eq-345" number="yes">
             \bar{\eta} + \phi_0 = \frac{\psi - \bar{\epsilon}}{\Theta} + \phi_0 = -\tfrac{1}{2} \log \left(2\pi \overline{(\epsilon - \bar{\epsilon})^2}\right) = -\tfrac{1}{2} \log \left(\frac{4\pi}{n} \frac{d\bar{\epsilon}}{d\bar{\epsilon}_p} \bar{\epsilon}_p^2\right)
         </md>
-        approximately. The order of magnitude of <m>\bar{\eta} + \phi_0</m><fn xml:id="ch9-corrected-2">The original prints <m>\bar{\eta} - \phi_0</m>, an apparent misprint. It is the quantity in <xref ref="ch9-eq-345"/>.</fn> is therefore
+        approximately. The order of magnitude of <m>\bar{\eta} + \phi_0</m><fn xml:id="ch9-corrected-2">The original prints <m>\bar{\eta} - \phi_0</m>, an apparent misprint for <m>\bar{\eta} + \phi_0</m>. It is the quantity in <xref ref="ch9-eq-345"/>.</fn> is therefore
         that of <m>\log n</m>. This magnitude is mainly constant.
         The order of magnitude of <m>\bar{\eta} + \phi_0 - \frac{1}{2} \log n</m> is that of unity.
         The order of magnitude of <m>\phi_0</m>, and therefore of <m>-\bar{\eta}</m>, is that
@@ -387,7 +387,7 @@
         <md xml:id="ch9-eq-353" number="yes">
             e^{\phi_0+\eta_0} \int\limits_{\epsilon'}^{\epsilon''} e^{\left[\left(\frac{d^2\eta}{d\epsilon^2}\right)_0 + \left(\frac{d^2\phi}{d\epsilon^2}\right)_0\right] \frac{(\epsilon-\epsilon_0)^2}{2}}\, d\epsilon.
         </md>
-        This gives<fn xml:id="ch9-corrected-3">The original prints <m>d\epsilon_2^{\,2}</m>, an apparent misprint. The derivative is the one in <xref ref="ch9-eq-353"/>.</fn>
+        This gives<fn xml:id="ch9-corrected-3">The original prints <m>d\epsilon_2^{\,2}</m>, an apparent misprint for <m>d\epsilon^2</m>. The derivative is the one in <xref ref="ch9-eq-353"/>.</fn>
         <!-- Original: (354) -->
         <md xml:id="ch9-eq-354" number="yes">
             \eta_0 + \phi_0 = \tfrac{1}{2} \log \left[\frac{-1}{2\pi} \left(\frac{d^2\eta}{d\epsilon^2}\right)_0 - \frac{1}{2\pi} \left(\frac{d^2\phi}{d\epsilon^2}\right)_0\right],
@@ -498,7 +498,7 @@
     </p>
     <p>
         When this condition is fulfilled, the second member of
-        <xref ref="ch9-eq-359"/> will vanish for <m>u = e^{-\phi} V</m>. For, if we set <m>\Theta' = 2\Theta</m>,<fn xml:id="ch9-corrected-4">The original prints <m>\epsilon'</m> in the last member, an apparent misprint. The factor is carried over from the member before it, and the text goes on to let <m>\epsilon</m> become infinite in it.</fn>
+        <xref ref="ch9-eq-359"/> will vanish for <m>u = e^{-\phi} V</m>. For, if we set <m>\Theta' = 2\Theta</m>,<fn xml:id="ch9-corrected-4">The original prints <m>\epsilon'</m> in the last member, an apparent misprint for <m>\epsilon</m>. The factor is carried over from the member before it, and the text goes on to let <m>\epsilon</m> become infinite in it.</fn>
         <md>
             e^{-\frac{\epsilon}{\Theta}} V = e^{-\frac{\epsilon}{\Theta}} \int\limits_{V=0}^{\epsilon} e^{\phi}\, d\epsilon \leqq e^{-\frac{\epsilon}{\Theta'}} \int\limits_{V=0}^{\epsilon} e^{-\frac{\epsilon}{\Theta'}+\phi}\, d\epsilon \leqq e^{-\frac{\epsilon}{\Theta'}}\, e^{-\frac{\psi'}{\Theta'}},
         </md>
@@ -573,7 +573,7 @@
         </md>
     </p>
     <p>
-        If <m>n \gt 4</m>,<fn xml:id="ch9-corrected-5">The original prints the last member with a square, <m>\overline{\left(\frac{d^2\phi}{d\epsilon^2}\right)^2}</m>, an apparent misprint. The case <m>h = 2</m> of <xref ref="ch9-eq-371"/> gives it without the square.</fn>
+        If <m>n \gt 4</m>,<fn xml:id="ch9-corrected-5">The original prints the last member with a square, <m>\overline{\left(\frac{d^2\phi}{d\epsilon^2}\right)^2}</m>, an apparent misprint for <m>\overline{\left(\frac{d^2\phi}{d\epsilon^2}\right)}</m>. The case <m>h = 2</m> of <xref ref="ch9-eq-371"/> gives it without the square.</fn>
         <!-- Original: (369), printed "†(369)", the footnote mark standing before the number -->
         <md xml:id="ch9-eq-369" number="yes">
             \overline{\left(\frac{d\phi}{d\epsilon} - \frac{1}{\Theta}\right)^2} = \overline{\left(\frac{d\phi}{d\epsilon}\right)^2} - \frac{1}{\Theta^2} = -\overline{\left(\frac{d^2\phi}{d\epsilon^2}\right)}.

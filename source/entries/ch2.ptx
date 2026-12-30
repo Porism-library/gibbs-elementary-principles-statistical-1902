@@ -137,7 +137,7 @@
         time <m>t'</m> shall give the function <m>F'</m> the same value as the corresponding
         coördinates and momenta at the time <m>t''</m> give to <m>F''</m>.
         Therefore <m>F''</m> may be derived from <m>F'</m> by substituting for
-        <m>p_1', \ldots q_n'</m> their values in terms of <m>p_1'', \ldots q_n''</m>.<fn xml:id="ch2-corrected-1">The original prints <m>q_1''</m>, an apparent misprint. The list runs over all the momenta and coördinates, as <m>p_1', \ldots q_n'</m> does before it.</fn> Now we
+        <m>p_1', \ldots q_n'</m> their values in terms of <m>p_1'', \ldots q_n''</m>.<fn xml:id="ch2-corrected-1">The original prints <m>q_1''</m>, an apparent misprint for <m>q_n''</m>. The list runs over all the momenta and coördinates, as <m>p_1', \ldots q_n'</m> does before it.</fn> Now we
         have approximately
         <!-- page 23 (PDF 47) -->
         <!-- Original: (55) -->

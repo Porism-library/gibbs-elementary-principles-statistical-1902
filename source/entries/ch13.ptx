@@ -392,7 +392,7 @@
         <md xml:id="ch13-eq-465" number="yes">
             \bar{\eta}_2' + \frac{\bar{\epsilon}_2'}{\Theta_2} \leqq \bar{\eta}_2'' + \frac{\bar{\epsilon}_2''}{\Theta_2}
         </md>
-        Whence with <xref ref="ch13-eq-463"/> we have<fn xml:id="ch13-corrected-1">The original prints <m>\epsilon_1''</m> without the sign of average, an apparent misprint. It comes from <xref ref="ch13-eq-464"/>.</fn>
+        Whence with <xref ref="ch13-eq-463"/> we have<fn xml:id="ch13-corrected-1">The original prints <m>\epsilon_1''</m> without the sign of average, an apparent misprint for <m>\bar{\epsilon}_1''</m>. It comes from <xref ref="ch13-eq-464"/>.</fn>
         <!-- Original: (466) -->
         <md xml:id="ch13-eq-466" number="yes">
             \frac{\bar{\epsilon}_1'}{\Theta_1} + \frac{\bar{\epsilon}_2'}{\Theta_2} \leqq \frac{\bar{\epsilon}_1''}{\Theta_1} + \frac{\bar{\epsilon}_2''}{\Theta_2}
@@ -548,7 +548,7 @@
     </p>
     <p>
         It will be observed that the relations expressed in the last
-        three formulae between <m>\overline{W}</m>, <m>\bar{\epsilon}_1' - \bar{\epsilon}_1''</m><fn xml:id="ch13-corrected-2">The original prints <m>\bar{\epsilon}_1</m> without an accent, an apparent misprint. It is the quantity in <xref ref="ch13-eq-481"/>.</fn>, <m>\bar{\epsilon}_2' - \bar{\epsilon}_2''</m>, etc., and <m>\Theta_1</m>,
+        three formulae between <m>\overline{W}</m>, <m>\bar{\epsilon}_1' - \bar{\epsilon}_1''</m><fn xml:id="ch13-corrected-2">The original prints <m>\bar{\epsilon}_1</m> without an accent, an apparent misprint for <m>\bar{\epsilon}_1'</m>. It is the quantity in <xref ref="ch13-eq-481"/>.</fn>, <m>\bar{\epsilon}_2' - \bar{\epsilon}_2''</m>, etc., and <m>\Theta_1</m>,
         <m>\Theta_2</m>, etc. are precisely those which hold in a Carnot's cycle for
         the work obtained, the energy lost by the several bodies which
         serve as heaters or coolers, and their initial temperatures.
